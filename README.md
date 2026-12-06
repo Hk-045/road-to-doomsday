@@ -1,14 +1,20 @@
-# Road to Doomsday / The Doom Protocol, Vol. 03
+# Road to Doomsday / The Doom Protocol, Vol. 04
 
 Unofficial fan-made Marvel story companion. Static HTML, CSS and JavaScript, no npm or backend. All assets are in the root to match the existing Vercel repository.
 
 ## Update existing Vercel site
-Upload and replace index.html, style.css, app.js, expanded.js and README.md in the repository root in ONE commit. Keep catalog.js and all other existing files. The same Vercel project automatically deploys the new commit. When ready, hard-refresh the live page. The existing progress-storage key is unchanged.
+Upload and replace index.html, style.css, app.js and README.md in the repository root in ONE commit. Keep catalog.js and all other existing files. The same Vercel project automatically deploys the new commit. When ready, hard-refresh the live page. The existing progress-storage key is unchanged.
 
 ## Run locally
 Run `python -m http.server 8000` from this folder, then open http://localhost:8000. The separate self-contained preview can be opened directly in a browser.
 
-## Vol. 03 changes
+## Vol. 04 countdown upgrade
+- Fixed target: 2026-12-18T00:00:00Z (start of the announced release date in UTC; not a confirmed showtime). Disney's official date: https://movies.disney.com/avengers-doomsday
+- Four-unit hero countdown, compact sticky navigation and a persistent recap-reader status line. Updates once per second based on the device clock, and refreshes on returning to the tab.
+- Green, amber and red urgency states; readiness-aware messages; an automatic date-reached state with no negative numbers.
+- No progress schema or catalog changes. Existing Vol. 03 recaps and symbolic artwork are retained. This update is not the full editorial launch.
+
+## Prior Vol. 03 features
 - Cinematic emerald and gunmetal theme, original symbolic dossier artwork and a richer archive grid.
 - 12 curated character and team journeys, with variant/continuity distinctions and completion status.
 - 14 expanded English/Hinglish chapter recaps (six retained, eight new); existing 99-entry catalog remains intact.
