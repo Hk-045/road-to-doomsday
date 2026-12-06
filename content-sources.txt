@@ -1,15 +1,19 @@
-ROAD TO DOOMSDAY — EDITORIAL SOURCE NOTES
+ROAD TO DOOMSDAY — EDITORIAL NOTES / 6 DEC 2026
 
-Original fan-written drafts, not official plot guides. Comprehensive independent editorial review remains pending. 66 expanded dossiers include 38 MCU theatrical films; other titles have compact summaries or review-required overviews. Selected contemporary checks:
-- Disney+ official Doomsday collection and release date: https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday
-- Disney official film information: https://movies.disney.com/avengers-doomsday
-- Spider-Man: Brand New Day official synopsis: https://spidermanbrandnewday.movie/synopsis/
-- Brand New Day ending: https://www.nme.com/news/film/spider-man-brand-new-day-ending-explained-peter-parker-3959873
-- VisionQuest ending: https://www.gamesradar.com/entertainment/marvel-tv-shows/visionquest-episode-8-ending-explained-who-dies/
-- VisionQuest family and unresolved story: https://www.tvline.com/2313041/visionquest-finale-recap-elizabeth-olsen-return-wanda-scarlet-witch/
+99 curated titles and 44 character profiles; 99 bilingual recap drafts of varying depth. Not exhaustive across every Marvel adaptation. Existing 92 entries were not independently fact-checked line by line. Seven previously provisional/overview entries now have sourced, finale-focused summaries. Fan recommendations are optional, not confirmed Doomsday prerequisites. Disney+ picks reflect its November 25 article; Loki is represented by both seasons.
 
-Do not treat fan interpretations, recommendations, post-credit hints or character continuity links as confirmed future film events. Official film posters are not included; the artwork is original symbolic illustration.
+Release date and cast: https://movies.disney.com/avengers-doomsday
+Disney+ recommendations: https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday
+What If S3: https://www.comingsoon.net/guides/news/1898691-what-if-season-3-ending-explained-peggy-carter-eminence
+Friendly Neighborhood Spider-Man: https://www.gamesradar.com/entertainment/marvel-tv-shows/your-friendly-neighborhood-spider-man-ending-explained-marvel-venom-the-watcher-richard-parker/
+Eyes of Wakanda: https://ew.com/eyes-of-wakanda-ending-black-panther-tie-in-explained-todd-harris-11782521
+Marvel Zombies: https://www.gamesradar.com/entertainment/marvel-tv-shows/marvel-zombies-ending-explained-scarlet-witch-blade-knight-cure/
+Daredevil BA S2: https://www.gamesradar.com/entertainment/marvel-tv-shows/daredevil-born-again-season-2-ending-explained-who-dies/
+Punisher: https://www.disneyplus.com/explore/articles/daredevil-born-again-season-2
+Punisher ending: https://www.gamesradar.com/entertainment/marvel-tv-shows/punisher-one-last-kill-ending-explained-who-dies/
+X-Men 97 S2: https://www.thewrap.com/creative-content/tv-shows/x-men-97-season-2-episode-9-ending-credits-scene-explained/
+Character references: https://www.marvel.com/characters/
+Brand New Day: https://spidermanbrandnewday.movie/synopsis/
+VisionQuest: https://www.gamesradar.com/entertainment/marvel-tv-shows/visionquest-episode-8-ending-explained-who-dies/
 
-Vol. 06 character references: https://www.marvel.com/characters/ ; https://www.marvel.com/characters/loki/ ; https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/ ; https://www.marvel.com/characters/spider-man-peter-parker/ . Character descriptions are original draft summaries. Official photos not embedded; artwork consists of original stylized identifiers.
-
-Vol. 08: 26 structured bilingual editorial recap drafts based on existing catalog and general plot knowledge; no independent full-plot verification. Actor photo reference: https://commons.wikimedia.org/wiki/File:Robert_Downey_Jr._2014_Comic-Con.jpg — Gage Skidmore, CC BY-SA 2.0. Optional link only; not bundled.
+TMDB media is fetched during deployment. Actor photos are not necessarily in-character images. Illustrations are fallback assets. No payment collection; optional creator tips pending licensing clarification.

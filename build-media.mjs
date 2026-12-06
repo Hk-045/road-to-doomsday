@@ -113,7 +113,7 @@ if(token && !Object.keys(media.titles).length)throw Error('No TMDB title images 
 for(const [id,v] of Object.entries(manual.titles||{})){if(!catalog.some(x=>x.id===id)||!v.source||!v.permission)continue;const a={...media.titles[id]};for(const k of ['poster','posterLarge','backdrop'])if(safeUrl(v[k]))a[k]=v[k];if(a.poster&&!a.posterLarge)a.posterLarge=a.poster;a.source=v.source;a.permission=v.permission;media.titles[id]=a;}
 for(const [id,v] of Object.entries(manual.characters||{})){if(!codex.some(x=>x.id===id)||!v.source||!v.permission||!safeUrl(v.url))continue;media.characters[id]={url:v.url,kind:'character',source:v.source,permission:v.permission};}
 const output=path.join(cwd,'dist');await fs.rm(output,{recursive:true,force:true});await fs.mkdir(output,{recursive:true});
-for(const f of ['index.html','style.css','catalog.js','expanded.js','codex.js','app.js','codex-ui.js','favicon.svg','content-sources.txt','media-ui.js'])await fs.copyFile(path.join(cwd,f),path.join(output,f));
+for(const f of ['index.html','style.css','catalog.js','expanded.js','codex.js','app.js','codex-ui.js','favicon.svg','content-sources.txt','media-ui.js','share-card.png','robots.txt','sitemap.xml'])await fs.copyFile(path.join(cwd,f),path.join(output,f));
 try{await fs.cp(path.join(cwd,'assets'),path.join(output,'assets'),{recursive:true})}catch(e){if(e.code!=='ENOENT')throw e;}
 const js='window.MEDIA = '+JSON.stringify(media,null,2)+';\n';await fs.writeFile(path.join(output,'media.js'),js);
 console.log('Characters without photos: '+codex.filter(c=>!media.characters[c.id]).map(c=>c.id).join(', '));

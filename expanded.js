@@ -3494,5 +3494,215 @@ window.EXPANDED = {
         "Trevor Slattery uska dost banta hai aur Simon ki powers expose kar sakne wale incident ka blame leta hai. Simon career mein successful hota hai par Trevor ko custody se rescue karne laut aata hai."
       ]
     ]
+  },
+  "what-if-3": {
+    "en": [
+      [
+        "Different worlds",
+        "The final anthology season explores alternate outcomes, from heroes in giant armor to surprising combinations of familiar identities. These are not events that happened to the main MCU Avengers."
+      ],
+      [
+        "The Watcher on trial",
+        "Uatu faces punishment from other Watchers because he has repeatedly helped people instead of merely observing them. Captain Carter and allies Kahhori, Byrdie and Storm try to rescue him."
+      ],
+      [
+        "The final choice",
+        "Peggy sacrifices herself to bring the conflict to an end. Her allies survive and Uatu offers the defeated Watchers a different way to understand the lives they observe."
+      ]
+    ],
+    "hi": [
+      [
+        "Different worlds",
+        "Final season mein alternate realities explore hoti hain, giant armor wale heroes aur familiar characters ke naye versions ke saath. Ye main MCU Avengers ki history nahi hai."
+      ],
+      [
+        "The Watcher on trial",
+        "Uatu ne sirf dekhne ki oath todkar logon ki help ki thi. Isliye doosre Watchers usko punish karna chahte hain. Captain Carter, Kahhori, Byrdie aur Storm uski help karte hain."
+      ],
+      [
+        "The final choice",
+        "Peggy apne doston ko bachane ke liye sacrifice karti hai. Uatu defeated Watchers ko life ko ek naye nazariye se samajhne ka chance deta hai."
+      ]
+    ]
+  },
+  "spider-friendly": {
+    "en": [
+      [
+        "A different Peter Parker",
+        "This animated Peter begins his superhero journey in a separate continuity. Norman Osborn becomes an influential mentor, rather than the MCU films’ Tony Stark."
+      ],
+      [
+        "Learning responsibility",
+        "Peter has to balance school, friendships, and hero work while deciding what kind of guidance he can trust. His choices matter more than the technology offered to him."
+      ],
+      [
+        "The portal confrontation",
+        "Spider-Man and Doctor Strange stop a symbiote threat by returning it through a portal. The finale leaves room for more adventures, without establishing that this Peter is Tom Holland’s version."
+      ]
+    ],
+    "hi": [
+      [
+        "A different Peter Parker",
+        "Ye animated Peter ek alag universe ka hai. Tony Stark ki jagah Norman Osborn uska influential mentor banta hai."
+      ],
+      [
+        "Learning responsibility",
+        "Peter school, dosti aur superhero life balance karta hai. Usko decide karna hai ki kis mentor par trust kare aur apni responsibility kaise nibhaye."
+      ],
+      [
+        "The portal confrontation",
+        "Spider-Man aur Doctor Strange symbiote ko portal ke through wapas bhejte hain. Aage ki story open hai, lekin ye Tom Holland wala Peter nahi hai."
+      ]
+    ]
+  },
+  "eyes-wakanda": {
+    "en": [
+      [
+        "Wakanda before the films",
+        "The anthology follows agents from different historical periods recovering vibranium objects. Their duty raises a larger question: can a nation protect itself by remaining isolated?"
+      ],
+      [
+        "A warning from the future",
+        "In the final mission, Tafari and Kuda encounter a future Black Panther who warns them that isolation will leave Earth vulnerable. The fate of a recovered axe becomes important to changing that future."
+      ],
+      [
+        "The connection to Black Panther",
+        "The axe is the object Killmonger encounters in the museum in Black Panther. The story connects the past to T’Challa’s eventual decision to open Wakanda to the wider world."
+      ]
+    ],
+    "hi": [
+      [
+        "Wakanda before the films",
+        "Alag historical periods mein Wakandan agents vibranium artifacts recover karte hain. Main sawaal hai ki kya isolation se Wakanda hamesha safe reh sakta hai?"
+      ],
+      [
+        "A warning from the future",
+        "Final mission mein Tafari aur Kuda future ki Black Panther se milte hain. Woh batati hai ki isolation se Earth khatre mein pad sakti hai. Ek axe future badalne mein important ban jata hai."
+      ],
+      [
+        "The connection to Black Panther",
+        "Ye wahi axe hai jo Black Panther movie mein Killmonger museum mein dekhta hai. Story Wakanda ke past ko T’Challa ke duniya ke liye borders kholne ke decision se connect karti hai."
+      ]
+    ]
+  },
+  "marvel-zombies": {
+    "en": [
+      [
+        "A broken alternate Earth",
+        "The animated story continues the zombie premise from What If...? Survivors including Kamala Khan search for a way to resist the undead. This is not the main MCU timeline."
+      ],
+      [
+        "The battle for reality",
+        "At Kamar-Taj, Wanda seeks control of the Infinity Stones’ power held by Hulk. Kamala joins the resistance, but the defenders are overwhelmed and Wanda persuades her to cooperate."
+      ],
+      [
+        "An unsettling ending",
+        "Kamala appears to return to ordinary life. Disturbing glimpses and Riri’s warning suggest the apparent cure is an illusion, not a real victory over the outbreak."
+      ]
+    ],
+    "hi": [
+      [
+        "A broken alternate Earth",
+        "What If ke zombie universe mein Kamala Khan aur baaki survivors undead threat se ladne ka raasta dhoondhte hain. Ye main MCU timeline nahi hai."
+      ],
+      [
+        "The battle for reality",
+        "Kamar-Taj mein Wanda Hulk ke paas maujood Infinity Stones ki power chahti hai. Kamala resistance join karti hai, lekin defenders haarne lagte hain aur Wanda usko cooperate karne ke liye convince karti hai."
+      ],
+      [
+        "An unsettling ending",
+        "Kamala ko lagta hai normal life wapas aa gayi. Lekin reality glitch hoti hai aur Riri warn karti hai ki ye illusion hai; outbreak sach mein khatam nahi hua."
+      ]
+    ]
+  },
+  "daredevil-ba-2": {
+    "en": [
+      [
+        "A city under Fisk",
+        "Mayor Fisk’s campaign against vigilantes puts Matt and his allies in conflict with the city’s institutions. The resistance challenges the mayor’s abuse of authority."
+      ],
+      [
+        "The public revelation",
+        "Matt identifies himself as Daredevil during the court proceedings and exposes Fisk’s criminal conduct. The case against Karen collapses as the mayor’s political position unravels."
+      ],
+      [
+        "A victory with consequences",
+        "Fisk loses his position, but Matt’s own actions catch up with him: he is arrested and imprisoned. Jessica Jones and Luke Cage also reconnect. Frank Castle does not appear in this season."
+      ]
+    ],
+    "hi": [
+      [
+        "A city under Fisk",
+        "Mayor Fisk vigilantes ke against crackdown karta hai. Matt aur uske allies city ke institutions aur Fisk ke power misuse ke khilaaf resist karte hain."
+      ],
+      [
+        "The public revelation",
+        "Court mein Matt publicly reveal karta hai ki woh Daredevil hai aur Fisk ke crimes expose karta hai. Karen ke against case khatam hota hai aur Fisk ki power tootne lagti hai."
+      ],
+      [
+        "A victory with consequences",
+        "Fisk ki position chali jati hai, lekin Matt ko bhi apne actions ka consequence face karna padta hai: woh arrest hokar jail jata hai. Jessica Jones aur Luke Cage reconnect karte hain. Frank Castle season mein nahi aata."
+      ]
+    ]
+  },
+  "punisher-one": {
+    "en": [
+      [
+        "Life after revenge",
+        "Frank Castle is exhausted by grief and questions whether he has any purpose left beyond revenge. The standalone special returns to his personal struggle rather than a multiverse conflict."
+      ],
+      [
+        "A new choice",
+        "Ma Gnucci targets Frank. When innocent people are endangered, he chooses to protect a local family instead of pursuing her."
+      ],
+      [
+        "The Punisher returns",
+        "Helping the family gives Frank a reason to keep going. He takes up his vigilante identity again. There is no credits scene establishing a direct Spider-Man crossover."
+      ]
+    ],
+    "hi": [
+      [
+        "Life after revenge",
+        "Frank Castle grief aur revenge se thak chuka hai. Woh apni life ka purpose question karta hai. Ye standalone special uski personal struggle par hai, multiverse par nahi."
+      ],
+      [
+        "A new choice",
+        "Ma Gnucci Frank ko target karti hai. Jab innocent log danger mein hote hain, Frank uske peeche jaane ke bajaye ek local family ko bachata hai."
+      ],
+      [
+        "The Punisher returns",
+        "Family ko bachane ke baad Frank ko aage badhne ka reason milta hai. Woh Punisher identity wapas apnata hai. Koi credits scene direct Spider-Man crossover establish nahi karta."
+      ]
+    ]
+  },
+  "xmen97-2": {
+    "en": [
+      [
+        "Mutants across time",
+        "The animated X-Men continue after the team was scattered through time. Apocalypse becomes the central threat, and Gambit returns under his influence as Death."
+      ],
+      [
+        "Saving Gambit",
+        "The teams disagree over whether Gambit must die to stop Apocalypse. Rogue gains power from Eson and frees Gambit, sealing Apocalypse’s essence away."
+      ],
+      [
+        "The cost of victory",
+        "Nightcrawler offers his life in place of Rogue’s. The credits tease Mystique taking Valerie Cooper’s identity. These are animated-universe events, not confirmed history for the live-action X-Men."
+      ]
+    ],
+    "hi": [
+      [
+        "Mutants across time",
+        "Animated X-Men time mein alag ho gaye the. Apocalypse central threat banta hai aur Gambit uske influence mein Death ke roop mein wapas aata hai."
+      ],
+      [
+        "Saving Gambit",
+        "Teams disagree karti hain ki Apocalypse ko rokne ke liye Gambit ko marna zaroori hai ya nahi. Rogue Eson se power lekar Gambit ko free karti hai aur Apocalypse ki essence seal kar deti hai."
+      ],
+      [
+        "The cost of victory",
+        "Nightcrawler Rogue ki jagah apni life sacrifice karta hai. Credits mein Mystique Valerie Cooper ki identity leti dikhai deti hai. Ye animated universe ki events hain, live-action X-Men ki confirmed history nahi."
+      ]
+    ]
   }
 };

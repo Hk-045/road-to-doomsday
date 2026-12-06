@@ -3462,10 +3462,10 @@ window.CATALOG = [
       "what-if-2"
     ],
     "intro": "What If...? Season 3 — MCU story guide.",
-    "quick_en": "The anthology follows further alternate realities, including an Avengers team using giant armor and unexpected versions of heroes. The Watcher is judged for intervening in events; his allies come to his aid.",
-    "full_en": "The anthology follows further alternate realities, including an Avengers team using giant armor and unexpected versions of heroes. The Watcher is judged for intervening in events; his allies come to his aid. The season closes the Watcher's animated story while maintaining its separate multiversal setting.",
-    "quick_hi": "Anthology aur alternate realities dikhati hai, jahan giant armor wale Avengers aur unexpected heroes milte hain. Watcher ko events mein intervene karne ke liye judge kiya jata hai; allies uski help karte hain.",
-    "full_hi": "Anthology aur alternate realities dikhati hai, jahan giant armor wale Avengers aur unexpected heroes milte hain. Watcher ko events mein intervene karne ke liye judge kiya jata hai; allies uski help karte hain. Season Watcher ki animated story close karta hai, main timeline se alag.",
+    "quick_en": "The final anthology season explores alternate outcomes, from heroes in giant armor to surprising combinations of familiar identities. These are not events that happened to the main MCU Avengers.",
+    "full_en": "The final anthology season explores alternate outcomes, from heroes in giant armor to surprising combinations of familiar identities. These are not events that happened to the main MCU Avengers. Uatu faces punishment from other Watchers because he has repeatedly helped people instead of merely observing them. Captain Carter and allies Kahhori, Byrdie and Storm try to rescue him. Peggy sacrifices herself to bring the conflict to an end. Her allies survive and Uatu offers the defeated Watchers a different way to understand the lives they observe.",
+    "quick_hi": "Final season mein alternate realities explore hoti hain, giant armor wale heroes aur familiar characters ke naye versions ke saath. Ye main MCU Avengers ki history nahi hai.",
+    "full_hi": "Final season mein alternate realities explore hoti hain, giant armor wale heroes aur familiar characters ke naye versions ke saath. Ye main MCU Avengers ki history nahi hai. Uatu ne sirf dekhne ki oath todkar logon ki help ki thi. Isliye doosre Watchers usko punish karna chahte hain. Captain Carter, Kahhori, Byrdie aur Storm uski help karte hain. Peggy apne doston ko bachane ke liye sacrifice karti hai. Uatu defeated Watchers ko life ko ek naye nazariye se samajhne ka chance deta hai.",
     "characters": [
       "The Watcher",
       "Captain Carter",
@@ -3473,14 +3473,12 @@ window.CATALOG = [
       "Storm"
     ],
     "remember": [
-      "The Watcher is judged for intervening in events; his allies come to his aid.",
-      "The season closes the Watcher's animated story while maintaining its separate multiversal setting."
+      "Peggy sacrifices herself to bring the conflict to an end. Her allies survive and Uatu offers the defeated Watchers a different way to understand the lives they observe."
     ],
     "remember_hi": [
-      "Watcher ko events mein intervene karne ke liye judge kiya jata hai; allies uski help karte hain.",
-      "Season Watcher ki animated story close karta hai, main timeline se alag."
+      "Peggy apne doston ko bachane ke liye sacrifice karti hai. Uatu defeated Watchers ko life ko ek naye nazariye se samajhne ka chance deta hai."
     ],
-    "review": "overview",
+    "review": "draft",
     "official": false,
     "essential": false,
     "reading": 1,
@@ -3501,24 +3499,22 @@ window.CATALOG = [
     "mark": "YFN",
     "requires": [],
     "intro": "Your Friendly Neighborhood Spider-Man Season 1 — MCU story guide.",
-    "quick_en": "An alternate Peter Parker balances school with his early superhero career, aided by Norman Osborn rather than Tony Stark. As he encounters new allies and dangerous enemies, Peter learns to question the influence of powerful mentors.",
-    "full_en": "An alternate Peter Parker balances school with his early superhero career, aided by Norman Osborn rather than Tony Stark. As he encounters new allies and dangerous enemies, Peter learns to question the influence of powerful mentors. This animated continuity is separate from the theatrical MCU Spider-Man.",
-    "quick_hi": "Alternate Peter school aur early superhero career balance karta hai; Tony ki jagah Norman Osborn mentor hai. Naye allies aur enemies ke saath Peter powerful mentors ke influence par sawal karta hai.",
-    "full_hi": "Alternate Peter school aur early superhero career balance karta hai; Tony ki jagah Norman Osborn mentor hai. Naye allies aur enemies ke saath Peter powerful mentors ke influence par sawal karta hai. Ye animated continuity theatrical MCU Spider-Man se alag hai.",
+    "quick_en": "This animated Peter begins his superhero journey in a separate continuity. Norman Osborn becomes an influential mentor, rather than the MCU films’ Tony Stark.",
+    "full_en": "This animated Peter begins his superhero journey in a separate continuity. Norman Osborn becomes an influential mentor, rather than the MCU films’ Tony Stark. Peter has to balance school, friendships, and hero work while deciding what kind of guidance he can trust. His choices matter more than the technology offered to him. Spider-Man and Doctor Strange stop a symbiote threat by returning it through a portal. The finale leaves room for more adventures, without establishing that this Peter is Tom Holland’s version.",
+    "quick_hi": "Ye animated Peter ek alag universe ka hai. Tony Stark ki jagah Norman Osborn uska influential mentor banta hai.",
+    "full_hi": "Ye animated Peter ek alag universe ka hai. Tony Stark ki jagah Norman Osborn uska influential mentor banta hai. Peter school, dosti aur superhero life balance karta hai. Usko decide karna hai ki kis mentor par trust kare aur apni responsibility kaise nibhaye. Spider-Man aur Doctor Strange symbiote ko portal ke through wapas bhejte hain. Aage ki story open hai, lekin ye Tom Holland wala Peter nahi hai.",
     "characters": [
       "Peter Parker",
       "Norman Osborn",
       "Nico Minoru"
     ],
     "remember": [
-      "As he encounters new allies and dangerous enemies, Peter learns to question the influence of powerful mentors.",
-      "This animated continuity is separate from the theatrical MCU Spider-Man."
+      "Spider-Man and Doctor Strange stop a symbiote threat by returning it through a portal. The finale leaves room for more adventures, without establishing that this Peter is Tom Holland’s version."
     ],
     "remember_hi": [
-      "Naye allies aur enemies ke saath Peter powerful mentors ke influence par sawal karta hai.",
-      "Ye animated continuity theatrical MCU Spider-Man se alag hai."
+      "Spider-Man aur Doctor Strange symbiote ko portal ke through wapas bhejte hain. Aage ki story open hai, lekin ye Tom Holland wala Peter nahi hai."
     ],
-    "review": "overview",
+    "review": "draft",
     "official": false,
     "essential": false,
     "reading": 1,
@@ -3752,23 +3748,21 @@ window.CATALOG = [
       "black-panther"
     ],
     "intro": "Eyes of Wakanda — MCU story guide.",
-    "quick_en": "Across different historical eras, Wakandan agents retrieve vibranium artifacts that have escaped the country's borders. Their missions explore secrecy, loyalty and the consequences of isolation.",
-    "full_en": "Across different historical eras, Wakandan agents retrieve vibranium artifacts that have escaped the country's borders. Their missions explore secrecy, loyalty and the consequences of isolation. The animated anthology expands Wakanda's history rather than continuing one modern hero's plot.",
-    "quick_hi": "Different historical eras mein Wakandan agents border ke bahar gaye vibranium artifacts recover karte hain. Missions secrecy, loyalty aur isolation ke consequences explore karti hain.",
-    "full_hi": "Different historical eras mein Wakandan agents border ke bahar gaye vibranium artifacts recover karte hain. Missions secrecy, loyalty aur isolation ke consequences explore karti hain. Ye animated anthology Wakanda ki history expand karti hai, kisi ek modern hero ki continuation nahi.",
+    "quick_en": "The anthology follows agents from different historical periods recovering vibranium objects. Their duty raises a larger question: can a nation protect itself by remaining isolated?",
+    "full_en": "The anthology follows agents from different historical periods recovering vibranium objects. Their duty raises a larger question: can a nation protect itself by remaining isolated? In the final mission, Tafari and Kuda encounter a future Black Panther who warns them that isolation will leave Earth vulnerable. The fate of a recovered axe becomes important to changing that future. The axe is the object Killmonger encounters in the museum in Black Panther. The story connects the past to T’Challa’s eventual decision to open Wakanda to the wider world.",
+    "quick_hi": "Alag historical periods mein Wakandan agents vibranium artifacts recover karte hain. Main sawaal hai ki kya isolation se Wakanda hamesha safe reh sakta hai?",
+    "full_hi": "Alag historical periods mein Wakandan agents vibranium artifacts recover karte hain. Main sawaal hai ki kya isolation se Wakanda hamesha safe reh sakta hai? Final mission mein Tafari aur Kuda future ki Black Panther se milte hain. Woh batati hai ki isolation se Earth khatre mein pad sakti hai. Ek axe future badalne mein important ban jata hai. Ye wahi axe hai jo Black Panther movie mein Killmonger museum mein dekhta hai. Story Wakanda ke past ko T’Challa ke duniya ke liye borders kholne ke decision se connect karti hai.",
     "characters": [
       "Wakandan War Dogs",
       "Hatut Zeraze"
     ],
     "remember": [
-      "Their missions explore secrecy, loyalty and the consequences of isolation.",
-      "The animated anthology expands Wakanda's history rather than continuing one modern hero's plot."
+      "The axe is the object Killmonger encounters in the museum in Black Panther. The story connects the past to T’Challa’s eventual decision to open Wakanda to the wider world."
     ],
     "remember_hi": [
-      "Missions secrecy, loyalty aur isolation ke consequences explore karti hain.",
-      "Ye animated anthology Wakanda ki history expand karti hai, kisi ek modern hero ki continuation nahi."
+      "Ye wahi axe hai jo Black Panther movie mein Killmonger museum mein dekhta hai. Story Wakanda ke past ko T’Challa ke duniya ke liye borders kholne ke decision se connect karti hai."
     ],
-    "review": "overview",
+    "review": "draft",
     "official": false,
     "essential": false,
     "reading": 1,
@@ -3791,10 +3785,10 @@ window.CATALOG = [
       "what-if-1"
     ],
     "intro": "Marvel Zombies — MCU story guide.",
-    "quick_en": "In an alternate reality devastated by a zombie outbreak, surviving heroes attempt to find help and confront overwhelming undead threats. Familiar MCU characters appear in a radically altered world.",
-    "full_en": "In an alternate reality devastated by a zombie outbreak, surviving heroes attempt to find help and confront overwhelming undead threats. Familiar MCU characters appear in a radically altered world. The story is an alternate-universe horror adventure, not an event in the main MCU continuity.",
-    "quick_hi": "Zombie outbreak se devastated alternate reality mein surviving heroes help dhoondhte hain aur undead threats face karte hain. Familiar MCU characters bilkul badle hue world mein milte hain.",
-    "full_hi": "Zombie outbreak se devastated alternate reality mein surviving heroes help dhoondhte hain aur undead threats face karte hain. Familiar MCU characters bilkul badle hue world mein milte hain. Ye alternate-universe horror adventure hai, main MCU continuity ka event nahi.",
+    "quick_en": "The animated story continues the zombie premise from What If...? Survivors including Kamala Khan search for a way to resist the undead. This is not the main MCU timeline.",
+    "full_en": "The animated story continues the zombie premise from What If...? Survivors including Kamala Khan search for a way to resist the undead. This is not the main MCU timeline. At Kamar-Taj, Wanda seeks control of the Infinity Stones’ power held by Hulk. Kamala joins the resistance, but the defenders are overwhelmed and Wanda persuades her to cooperate. Kamala appears to return to ordinary life. Disturbing glimpses and Riri’s warning suggest the apparent cure is an illusion, not a real victory over the outbreak.",
+    "quick_hi": "What If ke zombie universe mein Kamala Khan aur baaki survivors undead threat se ladne ka raasta dhoondhte hain. Ye main MCU timeline nahi hai.",
+    "full_hi": "What If ke zombie universe mein Kamala Khan aur baaki survivors undead threat se ladne ka raasta dhoondhte hain. Ye main MCU timeline nahi hai. Kamar-Taj mein Wanda Hulk ke paas maujood Infinity Stones ki power chahti hai. Kamala resistance join karti hai, lekin defenders haarne lagte hain aur Wanda usko cooperate karne ke liye convince karti hai. Kamala ko lagta hai normal life wapas aa gayi. Lekin reality glitch hoti hai aur Riri warn karti hai ki ye illusion hai; outbreak sach mein khatam nahi hua.",
     "characters": [
       "Kamala Khan",
       "Kate Bishop",
@@ -3802,14 +3796,12 @@ window.CATALOG = [
       "Wanda Maximoff"
     ],
     "remember": [
-      "Familiar MCU characters appear in a radically altered world.",
-      "The story is an alternate-universe horror adventure, not an event in the main MCU continuity."
+      "Kamala appears to return to ordinary life. Disturbing glimpses and Riri’s warning suggest the apparent cure is an illusion, not a real victory over the outbreak."
     ],
     "remember_hi": [
-      "Familiar MCU characters bilkul badle hue world mein milte hain.",
-      "Ye alternate-universe horror adventure hai, main MCU continuity ka event nahi."
+      "Kamala ko lagta hai normal life wapas aa gayi. Lekin reality glitch hoti hai aur Riri warn karti hai ki ye illusion hai; outbreak sach mein khatam nahi hua."
     ],
-    "review": "overview",
+    "review": "draft",
     "official": false,
     "essential": false,
     "reading": 1,
@@ -3872,24 +3864,22 @@ window.CATALOG = [
       "daredevil-ba-1"
     ],
     "intro": "Daredevil: Born Again Season 2 — MCU story guide.",
-    "quick_en": "Matt continues his fight against Mayor Fisk's campaign to control New York and suppress masked vigilantes. His allies and the city's resistance become central to the struggle.",
-    "full_en": "Matt continues his fight against Mayor Fisk's campaign to control New York and suppress masked vigilantes. His allies and the city's resistance become central to the struggle. This entry is a provisional season overview; a verified ending recap is still needed.",
-    "quick_hi": "Matt Mayor Fisk ke New York control aur masked vigilantes suppress karne ke campaign se ladta rehta hai. Allies aur city resistance important hote hain.",
-    "full_hi": "Matt Mayor Fisk ke New York control aur masked vigilantes suppress karne ke campaign se ladta rehta hai. Allies aur city resistance important hote hain. Ye provisional season overview hai; ending ka verified recap abhi chahiye.",
+    "quick_en": "Mayor Fisk’s campaign against vigilantes puts Matt and his allies in conflict with the city’s institutions. The resistance challenges the mayor’s abuse of authority.",
+    "full_en": "Mayor Fisk’s campaign against vigilantes puts Matt and his allies in conflict with the city’s institutions. The resistance challenges the mayor’s abuse of authority. Matt identifies himself as Daredevil during the court proceedings and exposes Fisk’s criminal conduct. The case against Karen collapses as the mayor’s political position unravels. Fisk loses his position, but Matt’s own actions catch up with him: he is arrested and imprisoned. Jessica Jones and Luke Cage also reconnect. Frank Castle does not appear in this season.",
+    "quick_hi": "Mayor Fisk vigilantes ke against crackdown karta hai. Matt aur uske allies city ke institutions aur Fisk ke power misuse ke khilaaf resist karte hain.",
+    "full_hi": "Mayor Fisk vigilantes ke against crackdown karta hai. Matt aur uske allies city ke institutions aur Fisk ke power misuse ke khilaaf resist karte hain. Court mein Matt publicly reveal karta hai ki woh Daredevil hai aur Fisk ke crimes expose karta hai. Karen ke against case khatam hota hai aur Fisk ki power tootne lagti hai. Fisk ki position chali jati hai, lekin Matt ko bhi apne actions ka consequence face karna padta hai: woh arrest hokar jail jata hai. Jessica Jones aur Luke Cage reconnect karte hain. Frank Castle season mein nahi aata.",
     "characters": [
       "Matt Murdock",
       "Wilson Fisk",
       "Karen Page"
     ],
     "remember": [
-      "His allies and the city's resistance become central to the struggle.",
-      "This entry is a provisional season overview; a verified ending recap is still needed."
+      "Fisk loses his position, but Matt’s own actions catch up with him: he is arrested and imprisoned. Jessica Jones and Luke Cage also reconnect. Frank Castle does not appear in this season."
     ],
     "remember_hi": [
-      "Allies aur city resistance important hote hain.",
-      "Ye provisional season overview hai; ending ka verified recap abhi chahiye."
+      "Fisk ki position chali jati hai, lekin Matt ko bhi apne actions ka consequence face karna padta hai: woh arrest hokar jail jata hai. Jessica Jones aur Luke Cage reconnect karte hain. Frank Castle season mein nahi aata."
     ],
-    "review": "provisional",
+    "review": "draft",
     "official": false,
     "essential": false,
     "reading": 1,
@@ -3909,25 +3899,24 @@ window.CATALOG = [
     "color": "6fba6f",
     "mark": "POL",
     "requires": [
-      "punisher-2"
+      "punisher-2",
+      "daredevil-ba-1"
     ],
     "intro": "The Punisher: One Last Kill — MCU story guide.",
-    "quick_en": "Frank Castle returns in a standalone Punisher special exploring the cost of his violent mission. This entry is a provisional overview pending a verified full-plot recap.",
-    "full_en": "Frank Castle returns in a standalone Punisher special exploring the cost of his violent mission. This entry is a provisional overview pending a verified full-plot recap.",
-    "quick_hi": "Frank Castle standalone Punisher special mein apne violent mission ki cost face karta hai. Ye provisional overview hai; verified full-plot recap abhi chahiye.",
-    "full_hi": "Frank Castle standalone Punisher special mein apne violent mission ki cost face karta hai. Ye provisional overview hai; verified full-plot recap abhi chahiye.",
+    "quick_en": "Frank Castle is exhausted by grief and questions whether he has any purpose left beyond revenge. The standalone special returns to his personal struggle rather than a multiverse conflict.",
+    "full_en": "Frank Castle is exhausted by grief and questions whether he has any purpose left beyond revenge. The standalone special returns to his personal struggle rather than a multiverse conflict. Ma Gnucci targets Frank. When innocent people are endangered, he chooses to protect a local family instead of pursuing her. Helping the family gives Frank a reason to keep going. He takes up his vigilante identity again. There is no credits scene establishing a direct Spider-Man crossover.",
+    "quick_hi": "Frank Castle grief aur revenge se thak chuka hai. Woh apni life ka purpose question karta hai. Ye standalone special uski personal struggle par hai, multiverse par nahi.",
+    "full_hi": "Frank Castle grief aur revenge se thak chuka hai. Woh apni life ka purpose question karta hai. Ye standalone special uski personal struggle par hai, multiverse par nahi. Ma Gnucci Frank ko target karti hai. Jab innocent log danger mein hote hain, Frank uske peeche jaane ke bajaye ek local family ko bachata hai. Family ko bachane ke baad Frank ko aage badhne ka reason milta hai. Woh Punisher identity wapas apnata hai. Koi credits scene direct Spider-Man crossover establish nahi karta.",
     "characters": [
       "Frank Castle"
     ],
     "remember": [
-      "Frank Castle returns in a standalone Punisher special exploring the cost of his violent mission.",
-      "This entry is a provisional overview pending a verified full-plot recap."
+      "Helping the family gives Frank a reason to keep going. He takes up his vigilante identity again. There is no credits scene establishing a direct Spider-Man crossover."
     ],
     "remember_hi": [
-      "Frank Castle standalone Punisher special mein apne violent mission ki cost face karta hai.",
-      "Ye provisional overview hai; verified full-plot recap abhi chahiye."
+      "Family ko bachane ke baad Frank ko aage badhne ka reason milta hai. Woh Punisher identity wapas apnata hai. Koi credits scene direct Spider-Man crossover establish nahi karta."
     ],
-    "review": "provisional",
+    "review": "draft",
     "official": false,
     "essential": false,
     "reading": 1,
@@ -3948,7 +3937,8 @@ window.CATALOG = [
     "mark": "SMB",
     "requires": [
       "no-way-home",
-      "thunderbolts"
+      "thunderbolts",
+      "punisher-one"
     ],
     "intro": "Spider-Man: Brand New Day — MCU story guide.",
     "quick_en": "Several years after Strange's spell, Peter protects New York while keeping his distance from MJ and Ned, who no longer remember him. His isolation coincides with unsettling physical changes, including powers he struggles to control. Attacks involving the Department of Damage Control bring him into a new investigation.",
@@ -3993,10 +3983,10 @@ window.CATALOG = [
       "xmen97-1"
     ],
     "intro": "X-Men '97 Season 2 — X-Men story guide.",
-    "quick_en": "The animated team's story continues after the first season's timeline disruption. This is a provisional listing, not a verified full season recap.",
-    "full_en": "The animated team's story continues after the first season's timeline disruption. This is a provisional listing, not a verified full season recap.",
-    "quick_hi": "First season ke timeline disruption ke baad animated team ki story continue hoti hai. Ye provisional listing hai, verified full season recap nahi.",
-    "full_hi": "First season ke timeline disruption ke baad animated team ki story continue hoti hai. Ye provisional listing hai, verified full season recap nahi.",
+    "quick_en": "The animated X-Men continue after the team was scattered through time. Apocalypse becomes the central threat, and Gambit returns under his influence as Death.",
+    "full_en": "The animated X-Men continue after the team was scattered through time. Apocalypse becomes the central threat, and Gambit returns under his influence as Death. The teams disagree over whether Gambit must die to stop Apocalypse. Rogue gains power from Eson and frees Gambit, sealing Apocalypse’s essence away. Nightcrawler offers his life in place of Rogue’s. The credits tease Mystique taking Valerie Cooper’s identity. These are animated-universe events, not confirmed history for the live-action X-Men.",
+    "quick_hi": "Animated X-Men time mein alag ho gaye the. Apocalypse central threat banta hai aur Gambit uske influence mein Death ke roop mein wapas aata hai.",
+    "full_hi": "Animated X-Men time mein alag ho gaye the. Apocalypse central threat banta hai aur Gambit uske influence mein Death ke roop mein wapas aata hai. Teams disagree karti hain ki Apocalypse ko rokne ke liye Gambit ko marna zaroori hai ya nahi. Rogue Eson se power lekar Gambit ko free karti hai aur Apocalypse ki essence seal kar deti hai. Nightcrawler Rogue ki jagah apni life sacrifice karta hai. Credits mein Mystique Valerie Cooper ki identity leti dikhai deti hai. Ye animated universe ki events hain, live-action X-Men ki confirmed history nahi.",
     "characters": [
       "Cyclops",
       "Jean Grey",
@@ -4004,14 +3994,12 @@ window.CATALOG = [
       "Storm"
     ],
     "remember": [
-      "The animated team's story continues after the first season's timeline disruption.",
-      "This is a provisional listing, not a verified full season recap."
+      "Nightcrawler offers his life in place of Rogue’s. The credits tease Mystique taking Valerie Cooper’s identity. These are animated-universe events, not confirmed history for the live-action X-Men."
     ],
     "remember_hi": [
-      "First season ke timeline disruption ke baad animated team ki story continue hoti hai.",
-      "Ye provisional listing hai, verified full season recap nahi."
+      "Nightcrawler Rogue ki jagah apni life sacrifice karta hai. Credits mein Mystique Valerie Cooper ki identity leti dikhai deti hai. Ye animated universe ki events hain, live-action X-Men ki confirmed history nahi."
     ],
-    "review": "provisional",
+    "review": "draft",
     "official": false,
     "essential": false,
     "reading": 1,
