@@ -1,38 +1,536 @@
-// Original editorial draft recaps; independent review still required before launch.
 window.EXPANDED = {
-'endgame':{
- en:[['The world after the Snap','Thanos has erased half of all life, including many of the Avengers. The surviving heroes find him, but discover that he has destroyed the Infinity Stones. Five years later, the universe is still struggling with the loss. Natasha coordinates the remaining team while Steve helps people deal with grief. Tony has built a quiet life with Pepper and their daughter.'],['One last chance','Scott Lang returns from the Quantum Realm and suggests that its strange relationship with time might help them retrieve the Stones from the past. The Avengers reunite and divide into teams. Their mission is not to rewrite their own history, but to collect the Stones from earlier points in time and bring them back to the present. Natasha sacrifices herself on Vormir so Clint can obtain the Soul Stone.'],['The ending','Bruce uses the collected Stones to restore the people who vanished. A past version of Thanos then arrives with his army. The restored heroes join the battle, and Tony takes the Stones and uses them to defeat Thanos, sacrificing his own life. Steve returns the Stones and chooses to live with Peggy in the past; as an old man, he gives his shield to Sam Wilson.'],['Why this matters','The world has lost Tony and Natasha, and Steve has stepped away. Wanda has returned but Vision is still dead. The 2012 Loki escaped with the Tesseract during the time heist, setting up his series. Sam now carries the responsibility of Captain America. These are different branches of the post-Endgame story, not a single mandatory watch order.']],
- hi:[['Snap ke baad duniya','Thanos ne universe ki aadhi life gayab kar di hai, jisme kaafi Avengers bhi hain. Bache hue heroes Thanos ko dhoondhte hain, lekin pata chalta hai ki usne Infinity Stones destroy kar diye. Paanch saal baad bhi duniya loss se recover nahi hui. Natasha team coordinate karti hai, Steve logon ki help karta hai aur Tony Pepper aur apni beti ke saath nayi life jee raha hai.'],['Ek aakhri chance','Scott Lang Quantum Realm se wapas aata hai. Use lagta hai ki time ke ajeeb rules ki wajah se past se Stones laana possible hai. Avengers dobara assemble hote hain. Unka goal apna past badalna nahi, balki purane time points se Stones present mein laana hai. Vormir par Natasha khud ko sacrifice karti hai, jisse Clint Soul Stone le paata hai.'],['Ending samjho','Bruce Stones use karke gayab hue logon ko wapas laata hai. Past ka Thanos apni army ke saath present mein pahunch jaata hai. Wapas aaye heroes battle join karte hain. Tony Stones use karke Thanos ko hara deta hai, lekin khud nahi bachta. Steve Stones return karta hai, Peggy ke saath life jeeta hai aur budhape mein Sam Wilson ko apni shield de deta hai.'],['Aage kyun important hai','Tony aur Natasha ab nahi hain, Steve retire ho gaya hai. Wanda wapas aa gayi hai lekin Vision ab bhi dead hai. Time heist mein 2012 wala Loki Tesseract lekar bhaag gaya tha, wahi Loki series ka starting point hai. Sam ke paas Captain America ki responsibility aa gayi hai. Yahan se alag story branches start hoti hain.']]},
-'wandavision':{
- en:[['A perfect life that is not real','After Endgame, Wanda is grieving Vision, who died before the Snap. She arrives in Westview and, overwhelmed by grief, creates a magical reality around the town. Within it she lives with a version of Vision, and the world resembles changing eras of American sitcoms. The couple have twins, Billy and Tommy. The cheerful setting hides the fact that the real residents have lost control of their own lives.'],['The truth comes out','Outside the barrier, S.W.O.R.D. investigates the strange phenomenon. Monica Rambeau enters the town and eventually develops powers after passing through the barrier repeatedly. Inside, Vision starts noticing contradictions and questioning Wanda. Their neighbor Agnes turns out to be Agatha Harkness, a witch who wants to understand and take Wanda’s unusual magic.'],['The ending','Agatha reveals that Wanda is the Scarlet Witch, capable of chaos magic. Wanda defeats her and chooses to dismantle the Hex, freeing the residents even though it means saying goodbye to her created Vision and children. A rebuilt white Vision survives after recovering memories during a confrontation with the Hex Vision. Wanda later studies the Darkhold, a dangerous book of magic.'],['The next connection','Doctor Strange in the Multiverse of Madness follows Wanda after she has lost her family again. Her desire to find versions of her children and the influence of the Darkhold explain the darker direction of her story. Agatha’s fate also sets up Agatha All Along.']],
- hi:[['Perfect life, lekin sach nahi','Endgame ke baad Wanda Vision ko lose kar chuki hai. Westview pahunchkar grief mein woh apni magic se poore town ke around ek artificial reality bana deti hai. Andar uski Vision ke saath life purane TV sitcoms jaisi dikhti hai. Unke twins Billy aur Tommy bhi hain. Sab happy lagta hai, lekin town ke asli log apni life control nahi kar paa rahe.'],['Sach saamne aata hai','Barrier ke bahar S.W.O.R.D. investigate karti hai. Monica Rambeau baar-baar barrier cross karne ke baad powers develop karti hai. Andar Vision ko weird cheezein notice hoti hain aur woh Wanda se sawaal karta hai. Neighbor Agnes asal mein Agatha Harkness hai, ek witch jo Wanda ki powerful magic ko samajhna aur lena chahti hai.'],['Ending samjho','Agatha batati hai ki Wanda Scarlet Witch hai aur chaos magic use kar sakti hai. Wanda Agatha ko hara kar Hex hata deti hai, jisse town ke log free ho jaate hain. Lekin iske saath usko apne banaye hue Vision aur bachchon ko goodbye kehna padta hai. Rebuilt white Vision memories recover karke survive karta hai. Baad mein Wanda dangerous magic book Darkhold study karti hai.'],['Agli story ka connection','Doctor Strange 2 mein Wanda apne bachchon ko dobara paana chahti hai. Darkhold ka influence aur family ko second time lose karna uski story ke dark turn ko explain karta hai. Agatha ki story aage Agatha All Along mein continue hoti hai.']]},
-'loki-1':{
- en:[['The Loki who escaped','This is not the Loki killed by Thanos in Infinity War. During the Endgame time heist, the Loki from 2012 escapes with the Tesseract. The Time Variance Authority (TVA) captures him for departing from its approved timeline. At the TVA, his magic does not work and the Infinity Stones are powerless. He sees a record of the life he would otherwise have lived, including the death of his mother and his own eventual death.'],['A different mission','Agent Mobius recruits Loki to investigate a dangerous variant of himself. The variant is Sylvie, who has spent years escaping the TVA. Their encounters lead them to question whether the organization really protects free will or simply removes people and realities it does not approve of. They discover that the TVA employees are themselves variants whose memories were taken.'],['The ending','Loki and Sylvie reach the Citadel at the End of Time, where He Who Remains explains that he built the TVA after a war between his variants. He offers them a choice: take his place or risk the return of his dangerous counterparts. Loki wants time to consider the consequences. Sylvie sends him away and kills He Who Remains. The timeline begins branching rapidly. Loki returns to a TVA where Mobius does not recognize him.'],['Remember for Season 2','Variants are alternate versions of people. The TVA had been pruning branches, not simply keeping clocks in order. He Who Remains is dead and the timeline system is destabilized. Loki must now deal with the consequences, while his relationship with Sylvie remains unresolved.']],
- hi:[['Kaunsa Loki hai ye?','Ye Infinity War mein Thanos ke haath se marne wala Loki nahi hai. Endgame ke time heist mein 2012 wala Loki Tesseract lekar escape karta hai. TVA, yani Time Variance Authority, use pakad leti hai kyunki woh approved timeline se hat gaya. TVA ke andar uski magic aur Infinity Stones kaam nahi karte. Use apni possible future life ka record dikhaya jaata hai, jisme uski maa aur uski khud ki death bhi hai.'],['Nayi mission','Mobius naam ka agent Loki ko uske ek dangerous variant ko track karne ke liye recruit karta hai. Ye variant Sylvie hai, jo saalon se TVA se bach rahi hai. Dono ko doubt hone lagta hai ki TVA free will protect karti hai ya sirf un logon aur realities ko remove karti hai jo uske rules follow nahi karte. Pata chalta hai ki TVA employees bhi variants hain, jinki memories hata di gayi thi.'],['Ending samjho','Loki aur Sylvie Citadel at the End of Time pahunchte hain. He Who Remains batata hai ki usne apne variants ki war ke baad TVA banayi thi. Woh choice deta hai: uski jagah system control karo, ya dangerous variants ki return ka risk lo. Loki sochna chahta hai, Sylvie use wapas bhejkar He Who Remains ko maar deti hai. Timelines rapidly branch hone lagti hain aur Loki aisi TVA mein pahunchta hai jahan Mobius use pehchanta nahi.'],['Season 2 ke liye yaad rakho','Variants matlab ek person ke alternate versions. TVA timeline branches prune karti thi. He Who Remains mar chuka hai aur poora system unstable hai. Ab Loki ko consequences handle karne hain aur Sylvie ke saath uski story bhi unresolved hai.']]},
-'loki-2':{
- en:[['Time is breaking','Loki returns to the TVA and begins slipping between different moments in its history. Mobius and engineer Ouroboros help him stabilize. Meanwhile, the growing branches threaten to overload the Temporal Loom, which processes timelines. The TVA is also struggling with what to do now that its original purpose and leadership have been exposed.'],['Trying to fix the system','Loki and the team seek Victor Timely, a variant of He Who Remains, to help improve the Loom. Their attempts fail: the Loom is overwhelmed, and the people and realities around Loki begin to unravel. Loki learns to control his time slipping and repeatedly returns to earlier moments, spending enormous amounts of time learning what is needed to save the system.'],['The ending','Loki eventually understands that the Loom was designed as a failsafe for the Sacred Timeline, and that simply increasing its capacity cannot solve an infinitely branching multiverse. He refuses to accept a choice that requires sacrificing everyone else’s freedom. He destroys the Loom, gathers the dying branches, and uses his power to sustain them. He takes a solitary position at the center of a living tree-like structure of timelines. The TVA changes its mission and monitors dangerous variants.'],['Why it matters','Season 2 transforms Loki from someone seeking a throne into someone accepting a burden for others. The surviving timelines and the TVA provide useful background for later multiverse stories, including Deadpool & Wolverine. The exact role of these events in any unreleased film must remain unconfirmed.']],
- hi:[['Time toot raha hai','Loki TVA wapas aata hai aur alag-alag time moments mein slip karne lagta hai. Mobius aur engineer Ouroboros usko stabilize karne mein help karte hain. Usi time growing branches Temporal Loom par load badha rahi hain. TVA ko bhi decide karna hai ki purani leadership aur lies expose hone ke baad uska actual purpose kya hoga.'],['System fix karne ki koshish','Loki aur team Victor Timely ko dhoondhte hain, jo He Who Remains ka variant hai. Plan hai Loom ki capacity improve karna. Lekin attempts fail hote hain aur Loki ke aas-paas realities aur log unravel hone lagte hain. Loki time slipping control karna seekhta hai aur repeatedly past moments par jaakar bahut time spend karta hai, taaki solution samajh sake.'],['Ending samjho','Loki ko pata chalta hai ki Loom asal mein Sacred Timeline ke liye failsafe tha. Infinite branching ko sirf capacity badhakar handle nahi kar sakte. Woh aisi choice accept nahi karta jisme sabki free will sacrifice ho. Loom destroy karke woh dying timeline branches ko ikattha karta hai aur apni power se unhe sustain karta hai. Aakhir mein woh akela tree jaisi living timeline structure ke center mein baithta hai. TVA apna mission change karke dangerous variants monitor karne lagti hai.'],['Aage kyun important hai','Pehle Loki throne chahta tha, ab woh dusron ke liye responsibility accept karta hai. Surviving timelines aur TVA ka context later multiverse stories, jaise Deadpool & Wolverine, mein useful hai. Unreleased movies mein inka exact role confirmed nahi maana jaayega.']]},
-'strange-2':{
- en:[['A girl who can cross universes','America Chavez can open portals between universes, but cannot control her powers reliably. Doctor Strange encounters her when a creature pursues her in New York. He realizes that someone is hunting her for her ability and seeks Wanda Maximoff’s help. Wanda, however, has been studying the Darkhold since losing her family in WandaVision.'],['Wanda’s plan','Wanda wants to reach a universe where Billy and Tommy are alive. She believes America’s power will allow her to do so. Strange and Wong try to protect America while Wanda attacks Kamar-Taj. Strange and America travel to another universe, where they encounter different versions of familiar heroes and learn how dangerous alternate versions of Strange can be. Wanda uses dreamwalking to possess her counterpart in that universe.'],['The ending','Strange eventually helps America realize that she has more control over her powers than she believes. Instead of defeating Wanda through greater force, America brings her face to face with the children she wanted to reach. They are terrified of her actions. Wanda recognizes what she has become, destroys the Darkhold’s source at Mount Wundagore, and the books across universes are destroyed. The mountain collapses around her; the film does not provide an unambiguous surviving future for her.'],['What to remember','America can travel between universes. The Darkhold corrupts its users and dreamwalking lets someone possess an alternate self. Alternate universes contain different versions of familiar characters. In the credits, Clea asks Strange for help with an incursion, a collision-related threat involving universes.']],
- hi:[['Universes cross karne wali ladki','America Chavez universes ke beech portals open kar sakti hai, lekin initially apni power control nahi kar paati. New York mein ek creature uska chase karta hai aur Doctor Strange uski help karta hai. Strange samajhta hai ki koi America ki ability chahta hai, toh Wanda se help maangta hai. WandaVision ke baad Wanda Darkhold study kar rahi thi.'],['Wanda ka plan','Wanda aise universe mein jaana chahti hai jahan Billy aur Tommy alive hon. Use lagta hai America ki power se ye possible hoga. Strange aur Wong America ko protect karte hain, jabki Wanda Kamar-Taj attack karti hai. Strange aur America doosre universe jaate hain, jahan familiar heroes ke different versions milte hain aur alternate Strange kitne dangerous ho sakte hain ye pata chalta hai. Wanda dreamwalking se apne alternate version ko possess karti hai.'],['Ending samjho','Strange America ko samjhata hai ki uski powers par uska khud ka control hai. America Wanda ko directly un bachchon ke saamne le jaati hai jinhe woh paana chahti thi. Bachche Wanda se darr jaate hain. Wanda realize karti hai ki woh kya ban gayi hai. Woh Mount Wundagore par Darkhold ka source destroy karti hai aur alag universes ki copies bhi destroy ho jaati hain. Mountain uske around collapse hota hai; movie uske future survival ko clearly confirm nahi karti.'],['Kya yaad rakhna hai','America universes ke beech travel kar sakti hai. Darkhold users ko corrupt karti hai aur dreamwalking alternate self ko possess karne deti hai. Familiar characters ke multiple versions ho sakte hain. Credits mein Clea Strange se ek incursion handle karne mein help maangti hai, jo universes ke collision se related threat hai.']]},
-'no-way-home':{
- en:[['Peter’s identity is public','After Far From Home, Peter Parker’s identity as Spider-Man is exposed to the world. The attention affects not only Peter but also MJ and Ned, whose university plans are disrupted. Peter asks Doctor Strange to make people forget his identity. He repeatedly changes the request while Strange casts the spell, causing it to go wrong.'],['Visitors from other worlds','People who know Peter Parker is Spider-Man begin arriving from alternate universes. Among them are villains from earlier Spider-Man films, including Doctor Octopus and Green Goblin. Rather than send them back immediately, Peter tries to cure their dangerous conditions. This choice has a devastating personal cost when Aunt May dies. Two other Spider-Men arrive, both carrying their own experiences of loss and responsibility.'],['The ending','The three Spider-Men work together to cure the villains. When the boundaries between universes start breaking again, Peter asks Strange to cast a new spell that makes everyone forget Peter Parker himself. The visitors return to their worlds. MJ and Ned no longer recognize Peter, and he chooses not to reinsert himself into their lives at that moment. He starts over alone, making a new suit and continuing as Spider-Man.'],['Why the legacy films matter','The older Spider-Man films explain the histories of the returning characters and why the three Spider-Men respond differently to grief. No Way Home is a crossover, not evidence that those earlier movies always took place in the MCU.']],
- hi:[['Peter ki identity public hai','Far From Home ke baad duniya ko pata chal gaya hai ki Peter Parker Spider-Man hai. Is attention ki wajah se Peter ke saath MJ aur Ned ke college plans bhi affect hote hain. Peter Doctor Strange se bolta hai ki sab log uski identity bhool jaayein. Spell cast hote time woh baar-baar conditions change karta hai aur spell bigad jaata hai.'],['Doosre worlds ke visitors','Alternate universes se aise log aane lagte hain jo jaante hain Peter Parker Spider-Man hai. Purani Spider-Man movies ke villains, jaise Doctor Octopus aur Green Goblin, bhi aa jaate hain. Peter unhe directly wapas bhejne ke bajaye cure karna chahta hai. Is decision ka painful cost Aunt May ki death hoti hai. Do aur Spider-Men bhi aate hain, jinke paas apne loss aur responsibility ke experiences hain.'],['Ending samjho','Teen Spider-Men milkar villains ko cure karte hain. Jab universes ki boundaries phir break hone lagti hain, Peter Strange se new spell cast karne ko bolta hai jisse sab Peter Parker ko hi bhool jaayein. Visitors apni worlds mein return ho jaate hain. MJ aur Ned Peter ko nahi pehchante. Peter us waqt unki life mein dobara enter na karne ka decision leta hai. Woh akela new suit banakar Spider-Man ke roop mein phir start karta hai.'],['Purani movies kyun important hain','Older Spider-Man movies returning characters ka background aur teen Spider-Men ke grief se deal karne ka difference explain karti hain. No Way Home ek crossover hai; iska matlab ye nahi ki purani movies hamesha se MCU mein set thi.']]}
-};
-// Additional original bilingual editorial drafts, Vol. 03.
-Object.assign(window.EXPANDED, {
- 'infinity-war':{en:[['Thanos begins his quest','Thanos wants the six Infinity Stones to eliminate half of all living beings. He attacks the surviving Asgardians, takes the Space Stone and kills Loki. Bruce Banner reaches Earth and warns Doctor Strange and Tony Stark. The Avengers are still divided following Civil War, leaving Earth without a united defense.'],['Two fronts','Tony, Peter Parker and Strange end up heading into space. Thor joins Rocket and Groot to obtain Stormbreaker, while the rest of the Guardians look for Thanos. Wanda and Vision try to protect the Mind Stone embedded in Vision. Steve and his allies bring Vision to Wakanda in the hope that Shuri can remove the Stone without killing him.'],['The plan falls apart','Thanos sacrifices Gamora to obtain the Soul Stone. On Titan, several heroes almost take his gauntlet, but their attempt fails. Strange surrenders the Time Stone to save Tony, having seen a possible path to victory. In Wakanda, Wanda destroys the Mind Stone at Vision’s request, but Thanos reverses time and takes it anyway, killing Vision. Thor wounds him, but cannot stop the Snap.'],['The ending and next mission','Half of living beings disappear, including Peter Parker, T’Challa and many other heroes. The survivors are left facing a devastating loss. Endgame picks up from this defeat, while Wanda’s loss of Vision later drives WandaVision.'] ],hi:[['Thanos ka mission','Thanos chhe Infinity Stones collect karke universe ki aadhi population mitaana chahta hai. Woh Asgard ke survivors par attack karta hai, Space Stone leta hai aur Loki ko maar deta hai. Bruce Banner Earth pahunch kar Doctor Strange aur Tony ko warn karta hai. Civil War ke baad Avengers divided hain.'],['Do alag battles','Tony, Peter Parker aur Strange space ki taraf jaate hain. Thor, Rocket aur Groot Stormbreaker banwane nikalte hain. Baaki Guardians Thanos ko dhoondte hain. Vision ke andar Mind Stone hai, isliye Wanda usse protect kar rahi hai. Steve apni team ke saath Vision ko Wakanda laata hai taaki Shuri Stone safely nikaal sake.'],['Plan fail ho gaya','Soul Stone ke liye Thanos Gamora ko sacrifice karta hai. Titan par heroes gauntlet chheen ne ke bahut kareeb pahunchte hain, lekin fail hote hain. Strange Tony ko bachane ke liye Time Stone de deta hai. Wakanda mein Wanda Vision ke kehne par Mind Stone destroy karti hai, par Thanos time reverse karke Vision ko maar deta hai aur Stone le leta hai. Thor usko rok nahi paata.'],['Ending aur next mission','Snap ke baad universe ki aadhi life gayab ho jaati hai, including Peter Parker aur T’Challa. Jo heroes bache hain woh defeat aur loss se struggle karte hain. Endgame isi point se continue hoti hai; WandaVision mein Vision ki death ka emotional impact samajh aata hai.']]},
- 'avengers':{en:[['A threat brings the heroes together','Loki arrives on Earth and takes the Tesseract, a powerful object studied by S.H.I.E.L.D. Nick Fury brings together Tony Stark, Steve Rogers, Natasha Romanoff, Bruce Banner and eventually Thor. Clint Barton initially works against the group because Loki has placed him under his control.'],['A team that does not yet trust itself','The heroes disagree over strategy and leadership. Loki exploits their conflict, and the team suffers a personal loss when Phil Coulson is killed. Fury uses the tragedy to encourage the heroes to work together. Natasha helps Clint regain control of himself.'],['The Battle of New York','Loki opens a portal above New York, allowing the Chitauri to invade. The Avengers coordinate their abilities to defend the city. Tony redirects a nuclear missile through the portal; Natasha closes it after Tony returns. Hulk captures Loki.'],['What changes','The Avengers become a real team. Thor takes Loki and the Tesseract back to Asgard. The final tease introduces Thanos as a larger threat connected with the invasion. The Tesseract and Loki’s defeat become important later in Infinity War and Endgame.']],hi:[['Heroes ko unite karna padega','Loki Earth par aakar Tesseract chura leta hai. Ye ek powerful object hai jise S.H.I.E.L.D. study kar rahi thi. Nick Fury Tony Stark, Steve Rogers, Natasha, Bruce Banner aur Thor ko ek team mein laane ki koshish karta hai. Clint Barton shuru mein Loki ke control mein hota hai.'],['Team mein trust nahi hai','Heroes leadership aur strategy par agree nahi karte. Loki in disagreements ka fayda uthata hai. Phil Coulson ki death ke baad sabko realize hota hai ki individually woh threat ko handle nahi kar sakte. Natasha Clint ko Loki ke control se free karne mein help karti hai.'],['New York ki battle','Loki New York ke upar portal kholta hai aur Chitauri army Earth par aa jaati hai. Is baar sab heroes milkar fight karte hain. Tony nuclear missile ko portal ke through space mein bhej deta hai, Natasha portal close karti hai aur Hulk Loki ko pakad leta hai.'],['Aage kya badla','Avengers officially ek working team ban jaate hain. Thor Loki aur Tesseract ko Asgard le jaata hai. End-credit tease mein Thanos ka larger threat establish hota hai. Tesseract aur Loki ki story Infinity War aur Endgame mein phir important banegi.']]},
- 'civil-war':{en:[['Accountability versus independence','After several missions have caused civilian casualties, governments propose the Sokovia Accords to regulate the Avengers. Tony supports oversight, partly because he feels responsible for previous disasters. Steve fears political control could prevent the team from doing the right thing.'],['Bucky becomes the target','A bombing kills the king of Wakanda and Bucky is blamed. Steve protects his old friend, believing the situation is not what it seems. T’Challa pursues Bucky, while Tony recruits allies including Peter Parker. Sam and others side with Steve; the conflict turns into a confrontation between teammates.'],['Zemo’s real objective','Zemo has manipulated events because he blames the Avengers for losing his family in Sokovia. At a remote facility, he reveals that a brainwashed Bucky killed Tony’s parents. Tony attacks Bucky, and Steve fights Tony to protect him. Steve leaves his shield behind.'],['Why it matters','The Avengers split rather than resolve their conflict. Some heroes become fugitives, while Bucky receives help in Wakanda. This division explains why the team is not united when Thanos arrives. It also introduces the MCU’s Peter Parker and T’Challa before their solo films.']],hi:[['Control ya independence?','Avengers ke missions mein civilians bhi hurt hue hain. Governments Sokovia Accords propose karti hain taaki team regulated rahe. Tony oversight support karta hai kyunki woh past disasters ki responsibility feel karta hai. Steve ko darr hai ki political control unhe sahi decisions lene se rok sakta hai.'],['Bucky target ban gaya','Ek bombing mein Wakanda ke king ki death hoti hai aur blame Bucky par aata hai. Steve apne dost ko protect karta hai. T’Challa Bucky ke peeche hai, jabki Tony apni side par Peter Parker jaise heroes recruit karta hai. Sam aur kuch heroes Steve ki side lete hain. Team aapas mein fight karti hai.'],['Zemo ka asli plan','Zemo Sokovia mein apni family kho chuka tha aur Avengers ko responsible maanta hai. Woh Tony ko proof dikhata hai ki brainwashed Bucky ne uske parents ko maara tha. Tony gusse mein Bucky par attack karta hai, Steve usko bachata hai. Fight ke baad Steve shield chhod deta hai.'],['Aage kyun important hai','Avengers ek team nahi rehte. Kuch heroes fugitives ban jaate hain aur Bucky ko Wakanda mein help milti hai. Infinity War mein Thanos ke against team divided hone ka main reason yehi hai. Peter Parker aur T’Challa bhi apni solo films se pehle introduce hote hain.']]},
- 'falcon':{en:[['A shield without its owner','Steve Rogers gave his shield to Sam Wilson in Endgame. Sam is unsure whether he should take on the role and gives the shield to a museum. The government instead appoints John Walker as Captain America, leaving Sam and Bucky to confront what the symbol means.'],['The Flag Smashers','A group led by Karli Morgenthau resists the displacement and policies that followed the return of people lost in the Blip. Sam tries to understand their grievances without accepting their violence. He and Bucky investigate the group and seek help from Zemo. Sam also learns about Isaiah Bradley, a Black super-soldier whose suffering was hidden.'],['The shield changes hands','Walker’s growing anger and use of a super-soldier serum lead to a public killing. Sam and Bucky take the shield away from him. Sam decides that accepting the mantle can be meaningful despite the country’s history. Bucky works toward making amends for his past as the Winter Soldier.'],['The new Captain America','Sam arrives with a new suit and shield to stop the crisis. He publicly argues for taking the displaced people’s problems seriously. Walker is later recruited by Valentina and takes the name U.S. Agent. Sam’s story continues in Brave New World, while Walker and Bucky are relevant to Thunderbolts*.']],hi:[['Shield ab kiske paas?','Endgame mein Steve ne Sam ko shield di thi. Sam unsure hai ki usse Captain America banna chahiye ya nahi, isliye shield museum ko de deta hai. Government John Walker ko naya Captain America bana deti hai. Sam aur Bucky ke liye shield ka meaning aur complicated ho jaata hai.'],['Flag Smashers ki problem','Blip ke baad log wapas aaye aur duniya ki policies badli. Karli Morgenthau ki group displacement ke against fight karti hai. Sam unki problems samajhne ki koshish karta hai, lekin violence support nahi karta. Woh aur Bucky Zemo ki help lete hain. Sam Isaiah Bradley ki painful history bhi discover karta hai.'],['Shield wapas lena','Walker super-soldier serum use karta hai aur gusse mein ek public killing kar deta hai. Sam aur Bucky usse shield le lete hain. Sam decide karta hai ki difficult history ke bawajood woh is symbol ko better meaning de sakta hai. Bucky Winter Soldier ke roop mein apni past mistakes se deal karta hai.'],['Naya Captain America','Sam naye suit aur shield ke saath crisis stop karta hai aur leaders ko displaced logon ki problems seriously lene ko kehta hai. Walker ko Valentina recruit karti hai aur woh U.S. Agent ban jaata hai. Sam ki next movie Brave New World hai, jabki Walker aur Bucky Thunderbolts* mein relevant hain.']]},
- 'shang-chi':{en:[['A family shaped by the Ten Rings','Wenwu possesses ten mysterious rings that give him extraordinary power and long life. After meeting Ying Li, he begins a family. Her death pushes him back toward violence, and their son Shang-Chi is trained as a fighter. As an adult, Shang-Chi lives in San Francisco under a different name.'],['Returning home','People connected to his father attack Shang-Chi. He and his friend Katy travel to find his sister Xialing. Wenwu believes Ying Li is alive and calling to him from Ta Lo, a hidden realm. The siblings learn that their father’s obsession threatens the people who live there.'],['The battle at Ta Lo','The voice is a deception from a creature imprisoned behind a gate. Wenwu’s actions release it. Realizing the truth too late, he saves Shang-Chi and passes the rings to him. Shang-Chi and the defenders of Ta Lo defeat the creature with the help of a guardian dragon.'],['The mystery remains','Shang-Chi takes responsibility for the rings, and Wong introduces him and Katy to other heroes. The rings are emitting a mysterious signal that the characters cannot explain. Xialing takes control of her father’s organization. These are unresolved developments, not a confirmed Doomsday plot.']],hi:[['Ten Rings aur family','Wenwu ke paas ten mysterious rings hain jo usse extraordinary power aur long life deti hain. Ying Li se milne ke baad woh family start karta hai. Uski death ke baad Wenwu phir violence ki taraf jaata hai aur Shang-Chi ko fighter banata hai. Adult Shang-Chi America mein doosri identity se rehta hai.'],['Ghar wapas jaana','Father ke log Shang-Chi par attack karte hain. Woh apni friend Katy ke saath sister Xialing ko dhoondne jaata hai. Wenwu ko lagta hai Ying Li abhi zinda hai aur Ta Lo naam ki hidden realm se bula rahi hai. Family ka ye conflict Ta Lo ke logon ko danger mein daal deta hai.'],['Ta Lo ki battle','Asli voice ek imprisoned creature ki hai jo Wenwu ko manipulate kar raha tha. Gate khulne ke baad creature bahar aata hai. Wenwu sach samajh kar Shang-Chi ko bachata hai aur rings usse de deta hai. Shang-Chi aur Ta Lo ke defenders guardian dragon ki help se creature ko defeat karte hain.'],['Mystery abhi baaki hai','Shang-Chi rings ki responsibility leta hai. Wong usse aur Katy ko doosre heroes se milwata hai. Rings se ek mysterious signal aa raha hai jise koi explain nahi kar paata. Xialing father ki organization sambhal leti hai. Ye open story points hain, confirmed Doomsday spoilers nahi.']]},
- 'wakanda':{en:[['A kingdom grieving its king','T’Challa has died, and Shuri struggles with the loss. Queen Ramonda leads Wakanda while other nations seek vibranium. A new vibranium detector brings attention to a hidden underwater society called Talokan and its ruler Namor.'],['A new conflict','Namor asks Wakanda to help protect Talokan’s secrecy. Riri Williams, the young scientist who built the detector, becomes central to the dispute. Shuri and Riri learn more about Talokan, but the negotiations fail. Namor attacks Wakanda, and Ramonda dies while saving Riri.'],['The next Black Panther','Shuri recreates the heart-shaped herb using knowledge connected to Talokan and becomes Black Panther. Driven by grief, she initially wants revenge. When she gains the upper hand against Namor, she chooses a truce instead of killing him. Their two nations now have a fragile alliance.'],['The legacy continues','Riri returns to her life outside Wakanda. In Haiti, Nakia introduces Shuri to the son she had with T’Challa. Shuri begins to accept her grief and her brother’s legacy. Ironheart continues Riri’s story; Shuri and Namor’s alliance is important background for future Wakandan stories.']],hi:[['Wakanda ka sabse bada loss','T’Challa ki death ho chuki hai aur Shuri grief se struggle kar rahi hai. Queen Ramonda Wakanda lead karti hain. Doosre countries vibranium chahte hain. Ek naya detector hidden underwater kingdom Talokan aur uske ruler Namor ko spotlight mein le aata hai.'],['Naya conflict','Namor chahta hai Wakanda Talokan ki secrecy protect kare. Detector banane wali young scientist Riri Williams beech mein phans jaati hai. Shuri aur Riri Talokan ke baare mein jaan paati hain, lekin peace talks fail ho jaati hain. Namor Wakanda par attack karta hai aur Ramonda Riri ko bachate hue mar jaati hain.'],['Nayi Black Panther','Shuri Talokan se mile knowledge ki help se heart-shaped herb recreate karti hai aur Black Panther ban jaati hai. Woh pehle revenge chahti hai. Namor ko defeat karne ke baad usse maarne ki jagah truce choose karti hai. Ab dono kingdoms ki ek fragile alliance hai.'],['Legacy continue hoti hai','Riri Wakanda se wapas apni life mein jaati hai. Haiti mein Nakia Shuri ko T’Challa ke bete se milwati hai. Shuri dheere-dheere loss ko accept karti hai. Ironheart Riri ki story continue karta hai; Shuri aur Namor ka alliance future Wakanda stories ka useful background hai.']]},
- 'thunderbolts':{en:[['A group of people with nowhere to go','Yelena Belova and several operatives are sent into a trap connected to Valentina Allegra de Fontaine. Yelena, John Walker and Ghost discover Bob, a survivor of secret experiments. The group escapes, eventually joined by Bucky Barnes and Red Guardian. They realize Valentina has reasons to conceal what happened.'],['Sentry and the Void','Bob can become an extraordinarily powerful figure called Sentry, but he struggles with his own mental health and a destructive alter ego known as the Void. Valentina attempts to use his powers. The Void threatens New York, making people disappear into experiences shaped by their painful memories.'],['A different kind of victory','Yelena reaches Bob inside the darkness and the others join her. Instead of treating Bob as a monster to defeat, they help him confront his isolation. The people trapped by the Void return. Valentina publicly presents the group as the New Avengers, even though the team distrusts her.'],['The next connection','The group has become an unexpected new superhero team. A later credits scene shows them detecting a vessel connected to the Fantastic Four. The film establishes Bob’s unstable abilities and a separate team using the Avengers name; the exact Doomsday story is not known from this setup alone.']],hi:[['Ek unlikely team','Yelena Belova aur kuch operatives Valentina ke ek trap mein phans jaate hain. Yelena, John Walker aur Ghost ko Bob milta hai, jo secret experiments se survive hua hai. Group escape karta hai aur Bucky Barnes aur Red Guardian bhi join karte hain. Sab samajhte hain ki Valentina kuch hide kar rahi hai.'],['Sentry aur Void','Bob ek extremely powerful hero Sentry ban sakta hai, lekin woh mental health problems aur Void naam ke destructive alter ego se struggle karta hai. Valentina uski powers use karna chahti hai. Void New York ke logon ko unki painful memories se bani darkness mein phansa deta hai.'],['Team ki real victory','Yelena darkness ke andar Bob tak pahunchti hai aur baaki team bhi join karti hai. Bob ko sirf enemy samajhkar fight karne ke bajaye woh usko batate hain ki woh akela nahi hai. Trapped log wapas aa jaate hain. Valentina public mein team ko New Avengers declare karti hai, jabki group us par trust nahi karta.'],['Aage ka connection','Ab ek unexpected New Avengers team exist karti hai. Credits ke baad team ek vessel detect karti hai jiska connection Fantastic Four se hai. Bob ki powers aur Avengers naam ko use karne wali separate team important context hain; isse Doomsday ka exact plot confirm nahi hota.']]},
- 'first-steps':{en:[['Marvel’s First Family in another world','Reed Richards, Sue Storm, Johnny Storm and Ben Grimm are established heroes in a retro-futuristic alternate Earth. Reed and Sue are expecting their first child. The Silver Surfer arrives to announce that Galactus, an immense cosmic being who consumes worlds, is coming for their planet.'],['The impossible choice','The family encounters Galactus and discovers that he wants their child, Franklin, in exchange for sparing Earth. They refuse to give him up. Reed develops a plan to transport Earth away, but the Silver Surfer destroys nearly all the necessary bridges. Johnny learns more about her past and why she serves Galactus.'],['Saving Earth and Franklin','The group uses the remaining portal in an attempt to send Galactus away. Sue expends her strength protecting Franklin and moving Galactus toward the portal. The Silver Surfer ultimately pushes him through, traveling with him. Sue collapses; Franklin’s extraordinary powers revive her. The family and Earth survive.'],['A visitor in the credits','Four years later, a cloaked visitor holding a metal mask is seen with Franklin. The scene teases Doctor Doom. This Fantastic Four belongs to a distinct continuity; their relationship to the other Marvel teams and the meaning of the visit are future-story questions, not confirmed answers.']],hi:[['Doosri Earth ki First Family','Reed Richards, Sue Storm, Johnny Storm aur Ben Grimm ek retro-futuristic alternate Earth ke established heroes hain. Reed aur Sue apne first child ka wait kar rahe hain. Silver Surfer aakar batati hai ki planets consume karne wala cosmic being Galactus unki Earth ki taraf aa raha hai.'],['Impossible choice','Team ko pata chalta hai ki Galactus Earth ko chhodne ke badle unka child Franklin chahta hai. Family refuse karti hai. Reed planet ko teleport karne ka plan banata hai, lekin Silver Surfer almost saare bridges destroy kar deti hai. Johnny uski past life aur Galactus ko serve karne ka reason samajhta hai.'],['Earth aur Franklin ko bachana','Bacha hua portal use karke team Galactus ko door bhejne ki koshish karti hai. Sue Franklin ko protect karte hue apni strength exhaust kar deti hai. Silver Surfer Galactus ko portal ke andar push karti hai aur khud bhi saath chali jaati hai. Sue collapse ho jaati hai, lekin Franklin ki extraordinary powers usko revive kar deti hain.'],['Credits mein mystery visitor','Chaar saal baad Franklin ke saath ek cloaked visitor metal mask lekar dikhta hai. Scene Doctor Doom ko tease karta hai. Ye Fantastic Four alag continuity ke hain. Baaki Marvel teams ke saath unka connection aur visitor ka exact plan future film ke questions hain.']]}
-});
-
-// Vol. 05: new original editorial drafts.
-Object.assign(window.EXPANDED, {
+  "endgame": {
+    "en": [
+      [
+        "The world after the Snap",
+        "Thanos has erased half of all life, including many of the Avengers. The surviving heroes find him, but discover that he has destroyed the Infinity Stones. Five years later, the universe is still struggling with the loss. Natasha coordinates the remaining team while Steve helps people deal with grief. Tony has built a quiet life with Pepper and their daughter."
+      ],
+      [
+        "One last chance",
+        "Scott Lang returns from the Quantum Realm and suggests that its strange relationship with time might help them retrieve the Stones from the past. The Avengers reunite and divide into teams. Their mission is not to rewrite their own history, but to collect the Stones from earlier points in time and bring them back to the present. Natasha sacrifices herself on Vormir so Clint can obtain the Soul Stone."
+      ],
+      [
+        "The ending",
+        "Bruce uses the collected Stones to restore the people who vanished. A past version of Thanos then arrives with his army. The restored heroes join the battle, and Tony takes the Stones and uses them to defeat Thanos, sacrificing his own life. Steve returns the Stones and chooses to live with Peggy in the past; as an old man, he gives his shield to Sam Wilson."
+      ],
+      [
+        "Why this matters",
+        "The world has lost Tony and Natasha, and Steve has stepped away. Wanda has returned but Vision is still dead. The 2012 Loki escaped with the Tesseract during the time heist, setting up his series. Sam now carries the responsibility of Captain America. These are different branches of the post-Endgame story, not a single mandatory watch order."
+      ]
+    ],
+    "hi": [
+      [
+        "Snap ke baad duniya",
+        "Thanos ne universe ki aadhi life gayab kar di hai, jisme kaafi Avengers bhi hain. Bache hue heroes Thanos ko dhoondhte hain, lekin pata chalta hai ki usne Infinity Stones destroy kar diye. Paanch saal baad bhi duniya loss se recover nahi hui. Natasha team coordinate karti hai, Steve logon ki help karta hai aur Tony Pepper aur apni beti ke saath nayi life jee raha hai."
+      ],
+      [
+        "Ek aakhri chance",
+        "Scott Lang Quantum Realm se wapas aata hai. Use lagta hai ki time ke ajeeb rules ki wajah se past se Stones laana possible hai. Avengers dobara assemble hote hain. Unka goal apna past badalna nahi, balki purane time points se Stones present mein laana hai. Vormir par Natasha khud ko sacrifice karti hai, jisse Clint Soul Stone le paata hai."
+      ],
+      [
+        "Ending samjho",
+        "Bruce Stones use karke gayab hue logon ko wapas laata hai. Past ka Thanos apni army ke saath present mein pahunch jaata hai. Wapas aaye heroes battle join karte hain. Tony Stones use karke Thanos ko hara deta hai, lekin khud nahi bachta. Steve Stones return karta hai, Peggy ke saath life jeeta hai aur budhape mein Sam Wilson ko apni shield de deta hai."
+      ],
+      [
+        "Aage kyun important hai",
+        "Tony aur Natasha ab nahi hain, Steve retire ho gaya hai. Wanda wapas aa gayi hai lekin Vision ab bhi dead hai. Time heist mein 2012 wala Loki Tesseract lekar bhaag gaya tha, wahi Loki series ka starting point hai. Sam ke paas Captain America ki responsibility aa gayi hai. Yahan se alag story branches start hoti hain."
+      ]
+    ]
+  },
+  "wandavision": {
+    "en": [
+      [
+        "A perfect life that is not real",
+        "After Endgame, Wanda is grieving Vision, who died before the Snap. She arrives in Westview and, overwhelmed by grief, creates a magical reality around the town. Within it she lives with a version of Vision, and the world resembles changing eras of American sitcoms. The couple have twins, Billy and Tommy. The cheerful setting hides the fact that the real residents have lost control of their own lives."
+      ],
+      [
+        "The truth comes out",
+        "Outside the barrier, S.W.O.R.D. investigates the strange phenomenon. Monica Rambeau enters the town and eventually develops powers after passing through the barrier repeatedly. Inside, Vision starts noticing contradictions and questioning Wanda. Their neighbor Agnes turns out to be Agatha Harkness, a witch who wants to understand and take Wanda’s unusual magic."
+      ],
+      [
+        "The ending",
+        "Agatha reveals that Wanda is the Scarlet Witch, capable of chaos magic. Wanda defeats her and chooses to dismantle the Hex, freeing the residents even though it means saying goodbye to her created Vision and children. A rebuilt white Vision survives after recovering memories during a confrontation with the Hex Vision. Wanda later studies the Darkhold, a dangerous book of magic."
+      ],
+      [
+        "The next connection",
+        "Doctor Strange in the Multiverse of Madness follows Wanda after she has lost her family again. Her desire to find versions of her children and the influence of the Darkhold explain the darker direction of her story. Agatha’s fate also sets up Agatha All Along."
+      ]
+    ],
+    "hi": [
+      [
+        "Perfect life, lekin sach nahi",
+        "Endgame ke baad Wanda Vision ko lose kar chuki hai. Westview pahunchkar grief mein woh apni magic se poore town ke around ek artificial reality bana deti hai. Andar uski Vision ke saath life purane TV sitcoms jaisi dikhti hai. Unke twins Billy aur Tommy bhi hain. Sab happy lagta hai, lekin town ke asli log apni life control nahi kar paa rahe."
+      ],
+      [
+        "Sach saamne aata hai",
+        "Barrier ke bahar S.W.O.R.D. investigate karti hai. Monica Rambeau baar-baar barrier cross karne ke baad powers develop karti hai. Andar Vision ko weird cheezein notice hoti hain aur woh Wanda se sawaal karta hai. Neighbor Agnes asal mein Agatha Harkness hai, ek witch jo Wanda ki powerful magic ko samajhna aur lena chahti hai."
+      ],
+      [
+        "Ending samjho",
+        "Agatha batati hai ki Wanda Scarlet Witch hai aur chaos magic use kar sakti hai. Wanda Agatha ko hara kar Hex hata deti hai, jisse town ke log free ho jaate hain. Lekin iske saath usko apne banaye hue Vision aur bachchon ko goodbye kehna padta hai. Rebuilt white Vision memories recover karke survive karta hai. Baad mein Wanda dangerous magic book Darkhold study karti hai."
+      ],
+      [
+        "Agli story ka connection",
+        "Doctor Strange 2 mein Wanda apne bachchon ko dobara paana chahti hai. Darkhold ka influence aur family ko second time lose karna uski story ke dark turn ko explain karta hai. Agatha ki story aage Agatha All Along mein continue hoti hai."
+      ]
+    ]
+  },
+  "loki-1": {
+    "en": [
+      [
+        "The Loki who escaped",
+        "This is not the Loki killed by Thanos in Infinity War. During the Endgame time heist, the Loki from 2012 escapes with the Tesseract. The Time Variance Authority (TVA) captures him for departing from its approved timeline. At the TVA, his magic does not work and the Infinity Stones are powerless. He sees a record of the life he would otherwise have lived, including the death of his mother and his own eventual death."
+      ],
+      [
+        "A different mission",
+        "Agent Mobius recruits Loki to investigate a dangerous variant of himself. The variant is Sylvie, who has spent years escaping the TVA. Their encounters lead them to question whether the organization really protects free will or simply removes people and realities it does not approve of. They discover that the TVA employees are themselves variants whose memories were taken."
+      ],
+      [
+        "The ending",
+        "Loki and Sylvie reach the Citadel at the End of Time, where He Who Remains explains that he built the TVA after a war between his variants. He offers them a choice: take his place or risk the return of his dangerous counterparts. Loki wants time to consider the consequences. Sylvie sends him away and kills He Who Remains. The timeline begins branching rapidly. Loki returns to a TVA where Mobius does not recognize him."
+      ],
+      [
+        "Remember for Season 2",
+        "Variants are alternate versions of people. The TVA had been pruning branches, not simply keeping clocks in order. He Who Remains is dead and the timeline system is destabilized. Loki must now deal with the consequences, while his relationship with Sylvie remains unresolved."
+      ]
+    ],
+    "hi": [
+      [
+        "Kaunsa Loki hai ye?",
+        "Ye Infinity War mein Thanos ke haath se marne wala Loki nahi hai. Endgame ke time heist mein 2012 wala Loki Tesseract lekar escape karta hai. TVA, yani Time Variance Authority, use pakad leti hai kyunki woh approved timeline se hat gaya. TVA ke andar uski magic aur Infinity Stones kaam nahi karte. Use apni possible future life ka record dikhaya jaata hai, jisme uski maa aur uski khud ki death bhi hai."
+      ],
+      [
+        "Nayi mission",
+        "Mobius naam ka agent Loki ko uske ek dangerous variant ko track karne ke liye recruit karta hai. Ye variant Sylvie hai, jo saalon se TVA se bach rahi hai. Dono ko doubt hone lagta hai ki TVA free will protect karti hai ya sirf un logon aur realities ko remove karti hai jo uske rules follow nahi karte. Pata chalta hai ki TVA employees bhi variants hain, jinki memories hata di gayi thi."
+      ],
+      [
+        "Ending samjho",
+        "Loki aur Sylvie Citadel at the End of Time pahunchte hain. He Who Remains batata hai ki usne apne variants ki war ke baad TVA banayi thi. Woh choice deta hai: uski jagah system control karo, ya dangerous variants ki return ka risk lo. Loki sochna chahta hai, Sylvie use wapas bhejkar He Who Remains ko maar deti hai. Timelines rapidly branch hone lagti hain aur Loki aisi TVA mein pahunchta hai jahan Mobius use pehchanta nahi."
+      ],
+      [
+        "Season 2 ke liye yaad rakho",
+        "Variants matlab ek person ke alternate versions. TVA timeline branches prune karti thi. He Who Remains mar chuka hai aur poora system unstable hai. Ab Loki ko consequences handle karne hain aur Sylvie ke saath uski story bhi unresolved hai."
+      ]
+    ]
+  },
+  "loki-2": {
+    "en": [
+      [
+        "Time is breaking",
+        "Loki returns to the TVA and begins slipping between different moments in its history. Mobius and engineer Ouroboros help him stabilize. Meanwhile, the growing branches threaten to overload the Temporal Loom, which processes timelines. The TVA is also struggling with what to do now that its original purpose and leadership have been exposed."
+      ],
+      [
+        "Trying to fix the system",
+        "Loki and the team seek Victor Timely, a variant of He Who Remains, to help improve the Loom. Their attempts fail: the Loom is overwhelmed, and the people and realities around Loki begin to unravel. Loki learns to control his time slipping and repeatedly returns to earlier moments, spending enormous amounts of time learning what is needed to save the system."
+      ],
+      [
+        "The ending",
+        "Loki eventually understands that the Loom was designed as a failsafe for the Sacred Timeline, and that simply increasing its capacity cannot solve an infinitely branching multiverse. He refuses to accept a choice that requires sacrificing everyone else’s freedom. He destroys the Loom, gathers the dying branches, and uses his power to sustain them. He takes a solitary position at the center of a living tree-like structure of timelines. The TVA changes its mission and monitors dangerous variants."
+      ],
+      [
+        "Why it matters",
+        "Season 2 transforms Loki from someone seeking a throne into someone accepting a burden for others. The surviving timelines and the TVA provide useful background for later multiverse stories, including Deadpool & Wolverine. The exact role of these events in any unreleased film must remain unconfirmed."
+      ]
+    ],
+    "hi": [
+      [
+        "Time toot raha hai",
+        "Loki TVA wapas aata hai aur alag-alag time moments mein slip karne lagta hai. Mobius aur engineer Ouroboros usko stabilize karne mein help karte hain. Usi time growing branches Temporal Loom par load badha rahi hain. TVA ko bhi decide karna hai ki purani leadership aur lies expose hone ke baad uska actual purpose kya hoga."
+      ],
+      [
+        "System fix karne ki koshish",
+        "Loki aur team Victor Timely ko dhoondhte hain, jo He Who Remains ka variant hai. Plan hai Loom ki capacity improve karna. Lekin attempts fail hote hain aur Loki ke aas-paas realities aur log unravel hone lagte hain. Loki time slipping control karna seekhta hai aur repeatedly past moments par jaakar bahut time spend karta hai, taaki solution samajh sake."
+      ],
+      [
+        "Ending samjho",
+        "Loki ko pata chalta hai ki Loom asal mein Sacred Timeline ke liye failsafe tha. Infinite branching ko sirf capacity badhakar handle nahi kar sakte. Woh aisi choice accept nahi karta jisme sabki free will sacrifice ho. Loom destroy karke woh dying timeline branches ko ikattha karta hai aur apni power se unhe sustain karta hai. Aakhir mein woh akela tree jaisi living timeline structure ke center mein baithta hai. TVA apna mission change karke dangerous variants monitor karne lagti hai."
+      ],
+      [
+        "Aage kyun important hai",
+        "Pehle Loki throne chahta tha, ab woh dusron ke liye responsibility accept karta hai. Surviving timelines aur TVA ka context later multiverse stories, jaise Deadpool & Wolverine, mein useful hai. Unreleased movies mein inka exact role confirmed nahi maana jaayega."
+      ]
+    ]
+  },
+  "strange-2": {
+    "en": [
+      [
+        "A girl who can cross universes",
+        "America Chavez can open portals between universes, but cannot control her powers reliably. Doctor Strange encounters her when a creature pursues her in New York. He realizes that someone is hunting her for her ability and seeks Wanda Maximoff’s help. Wanda, however, has been studying the Darkhold since losing her family in WandaVision."
+      ],
+      [
+        "Wanda’s plan",
+        "Wanda wants to reach a universe where Billy and Tommy are alive. She believes America’s power will allow her to do so. Strange and Wong try to protect America while Wanda attacks Kamar-Taj. Strange and America travel to another universe, where they encounter different versions of familiar heroes and learn how dangerous alternate versions of Strange can be. Wanda uses dreamwalking to possess her counterpart in that universe."
+      ],
+      [
+        "The ending",
+        "Strange eventually helps America realize that she has more control over her powers than she believes. Instead of defeating Wanda through greater force, America brings her face to face with the children she wanted to reach. They are terrified of her actions. Wanda recognizes what she has become, destroys the Darkhold’s source at Mount Wundagore, and the books across universes are destroyed. The mountain collapses around her; the film does not provide an unambiguous surviving future for her."
+      ],
+      [
+        "What to remember",
+        "America can travel between universes. The Darkhold corrupts its users and dreamwalking lets someone possess an alternate self. Alternate universes contain different versions of familiar characters. In the credits, Clea asks Strange for help with an incursion, a collision-related threat involving universes."
+      ]
+    ],
+    "hi": [
+      [
+        "Universes cross karne wali ladki",
+        "America Chavez universes ke beech portals open kar sakti hai, lekin initially apni power control nahi kar paati. New York mein ek creature uska chase karta hai aur Doctor Strange uski help karta hai. Strange samajhta hai ki koi America ki ability chahta hai, toh Wanda se help maangta hai. WandaVision ke baad Wanda Darkhold study kar rahi thi."
+      ],
+      [
+        "Wanda ka plan",
+        "Wanda aise universe mein jaana chahti hai jahan Billy aur Tommy alive hon. Use lagta hai America ki power se ye possible hoga. Strange aur Wong America ko protect karte hain, jabki Wanda Kamar-Taj attack karti hai. Strange aur America doosre universe jaate hain, jahan familiar heroes ke different versions milte hain aur alternate Strange kitne dangerous ho sakte hain ye pata chalta hai. Wanda dreamwalking se apne alternate version ko possess karti hai."
+      ],
+      [
+        "Ending samjho",
+        "Strange America ko samjhata hai ki uski powers par uska khud ka control hai. America Wanda ko directly un bachchon ke saamne le jaati hai jinhe woh paana chahti thi. Bachche Wanda se darr jaate hain. Wanda realize karti hai ki woh kya ban gayi hai. Woh Mount Wundagore par Darkhold ka source destroy karti hai aur alag universes ki copies bhi destroy ho jaati hain. Mountain uske around collapse hota hai; movie uske future survival ko clearly confirm nahi karti."
+      ],
+      [
+        "Kya yaad rakhna hai",
+        "America universes ke beech travel kar sakti hai. Darkhold users ko corrupt karti hai aur dreamwalking alternate self ko possess karne deti hai. Familiar characters ke multiple versions ho sakte hain. Credits mein Clea Strange se ek incursion handle karne mein help maangti hai, jo universes ke collision se related threat hai."
+      ]
+    ]
+  },
+  "no-way-home": {
+    "en": [
+      [
+        "Peter’s identity is public",
+        "After Far From Home, Peter Parker’s identity as Spider-Man is exposed to the world. The attention affects not only Peter but also MJ and Ned, whose university plans are disrupted. Peter asks Doctor Strange to make people forget his identity. He repeatedly changes the request while Strange casts the spell, causing it to go wrong."
+      ],
+      [
+        "Visitors from other worlds",
+        "People who know Peter Parker is Spider-Man begin arriving from alternate universes. Among them are villains from earlier Spider-Man films, including Doctor Octopus and Green Goblin. Rather than send them back immediately, Peter tries to cure their dangerous conditions. This choice has a devastating personal cost when Aunt May dies. Two other Spider-Men arrive, both carrying their own experiences of loss and responsibility."
+      ],
+      [
+        "The ending",
+        "The three Spider-Men work together to cure the villains. When the boundaries between universes start breaking again, Peter asks Strange to cast a new spell that makes everyone forget Peter Parker himself. The visitors return to their worlds. MJ and Ned no longer recognize Peter, and he chooses not to reinsert himself into their lives at that moment. He starts over alone, making a new suit and continuing as Spider-Man."
+      ],
+      [
+        "Why the legacy films matter",
+        "The older Spider-Man films explain the histories of the returning characters and why the three Spider-Men respond differently to grief. No Way Home is a crossover, not evidence that those earlier movies always took place in the MCU."
+      ]
+    ],
+    "hi": [
+      [
+        "Peter ki identity public hai",
+        "Far From Home ke baad duniya ko pata chal gaya hai ki Peter Parker Spider-Man hai. Is attention ki wajah se Peter ke saath MJ aur Ned ke college plans bhi affect hote hain. Peter Doctor Strange se bolta hai ki sab log uski identity bhool jaayein. Spell cast hote time woh baar-baar conditions change karta hai aur spell bigad jaata hai."
+      ],
+      [
+        "Doosre worlds ke visitors",
+        "Alternate universes se aise log aane lagte hain jo jaante hain Peter Parker Spider-Man hai. Purani Spider-Man movies ke villains, jaise Doctor Octopus aur Green Goblin, bhi aa jaate hain. Peter unhe directly wapas bhejne ke bajaye cure karna chahta hai. Is decision ka painful cost Aunt May ki death hoti hai. Do aur Spider-Men bhi aate hain, jinke paas apne loss aur responsibility ke experiences hain."
+      ],
+      [
+        "Ending samjho",
+        "Teen Spider-Men milkar villains ko cure karte hain. Jab universes ki boundaries phir break hone lagti hain, Peter Strange se new spell cast karne ko bolta hai jisse sab Peter Parker ko hi bhool jaayein. Visitors apni worlds mein return ho jaate hain. MJ aur Ned Peter ko nahi pehchante. Peter us waqt unki life mein dobara enter na karne ka decision leta hai. Woh akela new suit banakar Spider-Man ke roop mein phir start karta hai."
+      ],
+      [
+        "Purani movies kyun important hain",
+        "Older Spider-Man movies returning characters ka background aur teen Spider-Men ke grief se deal karne ka difference explain karti hain. No Way Home ek crossover hai; iska matlab ye nahi ki purani movies hamesha se MCU mein set thi."
+      ]
+    ]
+  },
+  "infinity-war": {
+    "en": [
+      [
+        "Thanos begins his quest",
+        "Thanos wants the six Infinity Stones to eliminate half of all living beings. He attacks the surviving Asgardians, takes the Space Stone and kills Loki. Bruce Banner reaches Earth and warns Doctor Strange and Tony Stark. The Avengers are still divided following Civil War, leaving Earth without a united defense."
+      ],
+      [
+        "Two fronts",
+        "Tony, Peter Parker and Strange end up heading into space. Thor joins Rocket and Groot to obtain Stormbreaker, while the rest of the Guardians look for Thanos. Wanda and Vision try to protect the Mind Stone embedded in Vision. Steve and his allies bring Vision to Wakanda in the hope that Shuri can remove the Stone without killing him."
+      ],
+      [
+        "The plan falls apart",
+        "Thanos sacrifices Gamora to obtain the Soul Stone. On Titan, several heroes almost take his gauntlet, but their attempt fails. Strange surrenders the Time Stone to save Tony, having seen a possible path to victory. In Wakanda, Wanda destroys the Mind Stone at Vision’s request, but Thanos reverses time and takes it anyway, killing Vision. Thor wounds him, but cannot stop the Snap."
+      ],
+      [
+        "The ending and next mission",
+        "Half of living beings disappear, including Peter Parker, T’Challa and many other heroes. The survivors are left facing a devastating loss. Endgame picks up from this defeat, while Wanda’s loss of Vision later drives WandaVision."
+      ]
+    ],
+    "hi": [
+      [
+        "Thanos ka mission",
+        "Thanos chhe Infinity Stones collect karke universe ki aadhi population mitaana chahta hai. Woh Asgard ke survivors par attack karta hai, Space Stone leta hai aur Loki ko maar deta hai. Bruce Banner Earth pahunch kar Doctor Strange aur Tony ko warn karta hai. Civil War ke baad Avengers divided hain."
+      ],
+      [
+        "Do alag battles",
+        "Tony, Peter Parker aur Strange space ki taraf jaate hain. Thor, Rocket aur Groot Stormbreaker banwane nikalte hain. Baaki Guardians Thanos ko dhoondte hain. Vision ke andar Mind Stone hai, isliye Wanda usse protect kar rahi hai. Steve apni team ke saath Vision ko Wakanda laata hai taaki Shuri Stone safely nikaal sake."
+      ],
+      [
+        "Plan fail ho gaya",
+        "Soul Stone ke liye Thanos Gamora ko sacrifice karta hai. Titan par heroes gauntlet chheen ne ke bahut kareeb pahunchte hain, lekin fail hote hain. Strange Tony ko bachane ke liye Time Stone de deta hai. Wakanda mein Wanda Vision ke kehne par Mind Stone destroy karti hai, par Thanos time reverse karke Vision ko maar deta hai aur Stone le leta hai. Thor usko rok nahi paata."
+      ],
+      [
+        "Ending aur next mission",
+        "Snap ke baad universe ki aadhi life gayab ho jaati hai, including Peter Parker aur T’Challa. Jo heroes bache hain woh defeat aur loss se struggle karte hain. Endgame isi point se continue hoti hai; WandaVision mein Vision ki death ka emotional impact samajh aata hai."
+      ]
+    ]
+  },
+  "avengers": {
+    "en": [
+      [
+        "A threat brings the heroes together",
+        "Loki arrives on Earth and takes the Tesseract, a powerful object studied by S.H.I.E.L.D. Nick Fury brings together Tony Stark, Steve Rogers, Natasha Romanoff, Bruce Banner and eventually Thor. Clint Barton initially works against the group because Loki has placed him under his control."
+      ],
+      [
+        "A team that does not yet trust itself",
+        "The heroes disagree over strategy and leadership. Loki exploits their conflict, and the team suffers a personal loss when Phil Coulson is killed. Fury uses the tragedy to encourage the heroes to work together. Natasha helps Clint regain control of himself."
+      ],
+      [
+        "The Battle of New York",
+        "Loki opens a portal above New York, allowing the Chitauri to invade. The Avengers coordinate their abilities to defend the city. Tony redirects a nuclear missile through the portal; Natasha closes it after Tony returns. Hulk captures Loki."
+      ],
+      [
+        "What changes",
+        "The Avengers become a real team. Thor takes Loki and the Tesseract back to Asgard. The final tease introduces Thanos as a larger threat connected with the invasion. The Tesseract and Loki’s defeat become important later in Infinity War and Endgame."
+      ]
+    ],
+    "hi": [
+      [
+        "Heroes ko unite karna padega",
+        "Loki Earth par aakar Tesseract chura leta hai. Ye ek powerful object hai jise S.H.I.E.L.D. study kar rahi thi. Nick Fury Tony Stark, Steve Rogers, Natasha, Bruce Banner aur Thor ko ek team mein laane ki koshish karta hai. Clint Barton shuru mein Loki ke control mein hota hai."
+      ],
+      [
+        "Team mein trust nahi hai",
+        "Heroes leadership aur strategy par agree nahi karte. Loki in disagreements ka fayda uthata hai. Phil Coulson ki death ke baad sabko realize hota hai ki individually woh threat ko handle nahi kar sakte. Natasha Clint ko Loki ke control se free karne mein help karti hai."
+      ],
+      [
+        "New York ki battle",
+        "Loki New York ke upar portal kholta hai aur Chitauri army Earth par aa jaati hai. Is baar sab heroes milkar fight karte hain. Tony nuclear missile ko portal ke through space mein bhej deta hai, Natasha portal close karti hai aur Hulk Loki ko pakad leta hai."
+      ],
+      [
+        "Aage kya badla",
+        "Avengers officially ek working team ban jaate hain. Thor Loki aur Tesseract ko Asgard le jaata hai. End-credit tease mein Thanos ka larger threat establish hota hai. Tesseract aur Loki ki story Infinity War aur Endgame mein phir important banegi."
+      ]
+    ]
+  },
+  "civil-war": {
+    "en": [
+      [
+        "Accountability versus independence",
+        "After several missions have caused civilian casualties, governments propose the Sokovia Accords to regulate the Avengers. Tony supports oversight, partly because he feels responsible for previous disasters. Steve fears political control could prevent the team from doing the right thing."
+      ],
+      [
+        "Bucky becomes the target",
+        "A bombing kills the king of Wakanda and Bucky is blamed. Steve protects his old friend, believing the situation is not what it seems. T’Challa pursues Bucky, while Tony recruits allies including Peter Parker. Sam and others side with Steve; the conflict turns into a confrontation between teammates."
+      ],
+      [
+        "Zemo’s real objective",
+        "Zemo has manipulated events because he blames the Avengers for losing his family in Sokovia. At a remote facility, he reveals that a brainwashed Bucky killed Tony’s parents. Tony attacks Bucky, and Steve fights Tony to protect him. Steve leaves his shield behind."
+      ],
+      [
+        "Why it matters",
+        "The Avengers split rather than resolve their conflict. Some heroes become fugitives, while Bucky receives help in Wakanda. This division explains why the team is not united when Thanos arrives. It also introduces the MCU’s Peter Parker and T’Challa before their solo films."
+      ]
+    ],
+    "hi": [
+      [
+        "Control ya independence?",
+        "Avengers ke missions mein civilians bhi hurt hue hain. Governments Sokovia Accords propose karti hain taaki team regulated rahe. Tony oversight support karta hai kyunki woh past disasters ki responsibility feel karta hai. Steve ko darr hai ki political control unhe sahi decisions lene se rok sakta hai."
+      ],
+      [
+        "Bucky target ban gaya",
+        "Ek bombing mein Wakanda ke king ki death hoti hai aur blame Bucky par aata hai. Steve apne dost ko protect karta hai. T’Challa Bucky ke peeche hai, jabki Tony apni side par Peter Parker jaise heroes recruit karta hai. Sam aur kuch heroes Steve ki side lete hain. Team aapas mein fight karti hai."
+      ],
+      [
+        "Zemo ka asli plan",
+        "Zemo Sokovia mein apni family kho chuka tha aur Avengers ko responsible maanta hai. Woh Tony ko proof dikhata hai ki brainwashed Bucky ne uske parents ko maara tha. Tony gusse mein Bucky par attack karta hai, Steve usko bachata hai. Fight ke baad Steve shield chhod deta hai."
+      ],
+      [
+        "Aage kyun important hai",
+        "Avengers ek team nahi rehte. Kuch heroes fugitives ban jaate hain aur Bucky ko Wakanda mein help milti hai. Infinity War mein Thanos ke against team divided hone ka main reason yehi hai. Peter Parker aur T’Challa bhi apni solo films se pehle introduce hote hain."
+      ]
+    ]
+  },
+  "falcon": {
+    "en": [
+      [
+        "A shield without its owner",
+        "Steve Rogers gave his shield to Sam Wilson in Endgame. Sam is unsure whether he should take on the role and gives the shield to a museum. The government instead appoints John Walker as Captain America, leaving Sam and Bucky to confront what the symbol means."
+      ],
+      [
+        "The Flag Smashers",
+        "A group led by Karli Morgenthau resists the displacement and policies that followed the return of people lost in the Blip. Sam tries to understand their grievances without accepting their violence. He and Bucky investigate the group and seek help from Zemo. Sam also learns about Isaiah Bradley, a Black super-soldier whose suffering was hidden."
+      ],
+      [
+        "The shield changes hands",
+        "Walker’s growing anger and use of a super-soldier serum lead to a public killing. Sam and Bucky take the shield away from him. Sam decides that accepting the mantle can be meaningful despite the country’s history. Bucky works toward making amends for his past as the Winter Soldier."
+      ],
+      [
+        "The new Captain America",
+        "Sam arrives with a new suit and shield to stop the crisis. He publicly argues for taking the displaced people’s problems seriously. Walker is later recruited by Valentina and takes the name U.S. Agent. Sam’s story continues in Brave New World, while Walker and Bucky are relevant to Thunderbolts*."
+      ]
+    ],
+    "hi": [
+      [
+        "Shield ab kiske paas?",
+        "Endgame mein Steve ne Sam ko shield di thi. Sam unsure hai ki usse Captain America banna chahiye ya nahi, isliye shield museum ko de deta hai. Government John Walker ko naya Captain America bana deti hai. Sam aur Bucky ke liye shield ka meaning aur complicated ho jaata hai."
+      ],
+      [
+        "Flag Smashers ki problem",
+        "Blip ke baad log wapas aaye aur duniya ki policies badli. Karli Morgenthau ki group displacement ke against fight karti hai. Sam unki problems samajhne ki koshish karta hai, lekin violence support nahi karta. Woh aur Bucky Zemo ki help lete hain. Sam Isaiah Bradley ki painful history bhi discover karta hai."
+      ],
+      [
+        "Shield wapas lena",
+        "Walker super-soldier serum use karta hai aur gusse mein ek public killing kar deta hai. Sam aur Bucky usse shield le lete hain. Sam decide karta hai ki difficult history ke bawajood woh is symbol ko better meaning de sakta hai. Bucky Winter Soldier ke roop mein apni past mistakes se deal karta hai."
+      ],
+      [
+        "Naya Captain America",
+        "Sam naye suit aur shield ke saath crisis stop karta hai aur leaders ko displaced logon ki problems seriously lene ko kehta hai. Walker ko Valentina recruit karti hai aur woh U.S. Agent ban jaata hai. Sam ki next movie Brave New World hai, jabki Walker aur Bucky Thunderbolts* mein relevant hain."
+      ]
+    ]
+  },
+  "shang-chi": {
+    "en": [
+      [
+        "A family shaped by the Ten Rings",
+        "Wenwu possesses ten mysterious rings that give him extraordinary power and long life. After meeting Ying Li, he begins a family. Her death pushes him back toward violence, and their son Shang-Chi is trained as a fighter. As an adult, Shang-Chi lives in San Francisco under a different name."
+      ],
+      [
+        "Returning home",
+        "People connected to his father attack Shang-Chi. He and his friend Katy travel to find his sister Xialing. Wenwu believes Ying Li is alive and calling to him from Ta Lo, a hidden realm. The siblings learn that their father’s obsession threatens the people who live there."
+      ],
+      [
+        "The battle at Ta Lo",
+        "The voice is a deception from a creature imprisoned behind a gate. Wenwu’s actions release it. Realizing the truth too late, he saves Shang-Chi and passes the rings to him. Shang-Chi and the defenders of Ta Lo defeat the creature with the help of a guardian dragon."
+      ],
+      [
+        "The mystery remains",
+        "Shang-Chi takes responsibility for the rings, and Wong introduces him and Katy to other heroes. The rings are emitting a mysterious signal that the characters cannot explain. Xialing takes control of her father’s organization. These are unresolved developments, not a confirmed Doomsday plot."
+      ]
+    ],
+    "hi": [
+      [
+        "Ten Rings aur family",
+        "Wenwu ke paas ten mysterious rings hain jo usse extraordinary power aur long life deti hain. Ying Li se milne ke baad woh family start karta hai. Uski death ke baad Wenwu phir violence ki taraf jaata hai aur Shang-Chi ko fighter banata hai. Adult Shang-Chi America mein doosri identity se rehta hai."
+      ],
+      [
+        "Ghar wapas jaana",
+        "Father ke log Shang-Chi par attack karte hain. Woh apni friend Katy ke saath sister Xialing ko dhoondne jaata hai. Wenwu ko lagta hai Ying Li abhi zinda hai aur Ta Lo naam ki hidden realm se bula rahi hai. Family ka ye conflict Ta Lo ke logon ko danger mein daal deta hai."
+      ],
+      [
+        "Ta Lo ki battle",
+        "Asli voice ek imprisoned creature ki hai jo Wenwu ko manipulate kar raha tha. Gate khulne ke baad creature bahar aata hai. Wenwu sach samajh kar Shang-Chi ko bachata hai aur rings usse de deta hai. Shang-Chi aur Ta Lo ke defenders guardian dragon ki help se creature ko defeat karte hain."
+      ],
+      [
+        "Mystery abhi baaki hai",
+        "Shang-Chi rings ki responsibility leta hai. Wong usse aur Katy ko doosre heroes se milwata hai. Rings se ek mysterious signal aa raha hai jise koi explain nahi kar paata. Xialing father ki organization sambhal leti hai. Ye open story points hain, confirmed Doomsday spoilers nahi."
+      ]
+    ]
+  },
+  "wakanda": {
+    "en": [
+      [
+        "A kingdom grieving its king",
+        "T’Challa has died, and Shuri struggles with the loss. Queen Ramonda leads Wakanda while other nations seek vibranium. A new vibranium detector brings attention to a hidden underwater society called Talokan and its ruler Namor."
+      ],
+      [
+        "A new conflict",
+        "Namor asks Wakanda to help protect Talokan’s secrecy. Riri Williams, the young scientist who built the detector, becomes central to the dispute. Shuri and Riri learn more about Talokan, but the negotiations fail. Namor attacks Wakanda, and Ramonda dies while saving Riri."
+      ],
+      [
+        "The next Black Panther",
+        "Shuri recreates the heart-shaped herb using knowledge connected to Talokan and becomes Black Panther. Driven by grief, she initially wants revenge. When she gains the upper hand against Namor, she chooses a truce instead of killing him. Their two nations now have a fragile alliance."
+      ],
+      [
+        "The legacy continues",
+        "Riri returns to her life outside Wakanda. In Haiti, Nakia introduces Shuri to the son she had with T’Challa. Shuri begins to accept her grief and her brother’s legacy. Ironheart continues Riri’s story; Shuri and Namor’s alliance is important background for future Wakandan stories."
+      ]
+    ],
+    "hi": [
+      [
+        "Wakanda ka sabse bada loss",
+        "T’Challa ki death ho chuki hai aur Shuri grief se struggle kar rahi hai. Queen Ramonda Wakanda lead karti hain. Doosre countries vibranium chahte hain. Ek naya detector hidden underwater kingdom Talokan aur uske ruler Namor ko spotlight mein le aata hai."
+      ],
+      [
+        "Naya conflict",
+        "Namor chahta hai Wakanda Talokan ki secrecy protect kare. Detector banane wali young scientist Riri Williams beech mein phans jaati hai. Shuri aur Riri Talokan ke baare mein jaan paati hain, lekin peace talks fail ho jaati hain. Namor Wakanda par attack karta hai aur Ramonda Riri ko bachate hue mar jaati hain."
+      ],
+      [
+        "Nayi Black Panther",
+        "Shuri Talokan se mile knowledge ki help se heart-shaped herb recreate karti hai aur Black Panther ban jaati hai. Woh pehle revenge chahti hai. Namor ko defeat karne ke baad usse maarne ki jagah truce choose karti hai. Ab dono kingdoms ki ek fragile alliance hai."
+      ],
+      [
+        "Legacy continue hoti hai",
+        "Riri Wakanda se wapas apni life mein jaati hai. Haiti mein Nakia Shuri ko T’Challa ke bete se milwati hai. Shuri dheere-dheere loss ko accept karti hai. Ironheart Riri ki story continue karta hai; Shuri aur Namor ka alliance future Wakanda stories ka useful background hai."
+      ]
+    ]
+  },
+  "thunderbolts": {
+    "en": [
+      [
+        "A group of people with nowhere to go",
+        "Yelena Belova and several operatives are sent into a trap connected to Valentina Allegra de Fontaine. Yelena, John Walker and Ghost discover Bob, a survivor of secret experiments. The group escapes, eventually joined by Bucky Barnes and Red Guardian. They realize Valentina has reasons to conceal what happened."
+      ],
+      [
+        "Sentry and the Void",
+        "Bob can become an extraordinarily powerful figure called Sentry, but he struggles with his own mental health and a destructive alter ego known as the Void. Valentina attempts to use his powers. The Void threatens New York, making people disappear into experiences shaped by their painful memories."
+      ],
+      [
+        "A different kind of victory",
+        "Yelena reaches Bob inside the darkness and the others join her. Instead of treating Bob as a monster to defeat, they help him confront his isolation. The people trapped by the Void return. Valentina publicly presents the group as the New Avengers, even though the team distrusts her."
+      ],
+      [
+        "The next connection",
+        "The group has become an unexpected new superhero team. A later credits scene shows them detecting a vessel connected to the Fantastic Four. The film establishes Bob’s unstable abilities and a separate team using the Avengers name; the exact Doomsday story is not known from this setup alone."
+      ]
+    ],
+    "hi": [
+      [
+        "Ek unlikely team",
+        "Yelena Belova aur kuch operatives Valentina ke ek trap mein phans jaate hain. Yelena, John Walker aur Ghost ko Bob milta hai, jo secret experiments se survive hua hai. Group escape karta hai aur Bucky Barnes aur Red Guardian bhi join karte hain. Sab samajhte hain ki Valentina kuch hide kar rahi hai."
+      ],
+      [
+        "Sentry aur Void",
+        "Bob ek extremely powerful hero Sentry ban sakta hai, lekin woh mental health problems aur Void naam ke destructive alter ego se struggle karta hai. Valentina uski powers use karna chahti hai. Void New York ke logon ko unki painful memories se bani darkness mein phansa deta hai."
+      ],
+      [
+        "Team ki real victory",
+        "Yelena darkness ke andar Bob tak pahunchti hai aur baaki team bhi join karti hai. Bob ko sirf enemy samajhkar fight karne ke bajaye woh usko batate hain ki woh akela nahi hai. Trapped log wapas aa jaate hain. Valentina public mein team ko New Avengers declare karti hai, jabki group us par trust nahi karta."
+      ],
+      [
+        "Aage ka connection",
+        "Ab ek unexpected New Avengers team exist karti hai. Credits ke baad team ek vessel detect karti hai jiska connection Fantastic Four se hai. Bob ki powers aur Avengers naam ko use karne wali separate team important context hain; isse Doomsday ka exact plot confirm nahi hota."
+      ]
+    ]
+  },
+  "first-steps": {
+    "en": [
+      [
+        "Marvel’s First Family in another world",
+        "Reed Richards, Sue Storm, Johnny Storm and Ben Grimm are established heroes in a retro-futuristic alternate Earth. Reed and Sue are expecting their first child. The Silver Surfer arrives to announce that Galactus, an immense cosmic being who consumes worlds, is coming for their planet."
+      ],
+      [
+        "The impossible choice",
+        "The family encounters Galactus and discovers that he wants their child, Franklin, in exchange for sparing Earth. They refuse to give him up. Reed develops a plan to transport Earth away, but the Silver Surfer destroys nearly all the necessary bridges. Johnny learns more about her past and why she serves Galactus."
+      ],
+      [
+        "Saving Earth and Franklin",
+        "The group uses the remaining portal in an attempt to send Galactus away. Sue expends her strength protecting Franklin and moving Galactus toward the portal. The Silver Surfer ultimately pushes him through, traveling with him. Sue collapses; Franklin’s extraordinary powers revive her. The family and Earth survive."
+      ],
+      [
+        "A visitor in the credits",
+        "Four years later, a cloaked visitor holding a metal mask is seen with Franklin. The scene teases Doctor Doom. This Fantastic Four belongs to a distinct continuity; their relationship to the other Marvel teams and the meaning of the visit are future-story questions, not confirmed answers."
+      ]
+    ],
+    "hi": [
+      [
+        "Doosri Earth ki First Family",
+        "Reed Richards, Sue Storm, Johnny Storm aur Ben Grimm ek retro-futuristic alternate Earth ke established heroes hain. Reed aur Sue apne first child ka wait kar rahe hain. Silver Surfer aakar batati hai ki planets consume karne wala cosmic being Galactus unki Earth ki taraf aa raha hai."
+      ],
+      [
+        "Impossible choice",
+        "Team ko pata chalta hai ki Galactus Earth ko chhodne ke badle unka child Franklin chahta hai. Family refuse karti hai. Reed planet ko teleport karne ka plan banata hai, lekin Silver Surfer almost saare bridges destroy kar deti hai. Johnny uski past life aur Galactus ko serve karne ka reason samajhta hai."
+      ],
+      [
+        "Earth aur Franklin ko bachana",
+        "Bacha hua portal use karke team Galactus ko door bhejne ki koshish karti hai. Sue Franklin ko protect karte hue apni strength exhaust kar deti hai. Silver Surfer Galactus ko portal ke andar push karti hai aur khud bhi saath chali jaati hai. Sue collapse ho jaati hai, lekin Franklin ki extraordinary powers usko revive kar deti hain."
+      ],
+      [
+        "Credits mein mystery visitor",
+        "Chaar saal baad Franklin ke saath ek cloaked visitor metal mask lekar dikhta hai. Scene Doctor Doom ko tease karta hai. Ye Fantastic Four alag continuity ke hain. Baaki Marvel teams ke saath unka connection aur visitor ka exact plan future film ke questions hain."
+      ]
+    ]
+  },
   "iron-man": {
     "en": [
       [
@@ -2008,5 +2506,993 @@ Object.assign(window.EXPANDED, {
         "Special Guardians Vol. 2 aur Vol. 3 ko emotionally connect karti hai, especially Mantis-Peter family relationship. Ise independently recap kar sakte ho."
       ]
     ]
+  },
+  "what-if-1": {
+    "en": [
+      [
+        "A different choice",
+        "The Watcher observes worlds that diverge from the familiar MCU: Peggy Carter receives the super-soldier serum, T'Challa becomes Star-Lord, and a version of Doctor Strange destroys his own reality while attempting to reverse a personal tragedy."
+      ],
+      [
+        "The threat that crosses worlds",
+        "Ultron wins in another universe, takes the Infinity Stones and discovers the Watcher. His ability to reach other realities forces the Watcher to break his rule of non-interference."
+      ],
+      [
+        "Guardians of the Multiverse",
+        "The Watcher recruits heroes from several realities. Their combined abilities and an internal attack on Ultron allow them to contain the danger. Strange Supreme remains behind to guard the imprisoned threat."
+      ],
+      [
+        "Remember for the roadmap",
+        "An Ultron with Infinity Stones threatens the multiverse, forcing the Watcher to recruit heroes from different worlds. They contain Ultron, establishing an anthology of alternate universes rather than a single MCU history."
+      ]
+    ],
+    "hi": [
+      [
+        "Ek alag choice",
+        "Watcher aise worlds dekhta hai jahan MCU ki familiar story badal jaati hai: Peggy serum leti hai, T'Challa Star-Lord banta hai aur ek Doctor Strange apni personal tragedy reverse karte hue khud ki reality destroy kar deta hai."
+      ],
+      [
+        "Universes ke paar danger",
+        "Ek reality mein Ultron jeetkar Infinity Stones leta hai aur Watcher ko discover karta hai. Doosri realities tak pahunchne ki uski power Watcher ko apna non-interference rule todne par majboor karti hai."
+      ],
+      [
+        "Multiverse ki team",
+        "Watcher alag realities se heroes recruit karta hai. Combined powers aur Ultron ke andar se attack threat ko contain karte hain. Strange Supreme imprisoned danger ko guard karta hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Infinity Stones wala Ultron multiverse ko threaten karta hai, isliye Watcher different worlds ke heroes recruit karta hai. Team Ultron ko contain karti hai; ye main MCU history nahi, alternate universes hain."
+      ]
+    ]
+  },
+  "dd-1": {
+    "en": [
+      [
+        "Lawyer by day",
+        "Matt Murdock lost his sight as a child but developed heightened senses. He opens a law practice with Foggy Nelson, helps Karen Page and secretly fights crime in Hell's Kitchen at night."
+      ],
+      [
+        "Fisk's city",
+        "Wilson Fisk presents himself as a man rebuilding the city while using a network of criminals and corrupt officials to consolidate control. Matt's investigations, alongside his friends' work, expose the cost of Fisk's plan."
+      ],
+      [
+        "Becoming Daredevil",
+        "Evidence against Fisk helps bring his operation down. Matt faces him and wins without abandoning his moral code. The season establishes a lawyer who uses both the legal system and vigilantism."
+      ],
+      [
+        "Remember for the roadmap",
+        "Wilson Fisk seeks to control Hell's Kitchen through crime and political influence. Matt exposes Fisk's network and brings him to justice, embracing the Daredevil identity."
+      ]
+    ],
+    "hi": [
+      [
+        "Din mein lawyer",
+        "Bachpan mein sight lose karne ke baad Matt Murdock ke baaki senses bahut strong ho jaate hain. Foggy ke saath law firm kholta hai, Karen Page ki help karta hai aur raat mein Hell's Kitchen protect karta hai."
+      ],
+      [
+        "Fisk ka control",
+        "Wilson Fisk khud ko city rebuild karne wala businessman dikhata hai, par criminals aur corrupt officials ki help se control badhata hai. Matt aur friends uske network ko expose karte hain."
+      ],
+      [
+        "Daredevil ki identity",
+        "Evidence se Fisk ka network girta hai. Matt uska saamna karke jeetta hai, lekin apne moral rules nahi todta. Legal system aur vigilantism dono uski identity ka part ban jaate hain."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Wilson Fisk crime aur political influence se Hell's Kitchen control karna chahta hai. Matt network expose karke Fisk ko justice tak laata hai aur Daredevil identity embrace karta hai."
+      ]
+    ]
+  },
+  "dd-2": {
+    "en": [
+      [
+        "Two approaches to justice",
+        "Frank Castle kills criminals after losing his family. Matt refuses to accept that execution is justice, even when they share enemies. Frank's trial challenges the law firm and the friendship between Matt, Foggy and Karen."
+      ],
+      [
+        "Elektra and the Hand",
+        "Matt's former lover Elektra returns and draws him into a conflict with the Hand. His mentor Stick and the secret organization complicate Matt's understanding of what he has been fighting."
+      ],
+      [
+        "A painful victory",
+        "Elektra dies in the confrontation. Frank continues on his own violent path, while Matt's law practice and relationships suffer. The Hand storyline continues into The Defenders."
+      ],
+      [
+        "Remember for the roadmap",
+        "The Hand's supernatural conspiracy complicates both his legal and personal lives. Elektra falls in battle and Matt's friendships and law practice suffer."
+      ]
+    ],
+    "hi": [
+      [
+        "Justice ke do raaste",
+        "Family lose karne ke baad Frank Castle criminals ko maarne lagta hai. Matt execution ko justice nahi maanta. Frank ka trial law firm aur Matt, Foggy, Karen ki friendship ko challenge karta hai."
+      ],
+      [
+        "Elektra aur Hand",
+        "Matt ki former lover Elektra lautkar usko Hand ke conflict mein le aati hai. Stick aur secret organization ki wajah se Matt ko apni fight ka bigger picture samajh aata hai."
+      ],
+      [
+        "Jeet ki keemat",
+        "Confrontation mein Elektra mar jaati hai. Frank apna violent raasta continue karta hai aur Matt ki firm aur relationships suffer karti hain. Hand ki story The Defenders mein aage badhti hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Hand ki supernatural conspiracy legal aur personal life complicate karti hai. Elektra battle mein girti hai aur Matt ki friendships aur practice suffer karti hain."
+      ]
+    ]
+  },
+  "defenders": {
+    "en": [
+      [
+        "Separate lives collide",
+        "Matt Murdock, Jessica Jones, Luke Cage and Danny Rand investigate different problems that point to the same organization. They initially have very different priorities and little reason to trust one another."
+      ],
+      [
+        "The Hand's plan",
+        "The team discovers the Hand's activities beneath New York, and Elektra returns under the organization's influence. Danny's Iron Fist power becomes important to the group's plan."
+      ],
+      [
+        "The collapse",
+        "The heroes stop the Hand's immediate operation. Matt remains with Elektra as the building collapses, and his friends believe him dead. His survival becomes the bridge to Daredevil Season 3."
+      ],
+      [
+        "Remember for the roadmap",
+        "They stop its plan, but Matt stays behind with Elektra as a building collapses. His presumed death sets up his return."
+      ]
+    ],
+    "hi": [
+      [
+        "Alag heroes, same problem",
+        "Matt, Jessica Jones, Luke Cage aur Danny Rand alag problems investigate karte hain jo same organization tak pahunchti hain. Shuru mein unki priorities alag hain aur trust kam hai."
+      ],
+      [
+        "Hand ka plan",
+        "Team New York ke neeche Hand ki activities discover karti hai. Elektra organization ke influence mein lautti hai aur Danny ki Iron Fist power plan ke liye important ho jaati hai."
+      ],
+      [
+        "Building collapse",
+        "Heroes Hand ka immediate operation rokte hain. Matt Elektra ke saath reh jaata hai aur building collapse hoti hai. Friends use dead samajhte hain; uska survive karna Daredevil Season 3 ka bridge hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Plan rukta hai, par building collapse ke waqt Matt Elektra ke saath peeche rehta hai. Uski presumed death return ko set up karti hai."
+      ]
+    ]
+  },
+  "dd-3": {
+    "en": [
+      [
+        "After the collapse",
+        "Matt survives but loses faith in his mission and withdraws from his friends. He recovers at a church and struggles to reconcile the life of Matt Murdock with his vigilante identity."
+      ],
+      [
+        "Fisk's counterattack",
+        "Fisk manipulates federal agents and uses Benjamin Poindexter, a highly skilled marksman, to impersonate Daredevil and discredit him. Karen and Foggy also become targets of the effort to control the city."
+      ],
+      [
+        "Choosing his code",
+        "Matt fights Fisk and Poindexter but refuses to kill Fisk. He forces Fisk to back down and protects the people he loves. Matt, Foggy and Karen begin rebuilding their professional and personal relationships."
+      ],
+      [
+        "Remember for the roadmap",
+        "Fisk manipulates the FBI and turns Benjamin Poindexter into a false Daredevil. Matt ultimately defeats Fisk without killing him, protects his friends and rebuilds his relationships."
+      ]
+    ],
+    "hi": [
+      [
+        "Collapse ke baad",
+        "Matt survive karta hai, par mission par faith lose karke friends se door ho jaata hai. Church mein recover karte hue apni lawyer aur vigilante identities ko reconcile karne ki koshish karta hai."
+      ],
+      [
+        "Fisk ka counterattack",
+        "Fisk federal agents ko manipulate karta hai aur expert marksman Benjamin Poindexter ko fake Daredevil banata hai. Karen aur Foggy bhi city control karne ki koshish mein targets ban jaate hain."
+      ],
+      [
+        "Apne principles par tikna",
+        "Matt Fisk aur Poindexter se ladta hai par Fisk ko maarne se mana karta hai. Apne loved ones ko protect karta hai. Matt, Foggy aur Karen relationships aur law work rebuild karte hain."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Fisk FBI manipulate karke Benjamin Poindexter ko fake Daredevil banata hai. Matt Fisk ko bina maare defeat karta hai, friends protect karta hai aur relationships rebuild karta hai."
+      ]
+    ]
+  },
+  "punisher-1": {
+    "en": [
+      [
+        "The truth behind the loss",
+        "Frank Castle tries to disappear after his revenge mission, but discovers that the murder of his family is connected to a larger conspiracy. He reluctantly works with Micro, a former intelligence analyst with a family of his own."
+      ],
+      [
+        "Old loyalties break",
+        "Their investigation connects Frank's military past to covert wrongdoing. His old friend Billy Russo is implicated, making the conflict personal rather than merely another fight against criminals."
+      ],
+      [
+        "Exposing the conspiracy",
+        "Frank confronts the people responsible and exposes the larger operation. He survives and attempts to face his grief, but his experience leaves the future of his violent mission unresolved."
+      ],
+      [
+        "Remember for the roadmap",
+        "He discovers betrayal by people from his military past, including Billy Russo. Frank exposes the conspiracy and survives, but his violent mission remains unresolved."
+      ]
+    ],
+    "hi": [
+      [
+        "Family loss ka sach",
+        "Revenge ke baad Frank gayab hona chahta hai, par family murder ek badi conspiracy se connected nikalta hai. Woh Micro ke saath reluctantly kaam karta hai, jiski khud ki family hai."
+      ],
+      [
+        "Purane dost aur betrayal",
+        "Investigation Frank ke military past aur covert wrongdoing ko connect karti hai. Purana dost Billy Russo involved hai, isliye fight aur personal ho jaati hai."
+      ],
+      [
+        "Conspiracy expose",
+        "Frank responsible logon ka saamna karke operation expose karta hai. Survive karke grief face karne ki koshish karta hai, lekin uska violent mission abhi khatam nahi hua."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Military past ke logon ki betrayal, including Billy Russo, discover hoti hai. Frank conspiracy expose karke survive karta hai, par violent mission unresolved rehta hai."
+      ]
+    ]
+  },
+  "punisher-2": {
+    "en": [
+      [
+        "An unwanted responsibility",
+        "Frank meets Amy Bendix, a young woman in danger because of evidence tied to powerful people. Instead of leaving her to face the threat alone, Frank protects her and becomes part of a new conflict."
+      ],
+      [
+        "Billy returns",
+        "Billy Russo survives his earlier confrontation with Frank but has damaged memories. His return forces Frank to confront the consequences of their broken friendship, while John Pilgrim pursues Amy for a separate agenda."
+      ],
+      [
+        "The Punisher remains",
+        "Frank ends the immediate threats and ensures Amy can move on. He ultimately accepts his continuing vigilante identity rather than settling into an ordinary life."
+      ],
+      [
+        "Remember for the roadmap",
+        "Billy Russo returns with damaged memories and seeks revenge. Frank ends the immediate threats and accepts that he continues to live as the Punisher."
+      ]
+    ],
+    "hi": [
+      [
+        "Ek nayi responsibility",
+        "Frank Amy Bendix se milta hai, jo powerful logon se connected evidence ki wajah se danger mein hai. Use akela chhodne ke bajay Frank protect karta hai aur nayi fight mein aa jaata hai."
+      ],
+      [
+        "Billy ki return",
+        "Billy Russo pehli fight survive karta hai lekin memories damage hain. Uski return Frank ko broken friendship ke consequences face karwati hai. John Pilgrim alag agenda ke liye Amy ko pursue karta hai."
+      ],
+      [
+        "Punisher ab bhi hai",
+        "Frank immediate threats end karta hai aur Amy ko aage badhne ka chance deta hai. Ordinary life ke bajay apni vigilante identity accept karta hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Billy Russo damaged memories ke saath return karke revenge chahta hai. Frank immediate threats end karta hai aur Punisher ki life accept karta hai."
+      ]
+    ]
+  },
+  "venom": {
+    "en": [
+      [
+        "A failed investigation",
+        "Journalist Eddie Brock investigates the Life Foundation and loses much of his ordinary life in the process. The organization is experimenting with alien symbiotes, one of which attaches to Eddie."
+      ],
+      [
+        "An unusual partnership",
+        "Venom gives Eddie extraordinary abilities, but they disagree about what to do with them. The stronger symbiote Riot bonds with Carlton Drake and plans to bring more symbiotes to Earth."
+      ],
+      [
+        "Choosing Earth",
+        "Eddie and Venom stop Riot and choose to remain together. They create an uneasy agreement about how to use their powers. This establishes the Sony Venom continuity, separate from the main MCU."
+      ],
+      [
+        "Remember for the roadmap",
+        "Eddie and Venom develop an uneasy partnership and stop another symbiote, Riot, from bringing more of their kind to Earth. They remain bonded as an unconventional protector."
+      ]
+    ],
+    "hi": [
+      [
+        "Investigation se sab badla",
+        "Journalist Eddie Brock Life Foundation investigate karta hai aur apni normal life kaafi had tak lose karta hai. Foundation alien symbiotes par experiment karti hai aur ek Eddie ke saath bond ho jaata hai."
+      ],
+      [
+        "Unusual partnership",
+        "Venom Eddie ko superpowers deta hai, par dono powers ke use par agree nahi karte. Powerful symbiote Riot Carlton Drake ke saath bond hokar aur symbiotes Earth par lana chahta hai."
+      ],
+      [
+        "Earth ko choose karna",
+        "Eddie aur Venom Riot ko rokte hain aur saath rehne ka decision lete hain. Powers kaise use karni hain, us par uneasy agreement banta hai. Ye Sony Venom continuity hai, main MCU se alag."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Eddie aur Venom uneasy partnership banakar Riot ko aur symbiotes Earth lane se rokte hain. Dono unconventional protector ki tarah bonded rehte hain."
+      ]
+    ]
+  },
+  "venom-2": {
+    "en": [
+      [
+        "Living together is hard",
+        "Eddie and Venom struggle to share a life. Eddie interviews imprisoned killer Cletus Kasady, who becomes bonded to a new symbiote called Carnage after an encounter with Eddie."
+      ],
+      [
+        "Carnage and Shriek",
+        "Cletus escapes and reunites with Frances Barrison, known as Shriek. Their destructive plans bring them into conflict with Eddie, who must repair his relationship with Venom to stand a chance."
+      ],
+      [
+        "A fragile victory",
+        "Eddie and Venom defeat Carnage and leave their old life behind. A credits scene briefly transports them into a reality where the MCU Spider-Man is known, a connection explored in the next Spider-Man film's credits."
+      ],
+      [
+        "Remember for the roadmap",
+        "Eddie and Venom reconcile after a falling out and defeat Carnage. A credits sequence briefly connects their reality to the MCU Spider-Man."
+      ]
+    ],
+    "hi": [
+      [
+        "Saath rehna mushkil hai",
+        "Eddie aur Venom ek life share karne mein struggle karte hain. Eddie imprisoned killer Cletus Kasady ka interview leta hai aur encounter ke baad Cletus Carnage naam ke symbiote se bond ho jaata hai."
+      ],
+      [
+        "Carnage aur Shriek",
+        "Cletus escape karke Frances Barrison, yaani Shriek, se reunite karta hai. Unka destructive plan Eddie ko challenge karta hai, jise Venom ke saath relationship repair karna padta hai."
+      ],
+      [
+        "Temporary jeet",
+        "Eddie aur Venom Carnage ko harakar purani life chhodte hain. Credits mein kuch time ke liye MCU Spider-Man wali reality mein pahunchte hain; connection agle Spider-Man film ke credits mein dikhta hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Eddie aur Venom apni fight resolve karke Carnage defeat karte hain. Credits sequence briefly unki reality MCU Spider-Man se connect karti hai."
+      ]
+    ]
+  },
+  "spider-verse-1": {
+    "en": [
+      [
+        "Miles gets powers",
+        "Brooklyn teenager Miles Morales gains powers after a spider bite. When Kingpin activates a collider, Miles witnesses a tragedy and discovers Spider-people arriving from other realities."
+      ],
+      [
+        "Learning from the others",
+        "Peter B. Parker, Gwen Stacy and other Spider-people help Miles understand his abilities. They must shut down the collider and return home before the unstable cross-universe travel harms them."
+      ],
+      [
+        "A leap of faith",
+        "Miles stops waiting to be told he is ready and becomes his own version of Spider-Man. He sends his new friends home and defeats Kingpin, protecting his universe."
+      ],
+      [
+        "Remember for the roadmap",
+        "He learns to trust himself, sends the others home and stops Kingpin. Miles becomes his world's Spider-Man."
+      ]
+    ],
+    "hi": [
+      [
+        "Miles ko powers milti hain",
+        "Brooklyn ka teenager Miles Morales spider bite ke baad powers gain karta hai. Kingpin collider activate karta hai, Miles ek tragedy dekhta hai aur alag realities se aaye Spider-people ko discover karta hai."
+      ],
+      [
+        "Doosron se seekhna",
+        "Peter B. Parker, Gwen Stacy aur baaki Spider-people Miles ko powers samajhne mein help karte hain. Collider band karke ghar lautna hai, warna unstable multiverse travel unko harm karega."
+      ],
+      [
+        "Leap of faith",
+        "Miles ready hone ki permission ka wait karna chhodkar apna Spider-Man banta hai. Naye friends ko ghar bhejta hai aur Kingpin ko harakar apni reality protect karta hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Khud par trust karna seekhkar sabko ghar bhejta hai aur Kingpin ko rokta hai. Miles apni world ka Spider-Man banta hai."
+      ]
+    ]
+  },
+  "groot-1": {
+    "en": [
+      [
+        "Life between bigger adventures",
+        "These short animated stories center on Baby Groot rather than a major Guardians mission. Groot explores his surroundings, encounters unfamiliar creatures and creates small problems through curiosity."
+      ],
+      [
+        "A tiny hero with a big personality",
+        "The focus is on Groot's playful behavior, stubbornness and resourcefulness. The episodes are self-contained, so there is no large villain or single continuing plot to follow."
+      ],
+      [
+        "Viewing context",
+        "Enjoy them as optional character moments. They help a beginner recognize Baby Groot and his personality, but skipping them does not remove a major prerequisite for the Avengers story."
+      ],
+      [
+        "Remember for the roadmap",
+        "A series of short adventures follows Baby Groot as he explores unfamiliar surroundings and gets into trouble. These small comic stories expand his personality but are not essential to the main narrative."
+      ]
+    ],
+    "hi": [
+      [
+        "Badi adventures ke beech",
+        "Ye short animated stories kisi major Guardians mission ke bajay Baby Groot par focus karti hain. Groot surroundings explore karta hai, new creatures se milta hai aur curiosity se chhoti problems create karta hai."
+      ],
+      [
+        "Chhota hero, badi personality",
+        "Groot ka playful behavior, stubbornness aur resourcefulness main focus hai. Episodes self-contained hain; ek bada villain ya continuous plot follow nahi karna."
+      ],
+      [
+        "Kahan fit hota hai",
+        "Inko optional character moments ki tarah dekho. Baby Groot aur personality samajhne mein help milti hai, par skip karne se Avengers ki main story ka major prerequisite miss nahi hota."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Short adventures mein Baby Groot unfamiliar surroundings explore karta hai aur funny trouble mein phas jata hai. Ye personality expand karte hain par main story ke liye essential nahi."
+      ]
+    ]
+  },
+  "spider-verse-2": {
+    "en": [
+      [
+        "An old friend returns",
+        "Miles wants to reconnect with Gwen while balancing school and family. A new enemy called the Spot grows from an apparently minor threat into someone able to move between universes."
+      ],
+      [
+        "The Spider-Society",
+        "Gwen introduces Miles to a group led by Miguel O'Hara. Miguel believes certain canon events are necessary for the survival of universes. Miles refuses to accept a prediction that his father must die."
+      ],
+      [
+        "A story left open",
+        "Miles escapes the Society but ends up on Earth-42, where another Miles became the Prowler. Gwen gathers friends to find him. The Spot and the threat to Miles's father remain unresolved at the cliffhanger."
+      ],
+      [
+        "Remember for the roadmap",
+        "He rejects that rule to save his father while the Spot becomes more powerful. Miles ends up in the wrong universe and Gwen gathers allies to find him."
+      ]
+    ],
+    "hi": [
+      [
+        "Purani dost lautti hai",
+        "Miles school aur family balance karte hue Gwen se reconnect karna chahta hai. Spot naam ka naya enemy chhote threat se universes ke beech travel karne wala danger ban jaata hai."
+      ],
+      [
+        "Spider-Society",
+        "Gwen Miles ko Miguel O'Hara ki team se introduce karti hai. Miguel maanta hai kuch canon events universes ko survive karne ke liye zaroori hain. Miles father ki predicted death accept nahi karta."
+      ],
+      [
+        "Story abhi baaki hai",
+        "Miles Society se escape karke Earth-42 pahunchta hai jahan doosra Miles Prowler bana hai. Gwen friends gather karti hai. Spot aur Miles ke father ka danger cliffhanger par unresolved hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Father ko bachane ke liye Miles rule reject karta hai aur Spot powerful hota hai. Miles wrong universe mein phas jata hai, Gwen allies gather karti hai."
+      ]
+    ]
+  },
+  "groot-2": {
+    "en": [
+      [
+        "More small adventures",
+        "Baby Groot returns for another set of standalone animated shorts. The stories use cosmic settings and everyday discoveries to show his curiosity, with comic trouble often caused by his own choices."
+      ],
+      [
+        "Personality over plot",
+        "There is no single season-long conflict to resolve. The episodes focus on expressive visual comedy and small encounters rather than changes to the Guardians' larger story."
+      ],
+      [
+        "Why watch it?",
+        "Watch for fun and for Groot's character, not because the main timeline depends on it. This is a low-commitment optional branch of the library."
+      ],
+      [
+        "Remember for the roadmap",
+        "Baby Groot continues a collection of playful cosmic misadventures. The shorts offer light character moments without major required story connections."
+      ]
+    ],
+    "hi": [
+      [
+        "Aur chhoti adventures",
+        "Baby Groot standalone animated shorts ke naye set mein lautta hai. Cosmic settings aur everyday discoveries uski curiosity dikhati hain; funny trouble aksar uske choices se aata hai."
+      ],
+      [
+        "Plot se zyada personality",
+        "Ek season-long conflict resolve nahi karna. Episodes Guardians ki larger story badalne ke bajay visual comedy aur chhote encounters par focus karte hain."
+      ],
+      [
+        "Kyun dekhein?",
+        "Fun aur Groot ki personality ke liye dekho, main timeline ki dependency ke liye nahi. Library ka optional, low-commitment branch hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Baby Groot ki playful cosmic misadventures continue hoti hain. Ye fun character moments hain, major required story connections nahi."
+      ]
+    ]
+  },
+  "what-if-2": {
+    "en": [
+      [
+        "More alternate worlds",
+        "The Watcher presents new variations on MCU events. Captain Carter returns, and Kahhori is introduced in an alternate history where the Tesseract gives her extraordinary abilities."
+      ],
+      [
+        "Strange Supreme's plan",
+        "A grieving version of Strange seeks to restore his destroyed universe by gathering powerful beings from other realities. His plan puts those worlds and their inhabitants at risk."
+      ],
+      [
+        "Stopping the sacrifice",
+        "Captain Carter and Kahhori oppose Strange. He ultimately sacrifices himself in the conflict. The season reinforces the idea that a familiar name does not necessarily mean the same character history in every universe."
+      ],
+      [
+        "Remember for the roadmap",
+        "Strange Supreme tries to restore his lost universe by sacrificing other realities' powerful beings. Carter and Kahhori stop him, and he ultimately sacrifices himself in the confrontation."
+      ]
+    ],
+    "hi": [
+      [
+        "Aur alternate worlds",
+        "Watcher MCU events ke naye variations dikhata hai. Captain Carter lautti hai aur alternate history mein Tesseract se powers paane wali Kahhori introduce hoti hai."
+      ],
+      [
+        "Strange Supreme ka plan",
+        "Grieving Strange doosri realities ke powerful beings collect karke destroyed universe restore karna chahta hai. Isse un worlds aur inhabitants ko risk hai."
+      ],
+      [
+        "Sacrifice rokna",
+        "Captain Carter aur Kahhori Strange ka oppose karti hain. End mein Strange khud sacrifice karta hai. Familiar naam ka matlab har universe mein same character history nahi hota."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Strange Supreme apni lost universe restore karne ke liye other realities ke powerful beings sacrifice karna chahta hai. Carter aur Kahhori usko rokte hain aur end mein Strange khud sacrifice karta hai."
+      ]
+    ]
+  },
+  "ff-2015": {
+    "en": [
+      [
+        "A science experiment",
+        "Reed Richards and other young researchers build technology that lets them travel to another dimension. An expedition goes wrong, leaving Victor behind and altering the bodies of the returning team."
+      ],
+      [
+        "Living with powers",
+        "Reed can stretch, Sue can become invisible and create force fields, Johnny produces fire and Ben gains a rock-like body. They struggle with how others control their abilities and what their changed lives mean."
+      ],
+      [
+        "Four against Doom",
+        "Victor returns with dangerous powers and a plan that threatens Earth. The four work together to stop him. This is a separate 2015 adaptation, not the same team as the newer MCU Fantastic Four."
+      ],
+      [
+        "Remember for the roadmap",
+        "Victor remains behind and later returns with a plan to destroy Earth. The four combine their abilities to stop him and form a team in this separate continuity."
+      ]
+    ],
+    "hi": [
+      [
+        "Science experiment",
+        "Reed Richards aur young researchers doosri dimension tak travel karne ki technology banate hain. Expedition galat jaati hai, Victor peeche reh jaata hai aur lautne wali team ke bodies change ho jaate hain."
+      ],
+      [
+        "Powers ke saath life",
+        "Reed stretch karta hai, Sue invisible hokar force fields banati hai, Johnny fire aur Ben rock-like body paata hai. Dono powers par doosron ke control aur badli life se struggle karte hain."
+      ],
+      [
+        "Doom ke khilaaf chaar",
+        "Victor dangerous powers aur Earth ko threaten karne wale plan ke saath lautta hai. Chaaron milkar use rokte hain. Ye 2015 ki separate adaptation hai, newer MCU Fantastic Four nahi."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Victor wahan reh jata hai aur baad mein Earth destroy karne ka plan lekar aata hai. Chaaron powers combine karke usko rokte hain; ye separate continuity hai."
+      ]
+    ]
+  },
+  "xlast": {
+    "en": [
+      [
+        "The mutant cure",
+        "A treatment is developed that suppresses mutant powers. Some mutants see it as a personal choice, while Magneto views it as an existential threat. The disagreement divides the community."
+      ],
+      [
+        "Jean's return",
+        "Jean Grey survives her apparent death but emerges with overwhelming Phoenix powers. Her loss of control puts even her friends in danger, complicating the wider struggle over the cure."
+      ],
+      [
+        "A tragic choice",
+        "The X-Men confront Magneto's forces and the Phoenix. Logan kills Jean to prevent more destruction, and the team must move forward after devastating losses. This is part of the original Fox X-Men timeline."
+      ],
+      [
+        "Remember for the roadmap",
+        "Jean returns as the powerful Phoenix and becomes increasingly dangerous. Wolverine kills her to stop further destruction, and the X-Men face a changed future."
+      ]
+    ],
+    "hi": [
+      [
+        "Mutant cure",
+        "Ek treatment mutant powers suppress kar sakta hai. Kuch mutants ke liye ye personal choice hai, Magneto ise existence ke liye threat maanta hai. Community divide ho jaati hai."
+      ],
+      [
+        "Jean ki return",
+        "Jean apparent death survive karti hai par overwhelming Phoenix powers ke saath lautti hai. Control lose karna friends ko bhi danger mein daalta hai aur cure wali fight complicate karta hai."
+      ],
+      [
+        "Tragic choice",
+        "X-Men Magneto ki forces aur Phoenix face karte hain. Logan aur destruction rokne ke liye Jean ko maar deta hai. Team huge losses ke baad aage badhti hai. Ye original Fox timeline ka part hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Jean powerful Phoenix ke roop mein lautkar dangerous ho jati hai. Wolverine aur destruction rokne ke liye Jean ko maar deta hai aur X-Men ka future badal jata hai."
+      ]
+    ]
+  },
+  "xorigins": {
+    "en": [
+      [
+        "Logan's past",
+        "Logan and Victor Creed share a long history as brothers with mutant abilities. Their military experiences and violent missions eventually bring them to a group led by William Stryker."
+      ],
+      [
+        "Weapon X",
+        "Logan leaves that life but is drawn back into Stryker's plans. His skeleton is bonded with adamantium, giving him the metal claws and nearly indestructible skeleton associated with Wolverine."
+      ],
+      [
+        "Memory and identity",
+        "Logan confronts Stryker's experiments and survives, but loses much of his memory. The film explains one version of his origin, and its Wade Wilson is not the same portrayal as the later Deadpool films."
+      ],
+      [
+        "Remember for the roadmap",
+        "His skeleton is bonded with adamantium. He survives the conflict but loses much of his memory, explaining the origins of his Wolverine identity."
+      ]
+    ],
+    "hi": [
+      [
+        "Logan ka past",
+        "Logan aur Victor Creed mutant powers wale brothers hain. Military experiences aur violent missions unko William Stryker ki team tak le aati hain."
+      ],
+      [
+        "Weapon X",
+        "Logan woh life chhodta hai par Stryker ke plan mein phir phas jaata hai. Skeleton adamantium se bond hota hai, jisse metal claws aur almost indestructible skeleton milte hain."
+      ],
+      [
+        "Memory aur identity",
+        "Logan Stryker ke experiments face karke survive karta hai par kaafi memories kho deta hai. Ye origin ka ek version hai; iska Wade Wilson later Deadpool films jaisa nahi hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Skeleton adamantium se bond hota hai. Conflict survive karta hai par memories kho deta hai, Wolverine identity ki origin samajh aati hai."
+      ]
+    ]
+  },
+  "wolverine": {
+    "en": [
+      [
+        "A life without purpose",
+        "After the events of The Last Stand, Logan is haunted by Jean's death and withdraws from others. Yukio brings him to Japan to meet Yashida, a man he once saved."
+      ],
+      [
+        "Mortality and betrayal",
+        "Yashida offers Logan a way to give up his healing ability. When Logan becomes vulnerable and protects Yashida's granddaughter Mariko, he discovers that the family's conflict hides a deeper scheme."
+      ],
+      [
+        "Choosing to live",
+        "Logan confronts the conspiracy and the armored threat behind it. He regains his healing and leaves with a renewed sense of purpose. The credits scene helps set up the return of familiar X-Men figures."
+      ],
+      [
+        "Remember for the roadmap",
+        "A conspiracy involving the man's family and a suit of armor puts Logan and Mariko in danger. Logan defeats the plot and regains a sense of purpose."
+      ]
+    ],
+    "hi": [
+      [
+        "Purpose ke bina life",
+        "The Last Stand ke baad Logan Jean ki death se haunted hai aur doosron se door ho gaya hai. Yukio use Japan le jaati hai Yashida se milne, jise usne pehle bachaya tha."
+      ],
+      [
+        "Mortality aur betrayal",
+        "Yashida healing ability chhodne ka offer deta hai. Logan vulnerable ho jaata hai aur Mariko ko protect karte hue family conflict ke peeche deeper scheme discover karta hai."
+      ],
+      [
+        "Jeene ka decision",
+        "Logan conspiracy aur armored threat face karta hai. Healing wapas paata hai aur renewed purpose ke saath nikalta hai. Credits familiar X-Men figures ki return set up karte hain."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Family conspiracy aur armored enemy Logan aur Mariko ko danger mein daalte hain. Logan plot defeat karke purpose regain karta hai."
+      ]
+    ]
+  },
+  "apocalypse": {
+    "en": [
+      [
+        "An ancient power awakens",
+        "Apocalypse, an ancient mutant, awakens in the 1980s and believes the world should be remade under his rule. He recruits powerful mutants, including a grieving Magneto."
+      ],
+      [
+        "A new generation",
+        "Charles Xavier's students include younger versions of Cyclops, Jean Grey and other X-Men. Apocalypse's plan draws them into a fight that forces them to become a real team."
+      ],
+      [
+        "The team wins",
+        "Magneto turns against Apocalypse, and Jean releases a tremendous level of power during the battle. Xavier's school continues, now with young X-Men ready to train. The film belongs to the revised Fox timeline."
+      ],
+      [
+        "Remember for the roadmap",
+        "Young X-Men fight him as Magneto questions his loyalty. Jean unleashes immense power, helping defeat Apocalypse; Xavier's school continues training the next generation."
+      ]
+    ],
+    "hi": [
+      [
+        "Ancient power jaagti hai",
+        "1980s mein ancient mutant Apocalypse jaagkar duniya apne rule ke neeche remake karna chahta hai. Powerful mutants recruit karta hai, including grieving Magneto."
+      ],
+      [
+        "Nayi generation",
+        "Charles Xavier ke students mein young Cyclops, Jean Grey aur doosre X-Men hain. Apocalypse ka plan inko fight mein laata hai aur real team banne par majboor karta hai."
+      ],
+      [
+        "Team jeetti hai",
+        "Magneto Apocalypse ke against ho jaata hai aur Jean huge power unleash karti hai. Xavier ka school young X-Men ki training ke saath continue karta hai. Ye revised Fox timeline ka part hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Young X-Men usse ladte hain aur Magneto apni loyalty question karta hai. Jean immense power unleash karke Apocalypse ko harane mein help karti hai; school next generation train karta hai."
+      ]
+    ]
+  },
+  "dark-phoenix": {
+    "en": [
+      [
+        "Power beyond control",
+        "Jean absorbs a mysterious cosmic force on a space rescue mission. Her powers grow dramatically, but buried memories and the force itself destabilize her relationships with the X-Men."
+      ],
+      [
+        "A divided family",
+        "A tragedy fractures the team, and an alien faction attempts to use Jean and the power inside her. The X-Men struggle over whether she is someone to save or a danger they must stop."
+      ],
+      [
+        "Jean's decision",
+        "Jean ultimately turns her power against the alien threat to protect her friends. She appears to transcend her old existence. This is another adaptation of the Phoenix story, distinct from The Last Stand."
+      ],
+      [
+        "Remember for the roadmap",
+        "An alien faction seeks to manipulate her, and the team fractures after a tragedy. Jean ultimately uses her power to protect her friends, seemingly transcending her former life."
+      ]
+    ],
+    "hi": [
+      [
+        "Control se bahar power",
+        "Space rescue mission mein Jean mysterious cosmic force absorb karti hai. Powers bahut badh jaati hain, par buried memories aur force X-Men ke saath relationships disturb karte hain."
+      ],
+      [
+        "Bikharti family",
+        "Tragedy team ko todti hai aur alien faction Jean aur uski power ko use karna chahti hai. X-Men decide nahi kar paate ki Jean ko bachana hai ya threat ki tarah rokna hai."
+      ],
+      [
+        "Jean ka decision",
+        "Jean friends protect karne ke liye power alien threat ke against use karti hai. Woh purani existence se aage badhti dikhti hai. Ye Phoenix story ki alag adaptation hai, The Last Stand se distinct."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Alien faction usko manipulate karna chahti hai aur tragedy ke baad team split hoti hai. Jean friends protect karne ke liye power use karti hai aur apni purani life se aage badhti dikhti hai."
+      ]
+    ]
+  },
+  "new-mutants": {
+    "en": [
+      [
+        "A locked facility",
+        "Dani Moonstar wakes in an isolated facility with other young mutants who are told they must learn to control their abilities. The group experiences frightening events connected to their pasts."
+      ],
+      [
+        "Fear becomes real",
+        "The facility is not simply a safe school. Dani's emerging powers manifest people's fears, and the group learns that the institution has a hidden purpose."
+      ],
+      [
+        "Escaping together",
+        "Rather than treating Dani as an enemy, the young mutants work together against the immediate danger. They escape the facility. The film is a largely self-contained Fox-era mutant story."
+      ],
+      [
+        "Remember for the roadmap",
+        "Dani learns that her power is causing the visions. The group confronts the facility's hidden agenda and escapes together."
+      ]
+    ],
+    "hi": [
+      [
+        "Locked facility",
+        "Dani Moonstar isolated facility mein jaagti hai jahan young mutants ko apni abilities control karne ko bola jaata hai. Group apne past se connected scary events face karta hai."
+      ],
+      [
+        "Fear real ban jaata hai",
+        "Facility simple safe school nahi hai. Dani ki emerging powers logon ke fears manifest karti hain aur institution ka hidden purpose samajh aata hai."
+      ],
+      [
+        "Saath escape",
+        "Dani ko enemy banane ke bajay young mutants immediate danger ke against saath kaam karte hain. Facility se escape karte hain. Ye largely self-contained Fox-era mutant story hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Dani ko pata chalta hai ki visions uski power se aa rahe hain. Group hidden agenda confront karke saath escape karta hai."
+      ]
+    ]
+  },
+  "xmen97-1": {
+    "en": [
+      [
+        "A new leader",
+        "After Xavier's apparent departure, the X-Men face a new situation when Magneto takes leadership. The team attempts to protect mutants while dealing with distrust, internal conflict and changing public opinion."
+      ],
+      [
+        "Genosha changes everything",
+        "A devastating attack on the mutant nation of Genosha intensifies the conflict. Survivors and the team must deal with grief, while Bastion's plan uses advanced Sentinel technology to target mutants."
+      ],
+      [
+        "Scattered through time",
+        "The X-Men confront Bastion and his wider plan. The finale disrupts the team's position in time, leaving members in different eras and setting up further stories. This is an animated continuation of the 1990s series."
+      ],
+      [
+        "Remember for the roadmap",
+        "Magneto leads the team for a time, and the destruction of Genosha deepens mutant-human tensions. The team faces Bastion's Sentinel plan, with the finale scattering members across time."
+      ]
+    ],
+    "hi": [
+      [
+        "Naya leader",
+        "Xavier ki apparent departure ke baad Magneto leadership leta hai. Team mutants protect karne ki koshish karti hai, par distrust, internal conflicts aur badalti public opinion face karti hai."
+      ],
+      [
+        "Genosha sab badal deta hai",
+        "Mutant nation Genosha par devastating attack conflict badhata hai. Team grief se deal karti hai, aur Bastion advanced Sentinel technology se mutants target karne ka plan banata hai."
+      ],
+      [
+        "Time mein bikharna",
+        "X-Men Bastion aur uske plan ka saamna karte hain. Finale team members ko alag time periods mein scatter karta hai aur future story set hoti hai. Ye 1990s animated series ka continuation hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Magneto kuch time team lead karta hai aur Genosha destruction mutant-human tensions badhata hai. Team Bastion ke Sentinel plan se ladti hai; finale members ko time mein scatter karta hai."
+      ]
+    ]
+  },
+  "venom-3": {
+    "en": [
+      [
+        "On the run",
+        "Eddie and Venom are fugitives trying to stay together. Their bond contains a key connected to the imprisonment of Knull, a cosmic threat seeking freedom."
+      ],
+      [
+        "The pursuit",
+        "Creatures hunting the key and human efforts to contain symbiotes force the pair into escalating danger. Other symbiotes become involved, showing that Venom is part of a much larger alien history."
+      ],
+      [
+        "A goodbye",
+        "Venom sacrifices himself to prevent the immediate danger from succeeding, leaving Eddie alone. The film closes a major chapter of their partnership; it does not establish Knull as a confirmed Doomsday villain."
+      ],
+      [
+        "Remember for the roadmap",
+        "They try to survive together while encountering other symbiotes. Venom sacrifices himself to stop the immediate threat, leaving Eddie to continue alone."
+      ]
+    ],
+    "hi": [
+      [
+        "Dono bhaag rahe hain",
+        "Eddie aur Venom fugitives hain aur saath rehna chahte hain. Unke bond mein Knull ki imprisonment se connected key hai; Knull freedom chahta hai."
+      ],
+      [
+        "Pursuit",
+        "Key hunt karne wale creatures aur symbiotes contain karne ki human efforts dono ko danger mein daalte hain. Doosre symbiotes se pata chalta hai ki Venom ki alien history bahut badi hai."
+      ],
+      [
+        "Goodbye",
+        "Venom immediate danger rokne ke liye sacrifice karta hai, Eddie akela reh jaata hai. Partnership ka major chapter close hota hai; Knull ko confirmed Doomsday villain nahi banata."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Dono survive karte hue other symbiotes se milte hain. Venom immediate threat rokne ke liye sacrifice karta hai aur Eddie akela aage badhta hai."
+      ]
+    ]
+  },
+  "daredevil-ba-1": {
+    "en": [
+      [
+        "A city without its old protector",
+        "A devastating personal loss pushes Matt away from vigilantism. He tries to rebuild through his legal work while Wilson Fisk returns to public life and becomes mayor of New York."
+      ],
+      [
+        "Two kinds of power",
+        "Matt's cases and Fisk's campaign against vigilantes place them on opposing sides. The conflict becomes about political authority and the rights of the people Matt has tried to protect, not just their personal rivalry."
+      ],
+      [
+        "Resistance begins",
+        "Fisk consolidates his power while Matt returns to his masked identity and begins gathering support against the new order. The struggle remains open for the next season."
+      ],
+      [
+        "Remember for the roadmap",
+        "Matt's legal work and Fisk's anti-vigilante agenda force them into conflict. Fisk consolidates power as Matt returns to the fight and begins organizing resistance."
+      ]
+    ],
+    "hi": [
+      [
+        "Purana protector door hai",
+        "Personal loss Matt ko vigilantism se door karta hai. Woh legal work se life rebuild karna chahta hai, jabki Wilson Fisk public life mein lautkar New York ka mayor banta hai."
+      ],
+      [
+        "Power ke do types",
+        "Matt ke cases aur Fisk ka anti-vigilante campaign dono ko opposite sides par le aata hai. Conflict sirf personal rivalry nahi, political authority aur protected logon ke rights ka bhi hai."
+      ],
+      [
+        "Resistance start",
+        "Fisk power consolidate karta hai aur Matt masked identity mein lautkar new order ke against support gather karta hai. Fight next season ke liye open rehti hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Matt ke legal cases aur Fisk ka anti-vigilante agenda conflict create karte hain. Fisk power consolidate karta hai aur Matt fight mein wapas aakar resistance organize karta hai."
+      ]
+    ]
+  },
+  "ironheart": {
+    "en": [
+      [
+        "An inventor returns home",
+        "Riri Williams returns to Chicago with the ambition to build advanced armor. Money and resources become a problem, and she takes work with Parker Robbins's crew to fund her plans."
+      ],
+      [
+        "Technology meets magic",
+        "Parker's supernatural hood reveals dangers that Riri's engineering alone cannot explain. Her relationship with the AI modeled on Natalie and the choices she makes raise questions about ambition and loss."
+      ],
+      [
+        "An unsettling bargain",
+        "Riri confronts Parker but makes a deal with Mephisto that intertwines her technological ambitions with supernatural consequences. The story leaves the cost of that choice open."
+      ],
+      [
+        "Remember for the roadmap",
+        "Parker's magical hood introduces a dangerous supernatural element. Riri confronts him but makes a troubling bargain with Mephisto, intertwining her technology with magic."
+      ]
+    ],
+    "hi": [
+      [
+        "Inventor ghar lautti hai",
+        "Riri Williams Chicago lautkar advanced armor banana chahti hai. Money aur resources ki problem ki wajah se Parker Robbins ki crew ke saath kaam karti hai."
+      ],
+      [
+        "Tech aur magic ka meeting",
+        "Parker ka supernatural hood aise dangers laata hai jo Riri engineering se akeli explain nahi kar sakti. Natalie par modeled AI aur uski choices ambition aur loss ke questions laati hain."
+      ],
+      [
+        "Risky deal",
+        "Riri Parker ka saamna karti hai par Mephisto se deal karke tech ambitions ko supernatural consequences se connect kar deti hai. Choice ki cost future ke liye open hai."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Parker ka magical hood supernatural danger laata hai. Riri uska saamna karti hai par Mephisto ke saath risky deal kar leti hai, tech aur magic connect hote hain."
+      ]
+    ]
+  },
+  "wonder-man": {
+    "en": [
+      [
+        "A hidden ability",
+        "Simon Williams wants to succeed as an actor while keeping his ionic powers private. The opportunity to play a superhero on screen forces him to navigate the gap between his public image and his real abilities."
+      ],
+      [
+        "An unexpected friendship",
+        "Trevor Slattery becomes Simon's friend and helps him through the professional and personal complications. When an incident threatens to expose Simon, Trevor takes responsibility and risks his own freedom."
+      ],
+      [
+        "A choice beyond fame",
+        "Simon achieves professional success, but chooses to return for Trevor rather than abandon his friend. The story explores identity, ambition and loyalty through an unusual Hollywood setting."
+      ],
+      [
+        "Remember for the roadmap",
+        "Trevor Slattery befriends him and takes the blame for an incident that could expose Simon's powers. Simon succeeds professionally but returns to rescue Trevor from custody, choosing friendship over career convenience."
+      ]
+    ],
+    "hi": [
+      [
+        "Hidden power",
+        "Simon Williams actor banna chahta hai aur ionic powers private rakhna chahta hai. Screen par superhero role ka chance public image aur real abilities ke gap ko face karwata hai."
+      ],
+      [
+        "Unexpected friendship",
+        "Trevor Slattery Simon ka dost ban kar professional aur personal complications mein help karta hai. Incident se Simon expose ho sakta hai, Trevor blame lekar apni freedom risk karta hai."
+      ],
+      [
+        "Fame se badi choice",
+        "Simon professional success paata hai par Trevor ko abandon karne ke bajay uske liye lautna choose karta hai. Hollywood setting mein identity, ambition aur loyalty explore hoti hain."
+      ],
+      [
+        "Roadmap ke liye yaad rakho",
+        "Trevor Slattery uska dost banta hai aur Simon ki powers expose kar sakne wale incident ka blame leta hai. Simon career mein successful hota hai par Trevor ko custody se rescue karne laut aata hai."
+      ]
+    ]
   }
-});
+};
