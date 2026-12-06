@@ -139,6 +139,19 @@ const perTitleAliases={
 };
 // In the multi-Spider-Man film the primary Peter is the MCU lead; other Peters remain separate.
 const preferredCast={'first-steps':{'Reed Richards':'Pedro Pascal','Sue Storm':'Vanessa Kirby','Johnny Storm':'Joseph Quinn','Ben Grimm':'Ebon Moss-Bachrach','Galactus':'Ralph Ineson','Silver Surfer':'Julia Garner'},'strange-2':{'Doctor Strange':'Benedict Cumberbatch','Stephen Strange':'Benedict Cumberbatch'},'xmen':{'Charles Xavier':'Patrick Stewart'},'first-class':{'Charles Xavier':'James McAvoy'},'logan':{'Charles Xavier':'Patrick Stewart'},'cap-1':{'Bucky Barnes':'Sebastian Stan','James Buchanan Barnes':'Sebastian Stan'},'brand-new-day':{'Jean Grey':'Sadie Sink','Bruce Banner':'Mark Ruffalo'},'iron-man':{'Pepper Potts':'Gwyneth Paltrow'},'no-way-home':{'Peter Parker':'Tom Holland'},'hulk':{'Bruce Banner':'Edward Norton'},'spider-1':{'Peter Parker':'Tobey Maguire'},'spider-2':{'Peter Parker':'Tobey Maguire'},'spider-3':{'Peter Parker':'Tobey Maguire'},'asm-1':{'Peter Parker':'Andrew Garfield'},'asm-2':{'Peter Parker':'Andrew Garfield'}};
+// Independently checked casting for these specific titles. Never borrow a
+// portrait from a different continuity or substitute a later recast.
+const verifiedPortraitCast={
+ 'loki-1':{'Sylvie':'Sophia Di Martino'},
+ 'loki-2':{'Sylvie':'Sophia Di Martino','Ouroboros':'Ke Huy Quan'},
+ 'wakanda':{'Riri Williams':'Dominique Thorne'},
+ 'ironheart':{'Riri Williams':'Dominique Thorne'},
+ 'deadpool-wolverine':{'Paradox':'Matthew Macfadyen'},
+ 'agatha':{'Billy Maximoff':'Joe Locke'},
+ 'visionquest':{'Billy Maximoff':'Joe Locke','Tommy Shepherd':'Ruaridh Mollica'}
+};
+Object.assign(roleAliases,{'Sylvie':['Sylvie Laufeydottir','Sylvie / Loki Variant'],'Ouroboros':['O.B.','OB','Ouroboros / O.B.'],'Paradox':['Mr. Paradox','Mister Paradox'],'Billy Maximoff':['Billy','Billy Kaplan','William Kaplan','Wiccan','Teen'],'Tommy Shepherd':['Tommy','Thomas','Thomas Shepherd','Tommy Maximoff','Speed']});
+for(const [id,roles] of Object.entries(verifiedPortraitCast))preferredCast[id]={...preferredCast[id],...roles};
 const groupRoles=new Set(['Other Peters','Wakandan War Dogs','Hatut Zeraze']);
 const animated=new Set(['spider-verse-1','spider-verse-2','what-if-1','what-if-2','what-if-3','xmen97-1','xmen97-2','spider-friendly','eyes-wakanda','marvel-zombies','groot-1','groot-2']);
 // Roles can have aliases, e.g. "Emil Blonsky / Abomination", or voice markers.
@@ -171,30 +184,53 @@ function resolveRole(x,label,cast,extraAliases=[]){
  // Several equally plausible actors = ambiguity; do not guess from popularity.
  return winners.length===1?winners[0]:null;
 }
+// Exact-name person search is allowed only for independently verified title
+// casting, even when episode credits are absent. Ambiguous matches stay blank.
+async function knownCastPerson(name,t){
+ const r=await get('/search/person',{query:name,include_adult:false,language:'en-US'});
+ const matches=(r?.results||[]).filter(p=>p.id&&normalize(p.name)===normalize(name)&&p.known_for_department==='Acting');
+ const unique=[...new Map(matches.map(p=>[p.id,p])).values()];
+ const credited=t?unique.filter(p=>(p.known_for||[]).some(v=>v.id===t.id&&v.media_type===t.type)):[];
+ return credited.length===1?credited[0]:unique.length===1?unique[0]:null;
+}
 async function titleCast(x){
- const t=resolvedTitles.get(x.id);if(!t)return;
- // A season's aggregate cast includes episodic roles and avoids borrowing from later seasons.
- const route=t.type==='movie'?`/movie/${t.id}/credits`:`/tv/${t.id}/season/${t.season}/aggregate_credits`;
- let credits=await get(route,{language:'en-US'});
- if(t.type==='tv'&&!credits?.cast?.length)credits=await get(`/tv/${t.id}/season/${t.season}/credits`,{language:'en-US'});
- const cast=credits?.cast||[];if(!cast.length)return;
+ const t=resolvedTitles.get(x.id),verified=verifiedPortraitCast[x.id]||{};
+ if(!t&&!Object.keys(verified).length)return;
+ const soft=async(fn)=>{try{return await fn()}catch(e){if(/authentication failed/.test(e.message))throw e;console.warn(`Cast lookup fallback: ${x.id}: ${e.message}`);return null;}};
+ let cast=[];
+ if(t){
+  const route=t.type==='movie'?`/movie/${t.id}/credits`:`/tv/${t.id}/season/${t.season}/aggregate_credits`;
+  const credits=await soft(()=>get(route,{language:'en-US'}));cast=credits?.cast||[];
+  if(t.type==='tv'&&!cast.length){const season=await soft(()=>get(`/tv/${t.id}/season/${t.season}/credits`,{language:'en-US'}));cast=season?.cast||[];}
+ }
+ if(!cast.length&&!Object.keys(verified).length)return;
  const entries=Object.create(null);
  const tasks=x.characters.map(label=>({key:label,label,aliases:[]}));
- for(const c of codex.filter(c=>c.titles.includes(x.id))){
-  // Add other existing related dossiers only if they can be grounded in this title's cast.
-  tasks.push({key:`codex:${c.id}`,label:c.name,aliases:[c.hero,...c.aliases]});
- }
+ for(const c of codex.filter(c=>c.titles.includes(x.id))){tasks.push({key:`codex:${c.id}`,label:c.name,aliases:[c.hero,...c.aliases]});}
  for(const task of tasks){
   const variant=task.key==='codex:peter-raimi'?'Tobey Maguire':task.key==='codex:peter-amazing'?'Andrew Garfield':task.key==='codex:peter'?'Tom Holland':null;
-  // For explicit variant dossiers, restrict candidates to the matching actor.
   const candidates=variant?cast.filter(a=>normalize(a.name)===normalize(variant)):cast;
   const matchTitle=variant&&x.id==='no-way-home'?{...x,id:'variant-no-way-home'}:x;
-  const m=resolveRole(matchTitle,task.label,candidates,task.aliases);if(!m)continue;
+  const checkedRole=Object.keys(verified).find(label=>[task.label,...task.aliases].some(v=>normalize(v)===normalize(label)));
+  const checkedName=checkedRole?verified[checkedRole]:null;
+  let m=resolveRole(matchTitle,task.label,candidates,task.aliases);
+  // If a named role is known independently, discard a conflicting match.
+  if(checkedName&&(!m||normalize(m.person.name)!==normalize(checkedName))){
+   const exact=[...new Map(candidates.filter(a=>a.id&&normalize(a.name)===normalize(checkedName)).map(a=>[a.id,a])).values()];
+   const p=exact.length===1?exact[0]:await soft(()=>knownCastPerson(checkedName,t));
+   m=p?{person:p,role:checkedRole}:null;
+  }
+  if(!m)continue;
   const actor=m.person;let paths=[actor.profile_path].filter(Boolean);
-  // Missing headshots get a bounded person-image fallback; requests are cached by ID.
-  if(!paths.length){try{const d=await get(`/person/${actor.id}`,{language:'en-US'});if(d?.profile_path)paths.push(d.profile_path);if(!paths.length){const im=await get(`/person/${actor.id}/images`);paths.push(...(im?.profiles||[]).slice(0,2).map(p=>p.file_path));}}catch(e){if(/authentication failed/.test(e.message))throw e;console.warn(`Cast photo fallback: ${x.id}/${task.label}: ${e.message}`);}}
+  // Fetch a distinct fallback path for these reported missing portraits, not just
+  // a differently sized URL to the same photo. Other roles keep bounded lookups.
+  if(!paths.length||checkedName){
+   const d=await soft(()=>get(`/person/${actor.id}`,{language:'en-US'}));if(d?.profile_path)paths.push(d.profile_path);
+   if(!paths.length||checkedName){const im=await soft(()=>get(`/person/${actor.id}/images`));paths.push(...(im?.profiles||[]).slice(0,3).map(p=>p.file_path));}
+  }
+  if(checkedName&&!paths.length){const person=await soft(()=>knownCastPerson(checkedName,t));if(person?.id===actor.id&&person.profile_path)paths.push(person.profile_path);}
   const urls=[...new Set(paths.flatMap(p=>[image(p,'w185'),image(p,'h632'),image(p,'original')]).filter(Boolean))];
-  entries[task.key]={name:actor.name,role:m.role,voice:animated.has(x.id)||/\bvoice\b/i.test(m.role),url:urls[0]||null,alternates:urls.slice(1),source:`https://www.themoviedb.org/person/${actor.id}`};
+  entries[task.key]={name:checkedName||actor.name,role:m.role,voice:animated.has(x.id)||/\bvoice\b/i.test(m.role),url:urls[0]||null,alternates:urls.slice(1),source:`https://www.themoviedb.org/person/${actor.id}`};
  }
  if(Object.keys(entries).length)media.castByTitle[x.id]=entries;
 }

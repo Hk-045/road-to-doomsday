@@ -1271,8 +1271,8 @@ window.CODEX = [
     "role": "Villain",
     "powers": [
       "Armored technology",
-      "magic in comics",
-      "genius"
+      "Sorcery (comics)",
+      "Scientific genius"
     ],
     "en": "Victor von Doom is a longtime Fantastic Four rival in comics, where he combines science and sorcery. Legacy movie portrayals are distinct. First Steps and VisionQuest tease his MCU presence; his motivation and Doomsday plot remain unrevealed.",
     "hi": "Comics mein Victor von Doom Fantastic Four ka rival hai jo science aur magic combine karta hai. Legacy movie versions alag hain. First Steps aur VisionQuest MCU Doom ki presence tease karte hain; Doomsday ka plot aur motivation abhi unknown hain.",

@@ -2153,7 +2153,7 @@ window.CATALOG = [
     "mark": "WBN",
     "requires": [],
     "intro": "Monster hunters gather for a dangerous ritual with a secret hidden among them.",
-    "quick_en": "Monster hunters gather at the Bloodstone estate to compete for the family's powerful relic. Elsa Bloodstone joins them, while Jack Russell secretly plans to rescue their target, his friend Ted or Man-Thing. The hunters discover Jack is a werewolf and try to turn his nature against him. Elsa and Jack fight back, Ted escapes, and Elsa claims the Bloodstone.",
+    "quick_en": "Monster hunters gather at the Bloodstone estate to compete for the family's powerful relic. Elsa Bloodstone joins them, while Jack Russell secretly plans to rescue their target, his friend Ted, also called Man-Thing. The hunters discover Jack is a werewolf and try to turn his nature against him. Elsa and Jack fight back, Ted escapes, and Elsa claims the Bloodstone.",
     "full_en": "Monster hunters gather to compete for the Bloodstone. Jack is secretly a werewolf and is there to rescue his friend Man-Thing, rather than kill him. Elsa helps the pair escape and inherits the Bloodstone.",
     "quick_hi": "Monster hunters Bloodstone estate par family relic ke liye compete karne aate hain. Elsa Bloodstone participate karti hai, lekin Jack Russell secretly target, apne friend Ted yani Man-Thing, ko rescue karna chahta hai. Hunters discover karte hain ki Jack werewolf hai aur use control karne ki koshish karte hain. Elsa aur Jack fight back karte hain, Ted escape karta hai aur Elsa Bloodstone claim karti hai.",
     "full_hi": "Monster hunters Bloodstone ke liye compete karte hain. Jack secretly werewolf hai aur apne dost Man-Thing ko maarne nahi, bachane aaya hai. Elsa dono ko escape karne mein help karti hai aur Bloodstone usko milta hai.",
@@ -3949,8 +3949,7 @@ window.CATALOG = [
     "mark": "SMB",
     "requires": [
       "no-way-home",
-      "thunderbolts",
-      "punisher-one"
+      "thunderbolts"
     ],
     "intro": "A more isolated Peter confronts changing powers and a dangerous new investigation.",
     "quick_en": "Several years after everyone forgets Peter Parker, he protects New York while avoiding MJ and Ned and dealing with physical changes. An investigation involving Damage Control leads him to Jean Grey, who is searching for her sister, and brings Bruce Banner and Frank Castle into his path. Peter initially helps suppress Jean's powers but discovers that Damage Control harmed her family. He reaches her through empathy, protects her and recovers from his injuries. MJ learns the truth about the spell, and a familiar handshake suggests that Peter's friendship with Ned might be rebuilt.",
@@ -3977,7 +3976,10 @@ window.CATALOG = [
     "official": false,
     "essential": true,
     "reading": 1,
-    "sort": 96
+    "sort": 96,
+    "optional_context": [
+      "punisher-one"
+    ]
   },
   {
     "id": "xmen97-2",

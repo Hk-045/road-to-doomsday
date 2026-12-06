@@ -94,3 +94,7 @@ body{background:radial-gradient(ellipse at 70% 10%,#19332433,transparent 55%),va
 
 .spoiler-setting{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:13px}.spoiler-setting input{accent-color:var(--accent);width:16px;height:16px}.search-people:not([hidden]){display:flex;gap:8px;flex-wrap:wrap;padding:12px 0 16px}.search-people .kicker{flex-basis:100%}.reader-clock{background:#0a1710}.mobile-dock{box-sizing:border-box}
 @media(max-width:780px){.mobile-dock a{grid-template-rows:24px 15px;gap:2px;line-height:1;min-height:42px}.mobile-dock a span{line-height:1}.mobile-dock{padding-bottom:calc(7px + env(safe-area-inset-bottom,0px))}}
+
+/* Vol. 12.1: keep the wordmark readable on narrow screens. */
+@media(max-width:700px){.hero h1 em{display:block;max-width:100%;margin-top:.12em}.hero h1{font-size:clamp(38px,12.4vw,82px);line-height:.9}}
+.graph-copy .bonus-tease{display:block;font-size:.72rem;line-height:1.4;color:var(--muted);margin-top:5px;font-weight:400}.bonus-context{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0;background:var(--panel)}.bonus-context p{margin:.5rem 0;font-size:.9rem;line-height:1.55}.bonus-context a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}.optional-context{margin:16px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.optional-context p{font-size:.9rem;line-height:1.5}.optional-context button{margin-top:6px}

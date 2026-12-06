@@ -33,3 +33,12 @@ Thunderbolts spacecraft scene: https://ew.com/thunderbolts-post-credits-scene-av
 VisionQuest finale: https://www.gamesradar.com/entertainment/marvel-tv-shows/visionquest-episode-8-ending-explained-who-dies/
 VisionQuest schedule correction: https://www.9to5marvel.com/visionquest-release-schedule-episode-times/ (finale November 10 US / November 11 India; secondary coverage)
 Recap chronology: 62 quick recap pairs manually rewritten; one additional Hindi sentence removed, 37 existing pairs otherwise retained after review. Ten priority story dossiers gained additional bilingual chapters. Prior story drafts are not independently verified in full. Jean Grey's MCU and Fox character dossiers are separate. Movie-specific portrait matches use verified role aliases and credited actors; absent live data is not invented.
+
+Vol. 12.1 launch polish (December 7, 2026)
+Original Brand New Day credits tracker: https://www.techradar.com/streaming/entertainment/spider-man-brand-new-day-ending-explained (location clue, no confirmed teleportation mechanism).
+Brand New Day extended cut bonus scenes: https://ew.com/avengers-doomsday-x-men-post-credits-scenes-spider-man-brand-new-day-extended-cut-12295922 (December 2026 rerelease).
+Endgame Encore bonus footage: https://www.thewrap.com/creative-content/movies/whats-in-avengers-endgame-encore-new-footage-doomsday/ (2026 rerelease, not 2019 original; apparent abduction, ultimate outcome unknown).
+VisionQuest Billy and Tommy: https://ew.com/visionquest-finale-billy-maximoff-joe-locke-ruaridh-mollica-reunion-12236902 ; https://www.imdb.com/title/tt23112594/fullcredits/ . Tommy's VisionQuest actor is not presented as the actor in Agatha All Along.
+Riri: https://www.televisionacademy.com/news/features/emmy-magazine/articles/cover-2025-07 ; Mr. Paradox: https://www.rottentomatoes.com/m/deadpool_and_wolverine/cast-and-crew ; Sylvie and O.B.: https://www.radiotimes.com/movies/scifi/deadpool-3-wolverine-matthew-macfadyen-paradox/ ; https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios) .
+Namor and Namora: https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters .
+Portrait fallback searches only the independently checked actors for specific titles; ambiguous or unavailable results retain initials. No new claims about the unreleased film plot.
