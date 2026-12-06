@@ -1,4 +1,4 @@
-# Road to Doomsday — Vol. 05 / The Latverian Archives
+# Road to Doomsday — Vol. 06 / The Character Codex
 
 Unofficial Marvel fan companion. Static HTML, CSS and JavaScript. No npm or backend required. Existing progress-storage key is preserved.
 
@@ -20,3 +20,8 @@ Extract the UPDATE ZIP and upload all its files to the existing repository root 
 
 ## Production status
 This is a candidate upgrade, not a fully reviewed public release. Compact titles, complete editorial verification, licensed poster assets and hosted deployment QA are still outstanding.
+
+## Vol. 06 Character Codex
+44 curated character profiles, alias and actor search, hero/variant filters, bilingual character introductions, powers, selected story connections, inline recap character links and return-to-reading dialogs. Original vector identifiers are not actual photographs. The default build does not embed studio stills. For approved photos, place files under `assets/characters/` and set `window.CHARACTER_PHOTOS` in codex.js to map character IDs to relative image paths (for example `"iron-man": "./assets/characters/iron-man.webp"`). Record source and license; images fall back to illustrations if unavailable.
+
+The Vol. 06 update contains index.html, style.css, app.js, codex.js, codex-ui.js, codex-data.txt and README.md. Upload to existing repository root, keeping all prior files. Remaining 33 expanded recaps, licensed photos/posters, and hosted QA are not included in this character-focused update.
