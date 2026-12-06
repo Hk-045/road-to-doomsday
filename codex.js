@@ -29,7 +29,8 @@ window.CODEX = [
     ],
     "color": "#d9a54d",
     "art": "iron",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "pepper",
@@ -62,7 +63,8 @@ window.CODEX = [
     ],
     "color": "#a9bbc9",
     "art": "iron",
-    "url": "https://www.marvel.com/characters/pepper-potts"
+    "url": "https://www.marvel.com/characters/pepper-potts",
+    "announced": false
   },
   {
     "id": "steve",
@@ -93,7 +95,8 @@ window.CODEX = [
     ],
     "color": "#719dcc",
     "art": "shield",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "thor",
@@ -123,7 +126,8 @@ window.CODEX = [
     ],
     "color": "#b6cbd9",
     "art": "bolt",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "hulk",
@@ -146,7 +150,8 @@ window.CODEX = [
       "ragnarok",
       "infinity-war",
       "endgame",
-      "she-hulk"
+      "she-hulk",
+      "brand-new-day"
     ],
     "aliases": [
       "Bruce Banner",
@@ -154,7 +159,8 @@ window.CODEX = [
     ],
     "color": "#79bd65",
     "art": "hulk",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "natasha",
@@ -186,7 +192,8 @@ window.CODEX = [
     ],
     "color": "#c57b6b",
     "art": "widow",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "clint",
@@ -216,7 +223,8 @@ window.CODEX = [
     ],
     "color": "#b29bd8",
     "art": "arrow",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "wanda",
@@ -247,7 +255,8 @@ window.CODEX = [
     ],
     "color": "#e26c84",
     "art": "witch",
-    "url": "https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/"
+    "url": "https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/",
+    "announced": false
   },
   {
     "id": "vision",
@@ -275,7 +284,8 @@ window.CODEX = [
     ],
     "color": "#b5a34f",
     "art": "vision",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "loki",
@@ -306,7 +316,8 @@ window.CODEX = [
     ],
     "color": "#93dba0",
     "art": "horn",
-    "url": "https://www.marvel.com/characters/loki/"
+    "url": "https://www.marvel.com/characters/loki/",
+    "announced": true
   },
   {
     "id": "strange",
@@ -336,7 +347,8 @@ window.CODEX = [
     ],
     "color": "#d4a46c",
     "art": "portal",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "peter",
@@ -367,7 +379,8 @@ window.CODEX = [
     ],
     "color": "#df7774",
     "art": "web",
-    "url": "https://www.marvel.com/characters/spider-man-peter-parker/"
+    "url": "https://www.marvel.com/characters/spider-man-peter-parker/",
+    "announced": false
   },
   {
     "id": "peter-raimi",
@@ -395,7 +408,8 @@ window.CODEX = [
     ],
     "color": "#cd6659",
     "art": "web",
-    "url": "https://www.marvel.com/characters/spider-man-peter-parker/"
+    "url": "https://www.marvel.com/characters/spider-man-peter-parker/",
+    "announced": false
   },
   {
     "id": "peter-amazing",
@@ -422,7 +436,8 @@ window.CODEX = [
     ],
     "color": "#6b9fd0",
     "art": "web",
-    "url": "https://www.marvel.com/characters/spider-man-peter-parker/"
+    "url": "https://www.marvel.com/characters/spider-man-peter-parker/",
+    "announced": false
   },
   {
     "id": "miles",
@@ -447,7 +462,8 @@ window.CODEX = [
     ],
     "color": "#db7779",
     "art": "web",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "sam",
@@ -477,7 +493,8 @@ window.CODEX = [
     ],
     "color": "#a5c5e4",
     "art": "shield",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "bucky",
@@ -508,7 +525,8 @@ window.CODEX = [
     ],
     "color": "#aab7c0",
     "art": "arm",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "carol",
@@ -535,7 +553,8 @@ window.CODEX = [
     ],
     "color": "#dcb65e",
     "art": "star",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "tchalla",
@@ -563,7 +582,8 @@ window.CODEX = [
     ],
     "color": "#b2a5df",
     "art": "panther",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "shuri",
@@ -590,7 +610,8 @@ window.CODEX = [
     ],
     "color": "#c7a5d9",
     "art": "panther",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "scott",
@@ -619,7 +640,8 @@ window.CODEX = [
     ],
     "color": "#d7776e",
     "art": "ant",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "hope",
@@ -648,7 +670,8 @@ window.CODEX = [
     ],
     "color": "#e1c571",
     "art": "ant",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "quill",
@@ -678,7 +701,8 @@ window.CODEX = [
     ],
     "color": "#be9d83",
     "art": "visor",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "gamora",
@@ -706,7 +730,8 @@ window.CODEX = [
     ],
     "color": "#8ac390",
     "art": "blade",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "rocket",
@@ -734,7 +759,8 @@ window.CODEX = [
     ],
     "color": "#bd9e79",
     "art": "rocket",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "groot",
@@ -765,7 +791,8 @@ window.CODEX = [
     ],
     "color": "#b49e72",
     "art": "tree",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "thanos",
@@ -792,7 +819,8 @@ window.CODEX = [
     ],
     "color": "#b69ad7",
     "art": "thanos",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "fury",
@@ -821,7 +849,8 @@ window.CODEX = [
     ],
     "color": "#a3b4bb",
     "art": "patch",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "shang",
@@ -844,7 +873,8 @@ window.CODEX = [
     ],
     "color": "#d9a35e",
     "art": "rings",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "kamala",
@@ -870,7 +900,8 @@ window.CODEX = [
     ],
     "color": "#9c9de1",
     "art": "star",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "matt",
@@ -903,7 +934,8 @@ window.CODEX = [
     ],
     "color": "#d36d6b",
     "art": "horn",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "frank",
@@ -932,7 +964,8 @@ window.CODEX = [
     ],
     "color": "#a9b5b6",
     "art": "skull",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "yelena",
@@ -958,7 +991,8 @@ window.CODEX = [
     ],
     "color": "#cbd3b7",
     "art": "widow",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "wolverine",
@@ -990,7 +1024,8 @@ window.CODEX = [
     ],
     "color": "#e2bd53",
     "art": "claws",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "deadpool",
@@ -1017,7 +1052,8 @@ window.CODEX = [
     ],
     "color": "#dc6665",
     "art": "deadpool",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "xavier",
@@ -1049,7 +1085,8 @@ window.CODEX = [
     ],
     "color": "#99b7df",
     "art": "mind",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "magneto",
@@ -1079,7 +1116,8 @@ window.CODEX = [
     ],
     "color": "#b78cbd",
     "art": "helmet",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "jean",
@@ -1093,8 +1131,8 @@ window.CODEX = [
       "telekinesis",
       "Phoenix-related power"
     ],
-    "en": "A powerful psychic mutant struggles to control forces that can overwhelm her.",
-    "hi": "Ek powerful psychic mutant apni abilities aur Phoenix-related power ko control karne ki struggle karti hai.",
+    "en": "A powerful psychic mutant struggles to control forces that can overwhelm her. This is the legacy Fox version; the MCU Jean Grey has a separate dossier.",
+    "hi": "Ek powerful psychic mutant apni abilities aur Phoenix-related power ko control karne ki struggle karti hai. Ye legacy Fox version hai; MCU Jean Grey ka separate dossier hai.",
     "titles": [
       "xmen",
       "x2",
@@ -1107,7 +1145,8 @@ window.CODEX = [
     ],
     "color": "#e59d66",
     "art": "flame",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "reed",
@@ -1135,7 +1174,8 @@ window.CODEX = [
     ],
     "color": "#78b7da",
     "art": "four",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "sue",
@@ -1162,7 +1202,8 @@ window.CODEX = [
     ],
     "color": "#a2d7e7",
     "art": "four",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "johnny",
@@ -1190,7 +1231,8 @@ window.CODEX = [
     ],
     "color": "#ed995c",
     "art": "flame",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "ben",
@@ -1217,7 +1259,8 @@ window.CODEX = [
     ],
     "color": "#dca16f",
     "art": "rock",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "doom",
@@ -1231,13 +1274,14 @@ window.CODEX = [
       "magic in comics",
       "genius"
     ],
-    "en": "A formidable Fantastic Four adversary. Earlier screen versions are distinct from the upcoming MCU portrayal; its story is not yet known.",
-    "hi": "Fantastic Four ka powerful adversary. Purane movie versions aur upcoming MCU Doom alag hain; nayi movie ki story abhi confirm nahi hai.",
+    "en": "Victor von Doom is a longtime Fantastic Four rival in comics, where he combines science and sorcery. Legacy movie portrayals are distinct. First Steps and VisionQuest tease his MCU presence; his motivation and Doomsday plot remain unrevealed.",
+    "hi": "Comics mein Victor von Doom Fantastic Four ka rival hai jo science aur magic combine karta hai. Legacy movie versions alag hain. First Steps aur VisionQuest MCU Doom ki presence tease karte hain; Doomsday ka plot aur motivation abhi unknown hain.",
     "titles": [
       "ff-2005",
       "ff-2007",
       "ff-2015",
-      "first-steps"
+      "first-steps",
+      "visionquest"
     ],
     "aliases": [
       "Victor von Doom",
@@ -1245,7 +1289,8 @@ window.CODEX = [
     ],
     "color": "#8bd9a7",
     "art": "doom",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": true
   },
   {
     "id": "agatha",
@@ -1270,7 +1315,8 @@ window.CODEX = [
     ],
     "color": "#b69be3",
     "art": "witch",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   },
   {
     "id": "sylvie",
@@ -1295,6 +1341,585 @@ window.CODEX = [
     ],
     "color": "#b6d29b",
     "art": "horn",
-    "url": "https://www.marvel.com/characters"
+    "url": "https://www.marvel.com/characters",
+    "announced": false
+  },
+  {
+    "id": "namor",
+    "hero": "Namor",
+    "name": "K'uk'ulkan / Namor",
+    "actor": "Tenoch Huerta Mejía",
+    "team": "Talokan",
+    "role": "Antihero",
+    "powers": [
+      "Flight",
+      "underwater adaptation",
+      "superhuman strength"
+    ],
+    "en": "The ruler of Talokan protects his hidden underwater civilization, even when its interests conflict with Wakanda. He eventually agrees to a truce with Shuri.",
+    "hi": "Talokan ka ruler apni hidden underwater civilization protect karta hai, chahe Wakanda se conflict ho. End mein Shuri ke saath truce agree karta hai.",
+    "titles": [
+      "wakanda"
+    ],
+    "aliases": [
+      "Namor",
+      "K'uk'ulkan"
+    ],
+    "color": "#58b6b0",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "namora",
+    "hero": "Namora",
+    "name": "Namora",
+    "actor": "Mabel Cadena",
+    "team": "Talokan",
+    "role": "Ally",
+    "powers": [
+      "Underwater adaptation",
+      "combat",
+      "enhanced strength"
+    ],
+    "en": "A Talokan warrior and trusted ally of Namor. She defends her people during the war with Wakanda.",
+    "hi": "Talokan ki warrior aur Namor ki trusted ally. Wakanda ke conflict mein apne logon ko defend karti hai.",
+    "titles": [
+      "wakanda"
+    ],
+    "aliases": [
+      "Namora"
+    ],
+    "color": "#63b3bf",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "mbaku",
+    "hero": "M'Baku",
+    "name": "M'Baku",
+    "actor": "Winston Duke",
+    "team": "Wakanda / Jabari",
+    "role": "Hero",
+    "powers": [
+      "Strength",
+      "leadership",
+      "combat"
+    ],
+    "en": "The Jabari leader challenges T'Challa before becoming an important ally. He supports Wakanda through its conflict with Talokan.",
+    "hi": "Jabari leader pehle T'Challa ko challenge karta hai, phir important ally ban jaata hai. Talokan conflict mein Wakanda ko support karta hai.",
+    "titles": [
+      "black-panther",
+      "infinity-war",
+      "endgame",
+      "wakanda"
+    ],
+    "aliases": [
+      "M'Baku",
+      "M’Baku"
+    ],
+    "color": "#bc946e",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "sentry",
+    "hero": "Sentry / The Void",
+    "name": "Robert Reynolds",
+    "actor": "Lewis Pullman",
+    "team": "New Avengers",
+    "role": "Antihero",
+    "powers": [
+      "Immense strength",
+      "flight",
+      "energy manipulation"
+    ],
+    "en": "Bob is the subject of experiments that unlock extraordinary abilities. His destructive Void side threatens New York; the team reaches him through empathy.",
+    "hi": "Bob experiments ka subject hai jisse extraordinary powers unlock hoti hain. Uska destructive Void side New York ko threaten karta hai; team empathy se us tak pahunchti hai.",
+    "titles": [
+      "thunderbolts"
+    ],
+    "aliases": [
+      "Bob",
+      "Bob Reynolds",
+      "Robert Reynolds",
+      "Sentry",
+      "The Void"
+    ],
+    "color": "#d9bd78",
+    "art": "flame",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "walker",
+    "hero": "U.S. Agent",
+    "name": "John Walker",
+    "actor": "Wyatt Russell",
+    "team": "New Avengers",
+    "role": "Antihero",
+    "powers": [
+      "Enhanced strength",
+      "shield combat"
+    ],
+    "en": "Appointed Captain America after Steve's retirement, Walker loses the role after killing a man in public. He later operates as U.S. Agent and joins the New Avengers.",
+    "hi": "Steve ke retirement ke baad Walker Captain America banta hai, par public killing ke baad role lose karta hai. Baad mein U.S. Agent aur New Avengers member banta hai.",
+    "titles": [
+      "falcon",
+      "thunderbolts"
+    ],
+    "aliases": [
+      "John Walker",
+      "U.S. Agent",
+      "US Agent"
+    ],
+    "color": "#a7b5d7",
+    "art": "shield",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "red-guardian",
+    "hero": "Red Guardian",
+    "name": "Alexei Shostakov",
+    "actor": "David Harbour",
+    "team": "New Avengers",
+    "role": "Antihero",
+    "powers": [
+      "Super-soldier strength",
+      "combat"
+    ],
+    "en": "A former Soviet super-soldier who posed as Natasha and Yelena's father during an undercover mission. He later joins their fight and the New Avengers.",
+    "hi": "Former Soviet super-soldier jo undercover mission mein Natasha aur Yelena ka father bana tha. Baad mein unki fight aur New Avengers join karta hai.",
+    "titles": [
+      "black-widow",
+      "thunderbolts"
+    ],
+    "aliases": [
+      "Alexei",
+      "Alexei Shostakov",
+      "Red Guardian"
+    ],
+    "color": "#d27f75",
+    "art": "shield",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "ghost",
+    "hero": "Ghost",
+    "name": "Ava Starr",
+    "actor": "Hannah John-Kamen",
+    "team": "New Avengers",
+    "role": "Antihero",
+    "powers": [
+      "Phasing",
+      "invisibility",
+      "stealth"
+    ],
+    "en": "A quantum accident leaves Ava able to phase through matter but causes severe pain. She seeks a cure before eventually joining the New Avengers.",
+    "hi": "Quantum accident Ava ko matter ke through phase karne ki power deta hai, par pain bhi. Cure dhoondhne ke baad woh New Avengers join karti hai.",
+    "titles": [
+      "antman-2",
+      "thunderbolts"
+    ],
+    "aliases": [
+      "Ghost",
+      "Ava Starr",
+      "Ava"
+    ],
+    "color": "#b6d4cf",
+    "art": "visor",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "joaquin",
+    "hero": "Falcon (Joaquin)",
+    "name": "Joaquin Torres",
+    "actor": "Danny Ramirez",
+    "team": "Avengers",
+    "role": "Hero",
+    "powers": [
+      "Winged flight",
+      "aerial combat"
+    ],
+    "en": "A military officer who helps Sam Wilson investigate the Flag Smashers. He takes up the Falcon role as Sam continues as Captain America.",
+    "hi": "Military officer jo Flag Smashers investigate karne mein Sam ki help karta hai. Sam Captain America banta hai aur Joaquin naya Falcon role leta hai.",
+    "titles": [
+      "falcon",
+      "brave-new-world"
+    ],
+    "aliases": [
+      "Joaquin Torres",
+      "Joaquin",
+      "Falcon"
+    ],
+    "color": "#93b78d",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "beast",
+    "hero": "Beast",
+    "name": "Hank McCoy",
+    "actor": "Kelsey Grammer; Nicholas Hoult (younger version)",
+    "team": "Fox X-Men / variants",
+    "role": "Hero",
+    "powers": [
+      "Agility",
+      "strength",
+      "scientific genius"
+    ],
+    "en": "A brilliant mutant scientist with a distinctive blue appearance. Different screen versions have different histories; a Beast variant appears in The Marvels.",
+    "hi": "Brilliant mutant scientist jiska blue appearance distinctive hai. Screen variants ki histories alag hain; The Marvels mein Beast variant dikhta hai.",
+    "titles": [
+      "xlast",
+      "first-class",
+      "dofp",
+      "apocalypse",
+      "dark-phoenix",
+      "marvels"
+    ],
+    "aliases": [
+      "Hank McCoy",
+      "Henry McCoy",
+      "Beast"
+    ],
+    "color": "#79a6df",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "nightcrawler",
+    "hero": "Nightcrawler",
+    "name": "Kurt Wagner",
+    "actor": "Alan Cumming; Kodi Smit-McPhee (younger version)",
+    "team": "Fox X-Men",
+    "role": "Hero",
+    "powers": [
+      "Teleportation",
+      "agility"
+    ],
+    "en": "A mutant who can teleport, initially manipulated into attacking the President in X2. He later helps the X-Men resist Stryker.",
+    "hi": "Teleport karne wala mutant, jise X2 mein President par attack ke liye manipulate kiya jaata hai. Baad mein X-Men ki Stryker ke against help karta hai.",
+    "titles": [
+      "x2",
+      "apocalypse",
+      "dark-phoenix"
+    ],
+    "aliases": [
+      "Kurt Wagner",
+      "Nightcrawler"
+    ],
+    "color": "#9395e0",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "mystique",
+    "hero": "Mystique",
+    "name": "Raven Darkholme",
+    "actor": "Rebecca Romijn; Jennifer Lawrence (younger version)",
+    "team": "Fox X-Men",
+    "role": "Antihero",
+    "powers": [
+      "Shapeshifting",
+      "infiltration"
+    ],
+    "en": "A shapeshifter whose choices shape the conflict between Xavier and Magneto. Her younger and older appearances belong to changing Fox continuities.",
+    "hi": "Shapeshifter jiske choices Xavier aur Magneto ke conflict ko shape karte hain. Younger aur older versions changing Fox continuities se hain.",
+    "titles": [
+      "xmen",
+      "x2",
+      "xlast",
+      "first-class",
+      "dofp",
+      "apocalypse",
+      "dark-phoenix"
+    ],
+    "aliases": [
+      "Raven",
+      "Raven Darkholme",
+      "Mystique"
+    ],
+    "color": "#6da3cf",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "cyclops",
+    "hero": "Cyclops",
+    "name": "Scott Summers",
+    "actor": "James Marsden; Tye Sheridan (younger version)",
+    "team": "Fox X-Men",
+    "role": "Hero",
+    "powers": [
+      "Optic blasts",
+      "leadership"
+    ],
+    "en": "Scott uses powerful optic blasts controlled by a visor. He is a key X-Man and has a complicated relationship with Jean Grey.",
+    "hi": "Scott visor se control hone wale powerful optic blasts use karta hai. Important X-Man hai aur Jean Grey se complicated relationship hai.",
+    "titles": [
+      "xmen",
+      "x2",
+      "xlast",
+      "apocalypse",
+      "dark-phoenix"
+    ],
+    "aliases": [
+      "Scott Summers",
+      "Cyclops"
+    ],
+    "color": "#df8d76",
+    "art": "visor",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "gambit",
+    "hero": "Gambit",
+    "name": "Remy LeBeau",
+    "actor": "Channing Tatum; Taylor Kitsch (legacy)",
+    "team": "Fox X-Men / variants",
+    "role": "Hero",
+    "powers": [
+      "Kinetic energy",
+      "card combat"
+    ],
+    "en": "A mutant who charges objects with kinetic energy. Channing Tatum's Gambit helps the resistance in the Void; the legacy Origins version is separate.",
+    "hi": "Mutant jo objects ko kinetic energy se charge karta hai. Channing Tatum wala Gambit Void mein resistance ki help karta hai; Origins version alag hai.",
+    "titles": [
+      "xorigins",
+      "deadpool-wolverine"
+    ],
+    "aliases": [
+      "Remy LeBeau",
+      "Gambit"
+    ],
+    "color": "#d6a1dd",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "cassie",
+    "hero": "Stature (Cassie Lang)",
+    "name": "Cassie Lang",
+    "actor": "Kathryn Newton; Abby Ryder Fortson; Emma Fuhrmann",
+    "team": "MCU / Ant-Man family",
+    "role": "Hero",
+    "powers": [
+      "Size-changing suit",
+      "engineering"
+    ],
+    "en": "Scott's daughter grows up inspired by her father's work. Her Quantum Realm device draws the family into an adventure, and she helps resist Kang.",
+    "hi": "Scott ki daughter father ke work se inspired hai. Uski Quantum Realm device family ko adventure mein le jaati hai aur woh Kang ke against resistance ki help karti hai.",
+    "titles": [
+      "antman",
+      "antman-2",
+      "endgame",
+      "quantumania"
+    ],
+    "aliases": [
+      "Cassie",
+      "Cassie Lang"
+    ],
+    "color": "#d898c2",
+    "art": "ant",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "peggy",
+    "hero": "Peggy Carter",
+    "name": "Margaret Elizabeth Carter",
+    "actor": "Hayley Atwell",
+    "team": "SSR / S.H.I.E.L.D. / variants",
+    "role": "Hero",
+    "powers": [
+      "Combat",
+      "intelligence",
+      "leadership"
+    ],
+    "en": "Peggy helps Steve during World War II and becomes a founding figure of S.H.I.E.L.D. Captain Carter is a distinct alternate version of her.",
+    "hi": "Peggy World War II mein Steve ki help karti hai aur S.H.I.E.L.D. ki founding figure banti hai. Captain Carter uska separate alternate version hai.",
+    "titles": [
+      "cap-1",
+      "cap-2",
+      "ultron",
+      "endgame",
+      "what-if-1",
+      "what-if-2",
+      "what-if-3",
+      "strange-2"
+    ],
+    "aliases": [
+      "Peggy",
+      "Peggy Carter",
+      "Captain Carter"
+    ],
+    "color": "#c9a2a3",
+    "art": "shield",
+    "url": "https://www.marvel.com/characters",
+    "announced": true
+  },
+  {
+    "id": "jean-mcu",
+    "hero": "Jean Grey (MCU)",
+    "name": "Jean Grey",
+    "actor": "Sadie Sink",
+    "team": "MCU / Mutants",
+    "role": "Hero / antagonist",
+    "powers": [
+      "Telepathy",
+      "psychic abilities"
+    ],
+    "en": "A powerful telepath introduced in Brand New Day. Her history with Damage Control differs from the legacy Fox Jean Grey stories; her future role is not confirmed.",
+    "hi": "Brand New Day mein introduce hui powerful telepath. Damage Control se uski history Fox Jean Grey se alag hai; future role confirm nahi hai.",
+    "titles": [
+      "brand-new-day"
+    ],
+    "aliases": [
+      "Jean",
+      "Jean Grey"
+    ],
+    "color": "#e8a173",
+    "art": "flame",
+    "url": "https://www.marvel.com/characters",
+    "announced": false
+  },
+  {
+    "id": "galactus",
+    "hero": "Galactus",
+    "name": "Galactus",
+    "actor": "Ralph Ineson",
+    "team": "Fantastic Four / Earth-828",
+    "role": "Villain",
+    "powers": [
+      "Cosmic power",
+      "planet consumption"
+    ],
+    "en": "A cosmic being who threatens the Fantastic Four's Earth. He demands Franklin, and the family refuses to trade their child for the planet's safety.",
+    "hi": "Cosmic being jo Fantastic Four ki Earth threaten karta hai. Franklin ko maangta hai, par family planet ki safety ke badle child dene se mana karti hai.",
+    "titles": [
+      "first-steps"
+    ],
+    "aliases": [
+      "Galactus"
+    ],
+    "color": "#aa8fda",
+    "art": "helmet",
+    "url": "https://www.marvel.com/characters",
+    "announced": false
+  },
+  {
+    "id": "silver-surfer",
+    "hero": "Silver Surfer (Shalla-Bal)",
+    "name": "Shalla-Bal",
+    "actor": "Julia Garner",
+    "team": "Fantastic Four / Earth-828",
+    "role": "Antihero",
+    "powers": [
+      "Cosmic energy",
+      "space travel"
+    ],
+    "en": "Galactus's herald warns Earth of his arrival. She later turns against him and helps the Fantastic Four resist his threat.",
+    "hi": "Galactus ki herald Earth ko arrival ki warning deti hai. Baad mein uske against jaakar Fantastic Four ki help karti hai.",
+    "titles": [
+      "first-steps"
+    ],
+    "aliases": [
+      "Shalla-Bal",
+      "Silver Surfer"
+    ],
+    "color": "#b7c9db",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": false
+  },
+  {
+    "id": "abomination",
+    "hero": "Abomination",
+    "name": "Emil Blonsky",
+    "actor": "Tim Roth",
+    "team": "MCU",
+    "role": "Antihero",
+    "powers": [
+      "Gamma strength",
+      "durability"
+    ],
+    "en": "A soldier who uses experimental enhancements to become the Abomination. His later appearances explore his life after fighting the Hulk.",
+    "hi": "Soldier jo experimental enhancements se Abomination ban jaata hai. Hulk se fight ke baad ki life later stories mein explore hoti hai.",
+    "titles": [
+      "hulk",
+      "shang-chi",
+      "she-hulk"
+    ],
+    "aliases": [
+      "Emil Blonsky",
+      "Abomination"
+    ],
+    "color": "#9ab57a",
+    "art": "hulk",
+    "url": "https://www.marvel.com/characters",
+    "announced": false
+  },
+  {
+    "id": "mobius",
+    "hero": "Mobius",
+    "name": "Mobius M. Mobius",
+    "actor": "Owen Wilson",
+    "team": "TVA",
+    "role": "Ally",
+    "powers": [
+      "Investigation",
+      "TVA technology"
+    ],
+    "en": "A TVA agent who recruits the escaped Loki variant and helps him question the agency's purpose.",
+    "hi": "TVA agent jo escaped Loki variant recruit karta hai aur agency ka purpose question karne mein uski help karta hai.",
+    "titles": [
+      "loki-1",
+      "loki-2"
+    ],
+    "aliases": [
+      "Mobius",
+      "Mobius M. Mobius"
+    ],
+    "color": "#a9c8a5",
+    "art": "crest",
+    "url": "https://www.marvel.com/characters",
+    "announced": false
+  },
+  {
+    "id": "obadiah",
+    "hero": "Iron Monger",
+    "name": "Obadiah Stane",
+    "actor": "Jeff Bridges",
+    "team": "MCU",
+    "role": "Villain",
+    "powers": [
+      "Armored technology",
+      "business influence"
+    ],
+    "en": "Tony Stark's business partner betrays him and builds a rival armored suit using stolen technology.",
+    "hi": "Tony Stark ka business partner use betray karke stolen technology se rival armored suit banata hai.",
+    "titles": [
+      "iron-man"
+    ],
+    "aliases": [
+      "Obadiah Stane",
+      "Iron Monger"
+    ],
+    "color": "#b0b7bb",
+    "art": "iron",
+    "url": "https://www.marvel.com/characters",
+    "announced": false
   }
 ];

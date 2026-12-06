@@ -24,3 +24,12 @@ Marvel India official promotion: https://www.youtube.com/watch?v=YNtg5ZWXts0
 Countdown targets 2026-12-17T00:00:00+05:30, the start of the India release date, not a showtime.
 Pepper Potts character reference: https://www.marvel.com/characters/pepper-potts
 Quick recap revisions consolidate previous editorial story files; they are not an independent fact-check of every title. Falcon and the Winter Soldier season runtime is an approximate 330 minutes until complete runtime metadata is available. TMDB logo is fetched from the official TMDB host with text fallback; production logo and photo coverage need verification.
+
+Vol. 12 editorial update (December 7, 2026)
+Announced character coverage: https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters (revised December 2; 31 characters listed). Announced casting is not a claim about their story or screen time.
+Brand New Day release, cast and 145-minute runtime: https://www.rottentomatoes.com/m/spider_man_brand_new_day
+First Steps IMDb title and cast: https://www.imdb.com/title/tt10676052/fullcredits
+Thunderbolts spacecraft scene: https://ew.com/thunderbolts-post-credits-scene-avengers-doomsday-explained-11725457 (older article: release date there superseded)
+VisionQuest finale: https://www.gamesradar.com/entertainment/marvel-tv-shows/visionquest-episode-8-ending-explained-who-dies/
+VisionQuest schedule correction: https://www.9to5marvel.com/visionquest-release-schedule-episode-times/ (finale November 10 US / November 11 India; secondary coverage)
+Recap chronology: 62 quick recap pairs manually rewritten; one additional Hindi sentence removed, 37 existing pairs otherwise retained after review. Ten priority story dossiers gained additional bilingual chapters. Prior story drafts are not independently verified in full. Jean Grey's MCU and Fox character dossiers are separate. Movie-specific portrait matches use verified role aliases and credited actors; absent live data is not invented.

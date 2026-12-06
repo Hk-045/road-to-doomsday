@@ -19,7 +19,8 @@ window.CATALOG = [
     "characters": [
       "Tony Stark",
       "Pepper Potts",
-      "Nick Fury"
+      "Nick Fury",
+      "Obadiah Stane"
     ],
     "remember": [
       "Tony becomes Iron Man.",
@@ -343,7 +344,7 @@ window.CATALOG = [
     "intro": "Steve uncovers a conspiracy inside S.H.I.E.L.D. and faces a ghost from his past.",
     "quick_en": "Nick Fury is attacked, and Steve is accused of being involved. Steve learns HYDRA has infiltrated S.H.I.E.L.D. and plans to eliminate perceived threats using mass surveillance. The Winter Soldier is his old friend Bucky, brainwashed into serving HYDRA. Steve, Natasha and Sam stop the project and expose the organization. Bucky begins questioning his identity.",
     "full_en": "Steve learns HYDRA has infiltrated S.H.I.E.L.D. and plans to eliminate perceived threats using mass surveillance. The Winter Soldier is his old friend Bucky, brainwashed into serving HYDRA. Steve, Natasha and Sam stop the project and expose the organization. Bucky begins questioning his identity.",
-    "quick_hi": "Fury par attack hota hai aur Steve par doubt kiya jata hai. Steve discover karta hai ki HYDRA S.H.I.E.L.D. ke andar ghus chuka hai aur mass surveillance se threats eliminate karna chahta hai. Winter Soldier actually uska brainwashed dost Bucky hai. Steve, Natasha aur Sam plan rok kar organization expose karte hain; Bucky apni identity par sawal karne lagta hai. Natasha uske saath conspiracy investigate karti hai.",
+    "quick_hi": "Fury par attack hota hai aur Steve par doubt kiya jata hai. Steve discover karta hai ki HYDRA S.H.I.E.L.D. ke andar ghus chuka hai aur mass surveillance se threats eliminate karna chahta hai. Winter Soldier actually uska brainwashed dost Bucky hai. Steve, Natasha aur Sam plan rok kar organization expose karte hain; Bucky apni identity par sawal karne lagta hai.",
     "full_hi": "Steve discover karta hai ki HYDRA S.H.I.E.L.D. ke andar ghus chuka hai aur mass surveillance se threats eliminate karna chahta hai. Winter Soldier actually uska brainwashed dost Bucky hai. Steve, Natasha aur Sam plan rok kar organization expose karte hain; Bucky apni identity par sawal karne lagta hai.",
     "characters": [
       "Steve Rogers",
@@ -509,9 +510,9 @@ window.CATALOG = [
       "antman"
     ],
     "intro": "The Avengers fracture when loyalty and accountability collide.",
-    "quick_en": "After several missions have caused civilian casualties, governments propose the Sokovia Accords to regulate the Avengers. The Sokovia Accords divide the Avengers over government control. Zemo frames Bucky and manipulates Tony into discovering that Bucky killed his parents while brainwashed. Steve protects Bucky, Tony fights them, and the team breaks apart. T'Challa offers Bucky refuge; Peter Parker enters the larger MCU.",
+    "quick_en": "The Sokovia Accords divide the Avengers: Tony supports oversight, while Steve fears political control. When a bombing is blamed on Bucky, Steve protects his brainwashed friend. Zemo manipulates the conflict and reveals that Bucky killed Tony's parents under HYDRA's control. Tony fights Steve and Bucky, leaving the team fractured. T'Challa gives Bucky refuge in Wakanda.",
     "full_en": "The Sokovia Accords divide the Avengers over government control. Zemo frames Bucky and manipulates Tony into discovering that Bucky killed his parents while brainwashed. Steve protects Bucky, Tony fights them, and the team breaks apart. T'Challa offers Bucky refuge; Peter Parker enters the larger MCU.",
-    "quick_hi": "Avengers ke missions mein civilians bhi hurt hue hain. Sokovia Accords se Avengers government control ko lekar split ho jate hain. Zemo Bucky ko frame karta hai aur Tony ko pata chalwata hai ki brainwashed Bucky ne uske parents ko maara tha. Steve Bucky ko protect karta hai, Tony fight karta hai aur team toot jati hai. T'Challa Bucky ko shelter deta hai aur Peter Parker introduce hota hai.",
+    "quick_hi": "Sokovia Accords Avengers ko divide kar dete hain: Tony oversight chahta hai, Steve political control se darta hai. Bombing ka blame Bucky par aata hai aur Steve use protect karta hai. Zemo sabko manipulate karke reveal karta hai ki HYDRA ke control mein Bucky ne Tony ke parents ko maara tha. Tony aur Steve ladte hain aur team toot jaati hai. T'Challa Bucky ko Wakanda mein refuge deta hai.",
     "full_hi": "Sokovia Accords se Avengers government control ko lekar split ho jate hain. Zemo Bucky ko frame karta hai aur Tony ko pata chalwata hai ki brainwashed Bucky ne uske parents ko maara tha. Steve Bucky ko protect karta hai, Tony fight karta hai aur team toot jati hai. T'Challa Bucky ko shelter deta hai aur Peter Parker introduce hota hai.",
     "characters": [
       "Steve Rogers",
@@ -763,9 +764,9 @@ window.CATALOG = [
       "black-panther"
     ],
     "intro": "Heroes across the universe race to stop Thanos from collecting the Infinity Stones.",
-    "quick_en": "Bruce Banner reaches Earth and warns Doctor Strange and Tony Stark. The Avengers and Guardians confront Thanos on multiple fronts. Despite their efforts, he collects every Infinity Stone. He snaps his fingers and half of all living beings disappear. The surviving heroes are left devastated, setting up their effort to reverse the catastrophe.",
+    "quick_en": "Thanos attacks the Asgardian survivors to begin collecting the six Infinity Stones. Bruce warns Earth, while the Avengers and Guardians fight on Titan and in Wakanda. Thanos sacrifices Gamora for the Soul Stone and overpowers the heroes. Wanda destroys Vision's Mind Stone, but Thanos reverses time and takes it anyway. His Snap erases half of all life, leaving the survivors devastated.",
     "full_en": "The Avengers and Guardians confront Thanos on multiple fronts. Despite their efforts, he collects every Infinity Stone. He snaps his fingers and half of all living beings disappear. The surviving heroes are left devastated, setting up their effort to reverse the catastrophe.",
-    "quick_hi": "Thanos chhe Infinity Stones collect karke universe ki aadhi population mitaana chahta hai. Avengers aur Guardians alag-alag jagahon par Thanos ka saamna karte hain. Lekin woh saare Infinity Stones collect kar leta hai. Uske snap se universe ki aadhi life disappear ho jati hai. Bache hue heroes ko ab is catastrophe ko reverse karna hai.",
+    "quick_hi": "Thanos Asgard ke survivors par attack karke six Infinity Stones collect karna shuru karta hai. Bruce Earth ko warn karta hai aur heroes Titan aur Wakanda mein ladte hain. Soul Stone ke liye Thanos Gamora ko sacrifice karta hai. Wanda Vision ka Mind Stone destroy karti hai, par Thanos time reverse karke use le leta hai. Snap se aadhi life gayab ho jaati hai aur surviving heroes haar jaate hain.",
     "full_hi": "Avengers aur Guardians alag-alag jagahon par Thanos ka saamna karte hain. Lekin woh saare Infinity Stones collect kar leta hai. Uske snap se universe ki aadhi life disappear ho jati hai. Bache hue heroes ko ab is catastrophe ko reverse karna hai.",
     "characters": [
       "Thanos",
@@ -807,9 +808,9 @@ window.CATALOG = [
       "civil-war"
     ],
     "intro": "Scott and Hope take on a rescue mission deep inside the Quantum Realm.",
-    "quick_en": "Scott is under house arrest after Civil War. Scott joins Hank and Hope to rescue Janet from the Quantum Realm while Ghost seeks a cure for her unstable body. They bring Janet home and help Ghost. In the credits, the Snap erases Hank, Hope and Janet while Scott is trapped in the Quantum Realm. Hank and Hope believe Janet van Dyne, Hope's mother, is still alive in the Quantum Realm.",
+    "quick_en": "Scott Lang is under house arrest after Civil War when Hank and Hope discover a way to retrieve Janet from the Quantum Realm. Ghost steals their equipment because she needs a cure for her unstable body. Scott and Hope help Hank bring Janet home, and Janet eases Ghost's suffering. In the credits, Thanos's Snap erases Hank, Hope and Janet, stranding Scott in the Quantum Realm.",
     "full_en": "Scott joins Hank and Hope to rescue Janet from the Quantum Realm while Ghost seeks a cure for her unstable body. They bring Janet home and help Ghost. In the credits, the Snap erases Hank, Hope and Janet while Scott is trapped in the Quantum Realm.",
-    "quick_hi": "Civil War ke baad Scott house arrest mein hai. Scott, Hank aur Hope Quantum Realm se Janet ko rescue karte hain, jabki Ghost apni unstable body ka cure chahti hai. Janet wapas aati hai aur Ghost ki help karti hai. Credits mein Snap se Hank, Hope aur Janet disappear ho jate hain aur Scott Quantum Realm mein phas jata hai. Scott ko apni earlier visit ke baad Janet se connected memory milti hai.",
+    "quick_hi": "Civil War ke baad Scott house arrest mein hai. Hank aur Hope Quantum Realm se Janet ko laane ka tareeka dhoondhte hain, lekin Ghost apni unstable body ka cure chahti hai. Scott aur Hope ki help se Hank Janet ko wapas laata hai aur Janet Ghost ki takleef kam karti hai. Credits mein Snap se Hank, Hope aur Janet gayab ho jaate hain, aur Scott Quantum Realm mein phans jaata hai.",
     "full_hi": "Scott, Hank aur Hope Quantum Realm se Janet ko rescue karte hain, jabki Ghost apni unstable body ka cure chahti hai. Janet wapas aati hai aur Ghost ki help karti hai. Credits mein Snap se Hank, Hope aur Janet disappear ho jate hain aur Scott Quantum Realm mein phas jata hai.",
     "characters": [
       "Scott Lang",
@@ -847,9 +848,9 @@ window.CATALOG = [
     "mark": "CM",
     "requires": [],
     "intro": "A Kree warrior investigates her forgotten past and a war built on deception.",
-    "quick_en": "A mission involving the shape-shifting Skrulls leads her to Earth, where she meets a younger Nick Fury. In the 1990s, a Kree warrior discovers she is Carol Danvers, a human pilot empowered by Tesseract energy. She learns the Skrulls she was fighting are refugees and turns against her Kree handlers. She helps the Skrulls escape and leaves Fury a pager for emergencies. Dr. Wendy Lawson was actually a Kree scientist named Mar-Vell trying to protect Skrull refugees.",
+    "quick_en": "In the 1990s, a Kree soldier called Vers reaches Earth and meets young Nick Fury. She discovers she was human pilot Carol Danvers, empowered by an engine built using Tesseract energy. Her mentor Mar-Vell was helping Skrull refugees, not attacking them. Carol rejects the Kree's manipulation, frees her full power and protects the Skrulls. She gives Fury a pager for emergencies before leaving Earth.",
     "full_en": "In the 1990s, a Kree warrior discovers she is Carol Danvers, a human pilot empowered by Tesseract energy. She learns the Skrulls she was fighting are refugees and turns against her Kree handlers. She helps the Skrulls escape and leaves Fury a pager for emergencies.",
-    "quick_hi": "Shape-shifting Skrulls wali mission use Earth laati hai jahan young Nick Fury milta hai. 1990s mein ek Kree warrior ko pata chalta hai ki woh Carol Danvers hai, jise Tesseract energy se powers mili hain. Skrulls refugees nikalte hain aur Carol Kree handlers ke khilaaf ho jati hai. Woh Skrulls ko escape karwati hai aur Fury ko emergency pager deti hai. Dr. Wendy Lawson asal mein Kree scientist Mar-Vell thi jo Skrull refugees ko protect kar rahi thi.",
+    "quick_hi": "1990s mein Kree soldier Vers Earth par aakar young Nick Fury se milti hai. Use pata chalta hai ki woh human pilot Carol Danvers thi, jise Tesseract energy se powers mili thi. Uski mentor Mar-Vell asal mein Skrull refugees ko protect kar rahi thi. Carol Kree ka control todkar apni full power unlock karti hai aur Skrulls ko bachati hai. Jaate waqt Fury ko emergency pager deti hai.",
     "full_hi": "1990s mein ek Kree warrior ko pata chalta hai ki woh Carol Danvers hai, jise Tesseract energy se powers mili hain. Skrulls refugees nikalte hain aur Carol Kree handlers ke khilaaf ho jati hai. Woh Skrulls ko escape karwati hai aur Fury ko emergency pager deti hai.",
     "characters": [
       "Carol Danvers",
@@ -1056,9 +1057,9 @@ window.CATALOG = [
       "endgame"
     ],
     "intro": "An escaped Loki discovers an organization policing the timelines.",
-    "quick_en": "Loki and Sylvie discover that the TVA is built on deception. They reach He Who Remains, who claims to have prevented a multiversal war by controlling timelines. Sylvie kills him despite Loki’s objections. Timelines branch, and Loki finds the TVA transformed. The conflict continues in Season 2.",
+    "quick_en": "The Loki who escapes with the Tesseract in Endgame is arrested by the TVA, an agency pruning alternate timelines. Agent Mobius recruits him to track another Loki variant, Sylvie. They discover the TVA's workers are variants and reach He Who Remains, who claims his system prevents multiversal war. Sylvie kills him despite Loki's warnings, allowing timelines to branch freely. Loki returns to a TVA he no longer recognizes.",
     "full_en": "Loki and Sylvie discover that the TVA is built on deception. They reach He Who Remains, who claims to have prevented a multiversal war by controlling timelines. Sylvie kills him despite Loki’s objections. Timelines branch, and Loki finds the TVA transformed. The conflict continues in Season 2.",
-    "quick_hi": "Loki aur Sylvie discover karte hain ki TVA ke baare mein bahut kuch jhooth hai. Woh He Who Remains tak pahunchte hain, jo timelines control karke multiversal war rokne ka claim karta hai. Loki ke objections ke bawajood Sylvie usse maar deti hai. Timelines branch hone lagti hain aur Loki ko TVA badli hui milti hai. Season 2 mein yahi conflict continue hota hai.",
+    "quick_hi": "Endgame mein Tesseract lekar bhaaga Loki TVA ke haath lagta hai, jo alternate timelines prune karti hai. Mobius use Sylvie naam ki Loki variant ko dhoondhne ke liye recruit karta hai. Dono discover karte hain ki TVA ke workers bhi variants hain. He Who Remains ka kehna hai ki uska system multiversal war rokta hai, par Sylvie use maar deti hai. Timelines branch hoti hain aur Loki ek badli hui TVA mein laut aata hai.",
     "full_hi": "Loki aur Sylvie discover karte hain ki TVA ke baare mein bahut kuch jhooth hai. Woh He Who Remains tak pahunchte hain, jo timelines control karke multiversal war rokne ka claim karta hai. Loki ke objections ke bawajood Sylvie usse maar deti hai. Timelines branch hone lagti hain aur Loki ko TVA badli hui milti hai. Season 2 mein yahi conflict continue hota hai.",
     "characters": [
       "Loki",
@@ -1099,9 +1100,9 @@ window.CATALOG = [
       "civil-war"
     ],
     "intro": "Natasha reconnects with her undercover family to confront the Red Room.",
-    "quick_en": "On the run after Civil War, Natasha reunites with her former undercover family. They expose Dreykov's Red Room, free the controlled Widows and destroy the program. Yelena later visits Natasha's grave and is directed toward Clint Barton. Natasha and Yelena reunite with Alexei and Melina, the adults who posed as their parents. Natasha chooses to help the Avengers again while Yelena begins a new life.",
+    "quick_en": "After Civil War, fugitive Natasha reunites with Yelena and their former undercover parents, Alexei and Melina. They uncover Dreykov's Red Room, which controls Widows against their will. Natasha and her family bring down the facility and free its surviving agents, including Taskmaster. Natasha returns to help the Avengers. After Endgame, Yelena visits Natasha's grave and is directed toward Clint Barton.",
     "full_en": "On the run after Civil War, Natasha reunites with her former undercover family. They expose Dreykov's Red Room, free the controlled Widows and destroy the program. Yelena later visits Natasha's grave and is directed toward Clint Barton.",
-    "quick_hi": "Undercover family ki former sister Yelena ek chemical bhejti hai jo Red Room ke mind control ko tod sakta hai. Civil War ke baad Natasha apni purani undercover family se milti hai. Team Dreykov ka Red Room expose karke mind-controlled Widows ko free karti hai. Baad mein Yelena Natasha ki grave par jati hai aur usse Clint Barton ki taraf direct kiya jata hai. Natasha aur Yelena Alexei aur Melina se milti hain, jo fake family ke parents the.",
+    "quick_hi": "Civil War ke baad fugitive Natasha Yelena aur undercover family Alexei-Melina se milti hai. Unhe Dreykov ke Red Room ka pata chalta hai jo Widows ko control karta hai. Family facility destroy karke Taskmaster samet surviving Widows ko free karti hai. Natasha Avengers ki help karne laut jaati hai. Endgame ke baad Yelena Natasha ki grave par jaati hai aur use Clint Barton ki taraf bheja jaata hai.",
     "full_hi": "Civil War ke baad Natasha apni purani undercover family se milti hai. Team Dreykov ka Red Room expose karke mind-controlled Widows ko free karti hai. Baad mein Yelena Natasha ki grave par jati hai aur usse Clint Barton ki taraf direct kiya jata hai.",
     "characters": [
       "Natasha Romanoff",
@@ -1142,9 +1143,9 @@ window.CATALOG = [
       "ultron"
     ],
     "intro": "Alternate heroes face a threat that pushes the Watcher beyond observation.",
-    "quick_en": "The Watcher observes worlds that diverge from the familiar MCU: Peggy Carter receives the super-soldier serum, T'Challa becomes Star-Lord, and a version of Doctor Strange destroys his own reality while attempting to reverse a personal tragedy. The Watcher observes alternate versions of familiar heroes across divergent realities. An Ultron with Infinity Stones threatens the multiverse, forcing the Watcher to recruit heroes from different worlds. They contain Ultron, establishing an anthology of alternate universes rather than a single MCU history.",
+    "quick_en": "The Watcher follows alternate realities where familiar events unfold differently, including Peggy Carter becoming Captain Carter. One universe produces an Ultron who obtains the Infinity Stones and threatens other worlds. Forced to intervene, the Watcher assembles heroes from several realities. They stop Ultron and contain the danger. These adventures illustrate the multiverse rather than replacing main MCU history.",
     "full_en": "The Watcher observes alternate versions of familiar heroes across divergent realities. An Ultron with Infinity Stones threatens the multiverse, forcing the Watcher to recruit heroes from different worlds. They contain Ultron, establishing an anthology of alternate universes rather than a single MCU history.",
-    "quick_hi": "Watcher aise worlds dekhta hai jahan MCU ki familiar story badal jaati hai: Peggy serum leti hai, T'Challa Star-Lord banta hai aur ek Doctor Strange apni personal tragedy reverse karte hue khud ki reality destroy kar deta hai. Watcher alag realities mein familiar heroes ke alternate versions dekhta hai. Infinity Stones wala Ultron multiverse ko threaten karta hai, isliye Watcher different worlds ke heroes recruit karta hai. Team Ultron ko contain karti hai; ye main MCU history nahi, alternate universes hain.",
+    "quick_hi": "Watcher alternate realities dekhta hai jahan MCU ki familiar events alag hoti hain, jaise Peggy Carter ka Captain Carter banna. Ek reality mein Ultron Infinity Stones lekar dusre universes ko threaten karta hai. Watcher alag worlds ke heroes ko assemble karta hai. Team Ultron ko rok kar danger contain karti hai. Ye alternate stories hain, main MCU ki history nahi.",
     "full_hi": "Watcher alag realities mein familiar heroes ke alternate versions dekhta hai. Infinity Stones wala Ultron multiverse ko threaten karta hai, isliye Watcher different worlds ke heroes recruit karta hai. Team Ultron ko contain karti hai; ye main MCU history nahi, alternate universes hain.",
     "characters": [
       "The Watcher",
@@ -1220,9 +1221,9 @@ window.CATALOG = [
     "mark": "E",
     "requires": [],
     "intro": "Immortal guardians must choose between their mission and the people of Earth.",
-    "quick_en": "The Eternals are powerful beings who have lived on Earth for thousands of years, sent by the Celestial Arishem to protect humanity from Deviants. Ancient immortal heroes discover their mission is to nurture Earth until a Celestial emerges and destroys it. Sersi and several Eternals choose humanity over their orders, while Ikaris supports the original plan. They stop Tiamut's emergence; Arishem takes some of them away for judgment. When Deviants return after the Blip, Sersi and the surviving team reunite.",
+    "quick_en": "The Eternals have protected humanity from Deviants for thousands of years. After the Blip, they reunite and learn their real mission: Earth's population feeds a developing Celestial, Tiamut, whose birth will destroy the planet. Ikaris supports the Celestials, but Sersi and others choose to save humanity. They stop Tiamut's emergence. Arishem takes several Eternals away to judge their decision.",
     "full_en": "Ancient immortal heroes discover their mission is to nurture Earth until a Celestial emerges and destroys it. Sersi and several Eternals choose humanity over their orders, while Ikaris supports the original plan. They stop Tiamut's emergence; Arishem takes some of them away for judgment.",
-    "quick_hi": "Eternals powerful beings hain jo hazaaron saal se Earth par hain. Ancient immortal heroes ko pata chalta hai ki unka mission Earth ko nurture karna tha taaki Celestial emerge ho aur planet destroy ho. Sersi aur kuch Eternals humanity ko choose karte hain, Ikaris orders follow karta hai. Tiamut ka emergence rukta hai; Arishem kuch heroes ko judgment ke liye le jata hai. Celestial Arishem ne unhe Deviants se humanity protect karne bheja tha.",
+    "quick_hi": "Eternals hazaaron saal se humanity ko Deviants se protect karte aaye hain. Blip ke baad team reunite hoti hai aur asli mission pata chalta hai: Earth ki population Celestial Tiamut ko grow kar rahi hai, jiska birth planet destroy karega. Ikaris Celestials ka saath deta hai, par Sersi aur baaki heroes humanity choose karte hain. Woh emergence rok dete hain. Arishem unke decision ka judgment karne kuch Eternals ko le jaata hai.",
     "full_hi": "Ancient immortal heroes ko pata chalta hai ki unka mission Earth ko nurture karna tha taaki Celestial emerge ho aur planet destroy ho. Sersi aur kuch Eternals humanity ko choose karte hain, Ikaris orders follow karta hai. Tiamut ka emergence rukta hai; Arishem kuch heroes ko judgment ke liye le jata hai.",
     "characters": [
       "Sersi",
@@ -1260,9 +1261,9 @@ window.CATALOG = [
     "mark": "DS1",
     "requires": [],
     "intro": "A blind lawyer fights to protect Hell's Kitchen from Wilson Fisk's criminal empire.",
-    "quick_en": "Matt Murdock lost his sight as a child but developed heightened senses. Blind lawyer Matt Murdock fights corruption as a masked vigilante while building his law firm. Wilson Fisk seeks to control Hell's Kitchen through crime and political influence. Matt exposes Fisk's network and brings him to justice, embracing the Daredevil identity. Wilson Fisk presents himself as a man rebuilding the city while using a network of criminals and corrupt officials to consolidate control.",
+    "quick_en": "Matt Murdock, blinded as a child but gifted with heightened senses, opens a law practice with Foggy Nelson. At night he fights crime in Hell's Kitchen. Wilson Fisk controls criminals and corrupt officials while presenting himself as a city reformer. Matt and his allies expose Fisk's network and defeat him. Matt embraces the identity of Daredevil.",
     "full_en": "Blind lawyer Matt Murdock fights corruption as a masked vigilante while building his law firm. Wilson Fisk seeks to control Hell's Kitchen through crime and political influence. Matt exposes Fisk's network and brings him to justice, embracing the Daredevil identity.",
-    "quick_hi": "Bachpan mein sight lose karne ke baad Matt Murdock ke baaki senses bahut strong ho jaate hain. Blind lawyer Matt law firm build karte hue masked vigilante bankar corruption se ladta hai. Wilson Fisk crime aur political influence se Hell's Kitchen control karna chahta hai. Matt network expose karke Fisk ko justice tak laata hai aur Daredevil identity embrace karta hai. Foggy ke saath law firm kholta hai, Karen Page ki help karta hai aur raat mein Hell's Kitchen protect karta hai.",
+    "quick_hi": "Bachpan mein blind hue Matt Murdock ki senses extraordinary hain. Woh Foggy Nelson ke saath law practice kholta hai aur raat ko Hell's Kitchen mein crime se ladta hai. Wilson Fisk city reformer ban kar criminals aur corrupt officials ko control karta hai. Matt aur allies Fisk ka network expose karke use hara dete hain. Matt Daredevil identity apna leta hai.",
     "full_hi": "Blind lawyer Matt law firm build karte hue masked vigilante bankar corruption se ladta hai. Wilson Fisk crime aur political influence se Hell's Kitchen control karna chahta hai. Matt network expose karke Fisk ko justice tak laata hai aur Daredevil identity embrace karta hai.",
     "characters": [
       "Matt Murdock",
@@ -1301,9 +1302,9 @@ window.CATALOG = [
       "dd-1"
     ],
     "intro": "Daredevil faces the Punisher's brutal methods and a mysterious order of warriors.",
-    "quick_en": "Frank Castle kills criminals after losing his family. Matt confronts the Punisher, whose lethal approach clashes with his own ethics, and reconnects with Elektra. The Hand's supernatural conspiracy complicates both his legal and personal lives. Elektra falls in battle and Matt's friendships and law practice suffer. Matt refuses to accept that execution is justice, even when they share enemies.",
+    "quick_en": "Matt encounters Frank Castle, a vigilante who kills criminals after losing his family. Their opposing ideas of justice collide as Matt's former lover Elektra returns. She draws him into a war with the mysterious Hand. Elektra dies in battle and Matt's personal relationships suffer. He remains committed to fighting crime without becoming an executioner.",
     "full_en": "Matt confronts the Punisher, whose lethal approach clashes with his own ethics, and reconnects with Elektra. The Hand's supernatural conspiracy complicates both his legal and personal lives. Elektra falls in battle and Matt's friendships and law practice suffer.",
-    "quick_hi": "Family lose karne ke baad Frank Castle criminals ko maarne lagta hai. Matt Punisher se confront karta hai jiska lethal approach uski ethics se clash karta hai, aur Elektra se reconnect hota hai. Hand ki supernatural conspiracy legal aur personal life complicate karti hai. Elektra battle mein girti hai aur Matt ki friendships aur practice suffer karti hain. Frank ka trial law firm aur Matt, Foggy, Karen ki friendship ko challenge karta hai.",
+    "quick_hi": "Matt Frank Castle se milta hai, jo family ki death ke baad criminals ko maarne laga hai. Dono ka justice ka nazariya takrata hai, tabhi Matt ki purani partner Elektra lautti hai. Woh Matt ko mysterious Hand ki fight mein kheench leti hai. Elektra battle mein mar jaati hai aur Matt ke relationships bigadte hain. Fir bhi Matt criminals ko execute na karne ke apne principle par tikta hai.",
     "full_hi": "Matt Punisher se confront karta hai jiska lethal approach uski ethics se clash karta hai, aur Elektra se reconnect hota hai. Hand ki supernatural conspiracy legal aur personal life complicate karti hai. Elektra battle mein girti hai aur Matt ki friendships aur practice suffer karti hain.",
     "characters": [
       "Matt Murdock",
@@ -1342,9 +1343,9 @@ window.CATALOG = [
       "dd-2"
     ],
     "intro": "Four street-level heroes unite against the Hand beneath New York.",
-    "quick_en": "Matt Murdock, Jessica Jones, Luke Cage and Danny Rand investigate different problems that point to the same organization. Four New York heroes reluctantly unite against the Hand, which seeks a powerful resource beneath the city. They stop its plan, but Matt stays behind with Elektra as a building collapses. His presumed death sets up his return. The team discovers the Hand's activities beneath New York, and Elektra returns under the organization's influence.",
+    "quick_en": "Separate investigations bring Daredevil, Jessica Jones, Luke Cage and Iron Fist together against the Hand. The organization wants a resource buried beneath New York and has resurrected Elektra as its weapon. The heroes unite to destroy the operation. Matt stays behind with Elektra as the building collapses, while the others escape. He is presumed dead.",
     "full_en": "Four New York heroes reluctantly unite against the Hand, which seeks a powerful resource beneath the city. They stop its plan, but Matt stays behind with Elektra as a building collapses. His presumed death sets up his return.",
-    "quick_hi": "Matt, Jessica Jones, Luke Cage aur Danny Rand alag problems investigate karte hain jo same organization tak pahunchti hain. New York ke chaar heroes Hand ke against reluctantly unite hote hain, jo city ke neeche powerful resource chahti hai. Plan rukta hai, par building collapse ke waqt Matt Elektra ke saath peeche rehta hai. Uski presumed death return ko set up karti hai. Shuru mein unki priorities alag hain aur trust kam hai.",
+    "quick_hi": "Alag investigations Daredevil, Jessica Jones, Luke Cage aur Iron Fist ko Hand ke against ek saath laati hain. Organization New York ke neeche chhupa resource chahti hai aur Elektra ko resurrect karke weapon banati hai. Heroes milkar operation destroy karte hain. Building collapse hote waqt Matt Elektra ke saath rukta hai aur baaki escape karte hain. Matt ko dead samjha jaata hai.",
     "full_hi": "New York ke chaar heroes Hand ke against reluctantly unite hote hain, jo city ke neeche powerful resource chahti hai. Plan rukta hai, par building collapse ke waqt Matt Elektra ke saath peeche rehta hai. Uski presumed death return ko set up karti hai.",
     "characters": [
       "Matt Murdock",
@@ -1384,9 +1385,9 @@ window.CATALOG = [
       "defenders"
     ],
     "intro": "A damaged Matt Murdock returns as Fisk tightens his grip on the city.",
-    "quick_en": "Matt survives but loses faith in his mission and withdraws from his friends. Matt survives the collapse and struggles with faith and his identity. Fisk manipulates the FBI and turns Benjamin Poindexter into a false Daredevil. Matt ultimately defeats Fisk without killing him, protects his friends and rebuilds his relationships. Karen and Foggy also become targets of the effort to control the city.",
+    "quick_en": "Matt survives the collapse but withdraws from his friends and struggles with faith. Fisk manipulates the FBI and turns Benjamin Poindexter into a fake Daredevil to discredit him. Karen and Foggy become targets of Fisk's plans. Matt defeats Fisk without killing him and forces him to protect his friends. He begins rebuilding his life.",
     "full_en": "Matt survives the collapse and struggles with faith and his identity. Fisk manipulates the FBI and turns Benjamin Poindexter into a false Daredevil. Matt ultimately defeats Fisk without killing him, protects his friends and rebuilds his relationships.",
-    "quick_hi": "Church mein recover karte hue apni lawyer aur vigilante identities ko reconcile karne ki koshish karta hai. Matt collapse survive karke faith aur identity se struggle karta hai. Fisk FBI manipulate karke Benjamin Poindexter ko fake Daredevil banata hai. Matt Fisk ko bina maare defeat karta hai, friends protect karta hai aur relationships rebuild karta hai. Karen aur Foggy bhi city control karne ki koshish mein targets ban jaate hain.",
+    "quick_hi": "Matt collapse se bach jaata hai, lekin friends se door hokar faith aur identity se struggle karta hai. Fisk FBI ko manipulate karke Benjamin Poindexter ko fake Daredevil banata hai. Karen aur Foggy bhi target bante hain. Matt Fisk ko bina maare defeat karta hai aur friends ki safety ensure karta hai. Woh apni life rebuild karna shuru karta hai.",
     "full_hi": "Matt collapse survive karke faith aur identity se struggle karta hai. Fisk FBI manipulate karke Benjamin Poindexter ko fake Daredevil banata hai. Matt Fisk ko bina maare defeat karta hai, friends protect karta hai aur relationships rebuild karta hai.",
     "characters": [
       "Matt Murdock",
@@ -1425,9 +1426,9 @@ window.CATALOG = [
       "dd-2"
     ],
     "intro": "Frank Castle investigates a conspiracy connected to his family's death.",
-    "quick_en": "Frank Castle tries to disappear after his revenge mission, but discovers that the murder of his family is connected to a larger conspiracy. Frank investigates the conspiracy connected to his family's murder, working with former intelligence analyst Micro. He discovers betrayal by people from his military past, including Billy Russo. Frank exposes the conspiracy and survives, but his violent mission remains unresolved. Frank confronts the people responsible and exposes the larger operation.",
+    "quick_en": "Frank Castle tries to disappear after avenging his family, but former analyst Micro reveals a larger military conspiracy. Frank investigates the people responsible and discovers that his old friend Billy Russo was involved. He confronts Russo and the other conspirators, exposing their crimes. Frank survives and attempts to live beyond revenge, though his struggle is far from over.",
     "full_en": "Frank investigates the conspiracy connected to his family's murder, working with former intelligence analyst Micro. He discovers betrayal by people from his military past, including Billy Russo. Frank exposes the conspiracy and survives, but his violent mission remains unresolved.",
-    "quick_hi": "Revenge ke baad Frank gayab hona chahta hai, par family murder ek badi conspiracy se connected nikalta hai. Frank former intelligence analyst Micro ke saath family murder se connected conspiracy investigate karta hai. Military past ke logon ki betrayal, including Billy Russo, discover hoti hai. Frank conspiracy expose karke survive karta hai, par violent mission unresolved rehta hai. Investigation Frank ke military past aur covert wrongdoing ko connect karti hai.",
+    "quick_hi": "Family ka badla lene ke baad Frank Castle gayab rehna chahta hai, par former analyst Micro ek badi military conspiracy reveal karta hai. Frank responsible logon ko investigate karta hai aur pata chalta hai ki purana dost Billy Russo bhi involved tha. Woh Russo aur conspirators ka saamna karke crimes expose karta hai. Frank survive karta hai, par revenge se aage badhne ki struggle abhi khatam nahi hoti.",
     "full_hi": "Frank former intelligence analyst Micro ke saath family murder se connected conspiracy investigate karta hai. Military past ke logon ki betrayal, including Billy Russo, discover hoti hai. Frank conspiracy expose karke survive karta hai, par violent mission unresolved rehta hai.",
     "characters": [
       "Frank Castle",
@@ -1465,9 +1466,9 @@ window.CATALOG = [
       "punisher-1"
     ],
     "intro": "An unexpected encounter puts Frank between a young fugitive and her pursuers.",
-    "quick_en": "Frank meets Amy Bendix, a young woman in danger because of evidence tied to powerful people. Frank protects a young woman pursued by dangerous people and becomes involved in a new conspiracy. Billy Russo returns with damaged memories and seeks revenge. Frank ends the immediate threats and accepts that he continues to live as the Punisher. Instead of leaving her to face the threat alone, Frank protects her and becomes part of a new conflict.",
+    "quick_en": "Frank rescues Amy Bendix, who is hunted because she possesses compromising evidence. As he protects her, a scarred Billy Russo returns with fragmented memories and a desire for revenge. Frank confronts both threats and helps Amy start a safer life. Rather than leave vigilantism behind, he ultimately embraces his identity as the Punisher.",
     "full_en": "Frank protects a young woman pursued by dangerous people and becomes involved in a new conspiracy. Billy Russo returns with damaged memories and seeks revenge. Frank ends the immediate threats and accepts that he continues to live as the Punisher.",
-    "quick_hi": "Frank Amy Bendix se milta hai, jo powerful logon se connected evidence ki wajah se danger mein hai. Frank dangerous logon se pursued young woman ko protect karta hai aur nayi conspiracy mein phas jata hai. Billy Russo damaged memories ke saath return karke revenge chahta hai. Frank immediate threats end karta hai aur Punisher ki life accept karta hai. Billy Russo pehli fight survive karta hai lekin memories damage hain.",
+    "quick_hi": "Frank Amy Bendix ko bachata hai, jiske paas dangerous evidence hai aur log uske peeche hain. Amy ko protect karte waqt scarred Billy Russo bhi fragmented memories aur revenge ki desire ke saath lautta hai. Frank dono threats ka saamna karta hai aur Amy ko safe life shuru karne mein help karta hai. End mein woh vigilantism chhodne ke bajaye Punisher identity accept karta hai.",
     "full_hi": "Frank dangerous logon se pursued young woman ko protect karta hai aur nayi conspiracy mein phas jata hai. Billy Russo damaged memories ke saath return karke revenge chahta hai. Frank immediate threats end karta hai aur Punisher ki life accept karta hai.",
     "characters": [
       "Frank Castle",
@@ -1507,9 +1508,9 @@ window.CATALOG = [
       "black-widow"
     ],
     "intro": "A talented young archer gets tangled up in Clint Barton's unfinished business.",
-    "quick_en": "Clint Barton visits New York with his family after Endgame and wants to spend Christmas at home. Kate Bishop accidentally inherits Clint's Ronin troubles. The pair investigate a criminal network linked to Kingpin, while Yelena believes Clint caused Natasha's death. Clint explains Natasha's sacrifice, Kate confronts Kingpin and Maya turns against him. Clint works with Kate to protect her and recover the suit.",
+    "quick_en": "Clint Barton wants a quiet Christmas with his family, but Kate Bishop accidentally wears his old Ronin suit and attracts criminals. The pair investigate a network linked to Kingpin while Yelena hunts Clint over Natasha's death. Clint explains Natasha's sacrifice, Kate confronts Fisk and Maya turns against him. Clint finally returns home with Kate and ends the immediate Ronin threat.",
     "full_en": "Kate Bishop accidentally inherits Clint's Ronin troubles. The pair investigate a criminal network linked to Kingpin, while Yelena believes Clint caused Natasha's death. Clint explains Natasha's sacrifice, Kate confronts Kingpin and Maya turns against him.",
-    "quick_hi": "Clint Endgame ke baad family ke saath New York aata hai aur Christmas ghar par chahta hai. Kate Bishop accidentally Clint ke Ronin past ki problems mein phas jati hai. Dono Kingpin se linked criminal network investigate karte hain aur Yelena Clint ko Natasha ki death ka responsible maanti hai. Clint sacrifice explain karta hai, Kate Kingpin ka saamna karti hai aur Maya uske against ho jati hai. Hawkeye se inspired young archer Kate Bishop galti se Clint ka purana Ronin suit pehen leti hai aur Snap ke baad wale enemies attract karti hai.",
+    "quick_hi": "Clint Barton family ke saath peaceful Christmas chahta hai, lekin Kate Bishop uska purana Ronin suit pehenkar criminals ka target ban jaati hai. Dono Kingpin se linked network investigate karte hain aur Yelena Natasha ki death ke liye Clint ko hunt karti hai. Clint sacrifice ki sachchai batata hai, Kate Fisk se ladti hai aur Maya bhi Fisk ke against jaati hai. Clint Kate ke saath ghar lautta hai.",
     "full_hi": "Kate Bishop accidentally Clint ke Ronin past ki problems mein phas jati hai. Dono Kingpin se linked criminal network investigate karte hain aur Yelena Clint ko Natasha ki death ka responsible maanti hai. Clint sacrifice explain karta hai, Kate Kingpin ka saamna karti hai aur Maya uske against ho jati hai.",
     "characters": [
       "Clint Barton",
@@ -1547,9 +1548,9 @@ window.CATALOG = [
     "mark": "SM",
     "requires": [],
     "intro": "A spider bite changes Peter Parker's life just as the Green Goblin emerges.",
-    "quick_en": "Peter Parker is a shy student bitten by a genetically altered spider. Peter gains spider powers and learns the cost of ignoring responsibility after his uncle's death. Norman Osborn becomes the Green Goblin and threatens Peter's loved ones. Peter defeats him but keeps his distance from Mary Jane to protect her. After a selfish decision allows a criminal to escape, that criminal kills his uncle Ben, forcing Peter to rethink how he uses his gifts.",
+    "quick_en": "A genetically altered spider gives shy student Peter Parker superpowers. After he lets a criminal escape, Uncle Ben is killed, teaching Peter the cost of ignoring responsibility. Norman Osborn becomes the Green Goblin and attacks Peter's loved ones. Peter defeats him, but Norman dies by his own glider. Peter chooses to keep Mary Jane at a distance to protect her.",
     "full_en": "Peter gains spider powers and learns the cost of ignoring responsibility after his uncle's death. Norman Osborn becomes the Green Goblin and threatens Peter's loved ones. Peter defeats him but keeps his distance from Mary Jane to protect her.",
-    "quick_hi": "Shy student Peter Parker ko genetically altered spider bite karta hai aur strength, agility aur walls par chadhne ki powers milti hain. Peter ko spider powers milti hain aur uncle ki death ke baad responsibility samajh aati hai. Norman Green Goblin bankar loved ones ko threaten karta hai. Peter usko harata hai par Mary Jane ko protect karne ke liye distance rakhta hai. Peter ke friend Harry ka father Norman Osborn enhancement formula test karke Green Goblin banta hai.",
+    "quick_hi": "Genetically altered spider ke bite se shy student Peter Parker ko powers milti hain. Woh ek criminal ko jaane deta hai jo baad mein Uncle Ben ko maar deta hai, aur Peter responsibility samajhta hai. Norman Osborn Green Goblin ban kar uske loved ones ko target karta hai. Peter use hara deta hai, par Norman apne glider se mar jaata hai. Peter Mary Jane ko safe rakhne ke liye distance choose karta hai.",
     "full_hi": "Peter ko spider powers milti hain aur uncle ki death ke baad responsibility samajh aati hai. Norman Green Goblin bankar loved ones ko threaten karta hai. Peter usko harata hai par Mary Jane ko protect karne ke liye distance rakhta hai.",
     "characters": [
       "Peter Parker",
@@ -1588,9 +1589,9 @@ window.CATALOG = [
       "spider-1"
     ],
     "intro": "Peter's struggle to balance ordinary life with heroism collides with Doctor Octopus.",
-    "quick_en": "Scientist Otto Octavius is developing a fusion experiment powered by mechanical arms attached to his body. Peter struggles to balance his normal life and being Spider-Man, briefly losing his powers. Scientist Otto Octavius becomes Doctor Octopus when his experiment fails. Peter reminds Otto of his humanity, and Otto sacrifices himself to stop his reactor; Mary Jane learns Peter's identity. The experiment goes wrong, killing Otto's wife and leaving the arms attached to him.",
+    "quick_en": "Peter struggles to balance his ordinary life with Spider-Man and begins losing his powers. Scientist Otto Octavius's fusion experiment fails, killing his wife and fusing mechanical arms to his body. Now Doctor Octopus, Otto tries to rebuild the dangerous reactor. Peter regains his resolve and reminds Otto of his humanity. Otto sacrifices himself to stop the reactor, while Mary Jane learns Peter's identity.",
     "full_en": "Peter struggles to balance his normal life and being Spider-Man, briefly losing his powers. Scientist Otto Octavius becomes Doctor Octopus when his experiment fails. Peter reminds Otto of his humanity, and Otto sacrifices himself to stop his reactor; Mary Jane learns Peter's identity.",
-    "quick_hi": "Peter work, school, friendship aur Spider-Man responsibilities balance nahi kar pa raha. Peter normal life aur Spider-Man balance karte hue powers briefly kho deta hai. Experiment fail hone par Otto Doctor Octopus banta hai. Peter usko humanity yaad dilata hai aur Otto reactor rokne ke liye sacrifice karta hai; Mary Jane identity jaan leti hai. Stress se powers fail hone lagti hain.",
+    "quick_hi": "Peter normal life aur Spider-Man ki responsibility balance nahi kar paata aur powers lose karne lagta hai. Scientist Otto Octavius ka fusion experiment fail hota hai, uski wife mar jaati hai aur mechanical arms body se jud jaate hain. Doctor Octopus dangerous reactor dobara banata hai. Peter resolve wapas paakar Otto ko humanity yaad dilata hai. Otto reactor rokne ke liye sacrifice karta hai aur Mary Jane Peter ki identity jaan leti hai.",
     "full_hi": "Peter normal life aur Spider-Man balance karte hue powers briefly kho deta hai. Experiment fail hone par Otto Doctor Octopus banta hai. Peter usko humanity yaad dilata hai aur Otto reactor rokne ke liye sacrifice karta hai; Mary Jane identity jaan leti hai.",
     "characters": [
       "Peter Parker",
@@ -1629,9 +1630,9 @@ window.CATALOG = [
       "spider-2"
     ],
     "intro": "A mysterious black suit puts Peter's relationships and judgment under pressure.",
-    "quick_en": "Raimi's Peter Parker has become popular as Spider-Man, but his personal life is strained. An alien symbiote intensifies Peter's anger while he faces Sandman and Harry. Peter rejects the symbiote, which bonds with Eddie Brock as Venom. Harry helps Peter and dies in the conflict; Peter forgives Sandman and begins repairing his relationships. Harry Osborn still blames him for Norman's death.",
+    "quick_en": "Peter enjoys his popularity, but Harry Osborn still blames him for Norman's death. An alien symbiote amplifies Peter's anger as he faces Sandman. Peter rejects it, and it bonds with Eddie Brock to create Venom. Harry helps Peter defeat the threat but dies in the fight. Peter forgives Sandman and begins repairing his relationship with Mary Jane.",
     "full_en": "An alien symbiote intensifies Peter's anger while he faces Sandman and Harry. Peter rejects the symbiote, which bonds with Eddie Brock as Venom. Harry helps Peter and dies in the conflict; Peter forgives Sandman and begins repairing his relationships.",
-    "quick_hi": "Raimi wala Peter Spider-Man ke roop mein popular hai, par personal life strained hai. Alien symbiote Peter ka anger badhata hai, jabki Sandman aur Harry ka conflict hota hai. Peter symbiote reject karta hai jo Eddie Brock se bond hokar Venom banta hai. Harry Peter ki help karte hue mar jata hai; Peter Sandman ko forgive karta hai. Harry ab bhi Norman ki death ke liye use blame karta hai.",
+    "quick_hi": "Peter popularity enjoy karta hai, par Harry Osborn ab bhi Norman ki death ka blame us par lagata hai. Alien symbiote Sandman se fight ke dauran Peter ka anger badha deta hai. Peter symbiote reject karta hai aur woh Eddie Brock se judkar Venom ban jaata hai. Harry Peter ki help karta hai, lekin fight mein mar jaata hai. Peter Sandman ko forgive karke Mary Jane se relationship repair karne lagta hai.",
     "full_hi": "Alien symbiote Peter ka anger badhata hai, jabki Sandman aur Harry ka conflict hota hai. Peter symbiote reject karta hai jo Eddie Brock se bond hokar Venom banta hai. Harry Peter ki help karte hue mar jata hai; Peter Sandman ko forgive karta hai.",
     "characters": [
       "Peter Parker",
@@ -1669,9 +1670,9 @@ window.CATALOG = [
     "mark": "ASM",
     "requires": [],
     "intro": "Peter investigates his father's research and faces the Lizard.",
-    "quick_en": "In another Spider-Man universe, Peter Parker lives with Aunt May and Uncle Ben after his parents vanish. Peter investigates his missing parents and gains spider powers. Scientist Curt Connors transforms into the Lizard and attempts to alter New York's population. Peter stops him, but Gwen's father dies asking Peter to keep her safe. Investigating his father's scientific work brings him to Oscorp and Dr. Curt Connors.",
+    "quick_en": "Peter Parker investigates his missing parents and visits Oscorp, where a spider bite gives him powers. Uncle Ben's death teaches him responsibility. Scientist Curt Connors experiments with regeneration and becomes the Lizard, intending to transform New York. Peter stops him with Gwen's help, but her father dies in the fight. Captain Stacy's final request leaves Peter torn between love and protecting Gwen.",
     "full_en": "Peter investigates his missing parents and gains spider powers. Scientist Curt Connors transforms into the Lizard and attempts to alter New York's population. Peter stops him, but Gwen's father dies asking Peter to keep her safe.",
-    "quick_hi": "Ek aur Spider-Man universe mein parents ke gayab hone ke baad Peter Aunt May aur Uncle Ben ke saath rehta hai. Peter missing parents investigate karta hai aur spider powers paata hai. Scientist Curt Connors Lizard bankar New York population ko alter karna chahta hai. Peter usko rokta hai, par Gwen ke father marne se pehle Gwen ko safe rakhne ko kehte hain. Father ki research use Oscorp aur Dr. Curt Connors tak le jati hai.",
+    "quick_hi": "Peter missing parents ki investigation mein Oscorp jaata hai, jahan spider bite se powers milti hain. Uncle Ben ki death use responsibility sikhati hai. Scientist Curt Connors regeneration experiment se Lizard ban kar New York ko transform karna chahta hai. Peter Gwen ki help se use rokta hai, par Gwen ke father fight mein mar jaate hain. Unki last request Peter ko love aur Gwen ki safety ke beech phansa deti hai.",
     "full_hi": "Peter missing parents investigate karta hai aur spider powers paata hai. Scientist Curt Connors Lizard bankar New York population ko alter karna chahta hai. Peter usko rokta hai, par Gwen ke father marne se pehle Gwen ko safe rakhne ko kehte hain.",
     "characters": [
       "Peter Parker",
@@ -1709,9 +1710,9 @@ window.CATALOG = [
       "asm-1"
     ],
     "intro": "Peter's responsibilities as Spider-Man collide with Electro and his personal life.",
-    "quick_en": "Peter enjoys being Spider-Man but struggles with the promise he made to Gwen's father. Peter battles Electro and his childhood friend Harry, whose illness drives him to become the Green Goblin. Gwen dies during the confrontation, leaving Peter devastated. He eventually returns to being Spider-Man, carrying the grief into his later multiverse appearance. At Oscorp, electrical engineer Max Dillon becomes Electro after an accident.",
+    "quick_en": "Peter struggles with his promise to protect Gwen while enjoying life as Spider-Man. Oscorp employee Max Dillon becomes Electro after an accident. Peter's ill childhood friend Harry also seeks a cure and becomes the Green Goblin. Peter defeats Electro, but Gwen dies during the confrontation with Harry. After grieving, Peter returns to protect the city, carrying that loss into No Way Home.",
     "full_en": "Peter battles Electro and his childhood friend Harry, whose illness drives him to become the Green Goblin. Gwen dies during the confrontation, leaving Peter devastated. He eventually returns to being Spider-Man, carrying the grief into his later multiverse appearance.",
-    "quick_hi": "Peter Spider-Man hona enjoy karta hai par Gwen ke father se kiye promise se struggle hai. Peter Electro aur childhood friend Harry se ladta hai, jo illness ki wajah se Green Goblin ban jata hai. Confrontation mein Gwen mar jati hai aur Peter devastated hota hai. Eventually Spider-Man ke role mein wapas aata hai, ye grief uski later multiverse appearance mein important hai. Oscorp mein Max Dillon accident ke baad Electro ban jata hai.",
+    "quick_hi": "Peter Spider-Man ki life enjoy karta hai, par Gwen ko protect karne ka promise use disturb karta hai. Oscorp employee Max Dillon accident ke baad Electro ban jaata hai. Peter ka ill childhood friend Harry cure dhoondhte hue Green Goblin ban jaata hai. Peter Electro ko defeat karta hai, lekin Harry se confrontation mein Gwen mar jaati hai. Grief ke baad Peter city protect karne laut aata hai; ye loss No Way Home tak uske saath rehta hai.",
     "full_hi": "Peter Electro aur childhood friend Harry se ladta hai, jo illness ki wajah se Green Goblin ban jata hai. Confrontation mein Gwen mar jati hai aur Peter devastated hota hai. Eventually Spider-Man ke role mein wapas aata hai, ye grief uski later multiverse appearance mein important hai.",
     "characters": [
       "Peter Parker",
@@ -1748,9 +1749,9 @@ window.CATALOG = [
     "mark": "V",
     "requires": [],
     "intro": "A journalist forms an uneasy partnership with an alien symbiote.",
-    "quick_en": "Journalist Eddie Brock investigates the Life Foundation and loses much of his ordinary life in the process. Journalist Eddie bonds with an alien symbiote while investigating the Life Foundation. Eddie and Venom develop an uneasy partnership and stop another symbiote, Riot, from bringing more of their kind to Earth. They remain bonded as an unconventional protector. The organization is experimenting with alien symbiotes, one of which attaches to Eddie.",
+    "quick_en": "Journalist Eddie Brock investigates the Life Foundation and loses his job and relationship. The company experiments on alien symbiotes, and one named Venom bonds with Eddie. Their uneasy partnership becomes cooperation when Riot attempts to bring more symbiotes to Earth. Eddie and Venom stop Riot and remain together. They become an unconventional protector in their own universe.",
     "full_en": "Journalist Eddie bonds with an alien symbiote while investigating the Life Foundation. Eddie and Venom develop an uneasy partnership and stop another symbiote, Riot, from bringing more of their kind to Earth. They remain bonded as an unconventional protector.",
-    "quick_hi": "Foundation alien symbiotes par experiment karti hai aur ek Eddie ke saath bond ho jaata hai. Journalist Eddie Life Foundation investigate karte hue alien symbiote se bond hota hai. Eddie aur Venom uneasy partnership banakar Riot ko aur symbiotes Earth lane se rokte hain. Dono unconventional protector ki tarah bonded rehte hain. Venom Eddie ko superpowers deta hai, par dono powers ke use par agree nahi karte.",
+    "quick_hi": "Journalist Eddie Brock Life Foundation investigate karke job aur relationship lose karta hai. Company alien symbiotes par experiments karti hai aur Venom Eddie se bond ho jaata hai. Dono ki uneasy partnership cooperation ban jaati hai jab Riot aur symbiotes Earth par laana chahta hai. Eddie aur Venom Riot ko rokte hain aur saath rehne ka decision lete hain. Dono apne universe ke unusual protector ban jaate hain.",
     "full_hi": "Journalist Eddie Life Foundation investigate karte hue alien symbiote se bond hota hai. Eddie aur Venom uneasy partnership banakar Riot ko aur symbiotes Earth lane se rokte hain. Dono unconventional protector ki tarah bonded rehte hain.",
     "characters": [
       "Eddie Brock",
@@ -1788,9 +1789,9 @@ window.CATALOG = [
       "venom"
     ],
     "intro": "Eddie and Venom must face a dangerous new symbiote named Carnage.",
-    "quick_en": "Serial killer Cletus acquires a symbiote called Carnage and escapes. Eddie and Venom reconcile after a falling out and defeat Carnage. A credits sequence briefly connects their reality to the MCU Spider-Man. Cletus escapes and reunites with Frances Barrison, known as Shriek.",
+    "quick_en": "Eddie and Venom struggle to share a life, while imprisoned serial killer Cletus Kasady acquires the Carnage symbiote. Cletus escapes and reunites with Shriek, becoming an immediate danger. Eddie and Venom reconcile after a falling out and defeat their enemies. A credits scene briefly transports them into the MCU Spider-Man's reality, creating crossover context rather than a shared origin.",
     "full_en": "Serial killer Cletus acquires a symbiote called Carnage and escapes. Eddie and Venom reconcile after a falling out and defeat Carnage. A credits sequence briefly connects their reality to the MCU Spider-Man.",
-    "quick_hi": "Eddie imprisoned killer Cletus Kasady ka interview leta hai aur encounter ke baad Cletus Carnage naam ke symbiote se bond ho jaata hai. Cletus ko Carnage symbiote milta hai aur woh escape karta hai. Eddie aur Venom apni fight resolve karke Carnage defeat karte hain. Credits sequence briefly unki reality MCU Spider-Man se connect karti hai. Cletus escape karke Frances Barrison, yaani Shriek, se reunite karta hai.",
+    "quick_hi": "Eddie aur Venom saath rehne se struggle karte hain, jabki serial killer Cletus Kasady Carnage symbiote acquire karta hai. Cletus prison se escape karke Shriek se milta hai aur danger ban jaata hai. Eddie aur Venom fight ke baad reconcile karke enemies ko hara dete hain. Credits scene unhe briefly MCU Spider-Man ki reality mein le jaata hai; ye crossover hai, common origin nahi.",
     "full_hi": "Cletus ko Carnage symbiote milta hai aur woh escape karta hai. Eddie aur Venom apni fight resolve karke Carnage defeat karte hain. Credits sequence briefly unki reality MCU Spider-Man se connect karti hai.",
     "characters": [
       "Eddie Brock",
@@ -1826,9 +1827,9 @@ window.CATALOG = [
     "mark": "SMI",
     "requires": [],
     "intro": "Miles Morales discovers that being Spider-Man is bigger than one universe.",
-    "quick_en": "Brooklyn teenager Miles Morales gains powers after a spider bite. Miles gains spider powers and meets Spider-people from alternate worlds after Kingpin activates a collider. He learns to trust himself, sends the others home and stops Kingpin. Miles becomes his world's Spider-Man. When Kingpin activates a collider, Miles witnesses a tragedy and discovers Spider-people arriving from other realities.",
+    "quick_en": "Brooklyn teenager Miles Morales gains spider powers, then witnesses his world's Spider-Man die during Kingpin's collider experiment. Spider-people from other realities arrive and teach him what being a hero means. Miles takes a leap of faith, gains confidence and returns his allies home. He defeats Kingpin and becomes his own world's Spider-Man. This is a separate animated continuity.",
     "full_en": "Miles gains spider powers and meets Spider-people from alternate worlds after Kingpin activates a collider. He learns to trust himself, sends the others home and stops Kingpin. Miles becomes his world's Spider-Man.",
-    "quick_hi": "Brooklyn ka teenager Miles Morales spider bite ke baad powers gain karta hai. Kingpin collider activate karta hai aur spider powers paane wala Miles alternate worlds ke Spider-people se milta hai. Khud par trust karna seekhkar sabko ghar bhejta hai aur Kingpin ko rokta hai. Miles apni world ka Spider-Man banta hai. Parker, Gwen Stacy aur baaki Spider-people Miles ko powers samajhne mein help karte hain.",
+    "quick_hi": "Brooklyn teenager Miles Morales ko spider powers milti hain aur Kingpin ke collider experiment mein apne world ke Spider-Man ki death dekhta hai. Dusri realities ke Spider-people aakar use hero banna sikhate hain. Miles khud par trust karke allies ko ghar bhejta hai. Woh Kingpin ko defeat karke apne world ka Spider-Man ban jaata hai. Ye separate animated continuity hai.",
     "full_hi": "Kingpin collider activate karta hai aur spider powers paane wala Miles alternate worlds ke Spider-people se milta hai. Khud par trust karna seekhkar sabko ghar bhejta hai aur Kingpin ko rokta hai. Miles apni world ka Spider-Man banta hai.",
     "characters": [
       "Miles Morales",
@@ -1992,9 +1993,9 @@ window.CATALOG = [
     "mark": "MM",
     "requires": [],
     "intro": "A superhero fan from Jersey City discovers powers linked to her family history.",
-    "quick_en": "Kamala Khan is a Pakistani-American teenager in Jersey City who admires Captain Marvel. Kamala, a Captain Marvel fan, discovers energy powers through a family bangle and learns about her family's history during Partition. She protects Kamran from Damage Control. Bruno discovers a genetic mutation in Kamala, and a later scene connects her to Carol Danvers. A family bangle activates her ability to create hard-light constructs, drawing attention from the authorities and revealing a connection to her family's past.",
+    "quick_en": "Jersey City teenager Kamala Khan idolizes Captain Marvel and discovers hard-light powers through a family bangle. The Clandestines pursue her, while her family's past leads her to the Partition of India. Kamala protects Kamran when Damage Control attacks. Bruno later finds a mutation in her genes. A credits scene links her to Carol Danvers and sets up The Marvels.",
     "full_en": "Kamala, a Captain Marvel fan, discovers energy powers through a family bangle and learns about her family's history during Partition. She protects Kamran from Damage Control. Bruno discovers a genetic mutation in Kamala, and a later scene connects her to Carol Danvers.",
-    "quick_hi": "Kamala Khan Jersey City ki Pakistani-American teenager hai aur Captain Marvel ki fan hai. Captain Marvel fan Kamala family bangle se energy powers discover karti hai aur Partition ke time ki family history jaan leti hai. Woh Kamran ko Damage Control se protect karti hai. Bruno Kamala mein genetic mutation discover karta hai aur baad ka scene Carol Danvers se connect hota hai. Family bangle uski hard-light constructs banane ki power activate karta hai.",
+    "quick_hi": "Jersey City ki teenager Kamala Khan Captain Marvel ki fan hai aur family bangle se hard-light powers discover karti hai. Clandestines uske peeche hain aur family history use Partition of India tak le jaati hai. Damage Control ke attack mein Kamala Kamran ko protect karti hai. Bruno baad mein uske genes mein mutation discover karta hai. Credits scene Carol Danvers aur The Marvels se connection banata hai.",
     "full_hi": "Captain Marvel fan Kamala family bangle se energy powers discover karti hai aur Partition ke time ki family history jaan leti hai. Woh Kamran ko Damage Control se protect karti hai. Bruno Kamala mein genetic mutation discover karta hai aur baad ka scene Carol Danvers se connect hota hai.",
     "characters": [
       "Kamala Khan",
@@ -2113,9 +2114,9 @@ window.CATALOG = [
       "hulk"
     ],
     "intro": "Jennifer Walters balances a legal career with an unexpected superhero identity.",
-    "quick_en": "After exposure to Bruce's blood, lawyer Jennifer Walters becomes She-Hulk. She balances legal cases with unwanted celebrity and harassment by Intelligencia. In a deliberately fourth-wall-breaking finale, Jennifer challenges the story's direction and takes control of her own narrative. Jennifer takes cases involving superpowered people, including Emil Blonsky, and navigates public scrutiny of her personal life. A hostile online group targets her and tries to exploit her anger.",
+    "quick_en": "Lawyer Jennifer Walters gains Hulk powers after exposure to Bruce Banner's blood. She continues her legal career, including taking Emil Blonsky's case, while coping with sudden celebrity. The online group Intelligencia targets and humiliates her. In a fourth-wall-breaking finale, Jennifer challenges the creators of her own story and changes its outcome. She keeps her identity as lawyer and hero.",
     "full_en": "After exposure to Bruce's blood, lawyer Jennifer Walters becomes She-Hulk. She balances legal cases with unwanted celebrity and harassment by Intelligencia. In a deliberately fourth-wall-breaking finale, Jennifer challenges the story's direction and takes control of her own narrative.",
-    "quick_hi": "Transform hone par bhi identity retain karti hai aur full-time superhero ki jagah law practice karna chahti hai. Bruce ke blood se exposure ke baad lawyer Jennifer She-Hulk ban jati hai. Woh legal cases, unwanted celebrity aur Intelligencia harassment handle karti hai. Fourth-wall-breaking finale mein Jennifer story ke direction ko challenge karke apni narrative par control leti hai. Jennifer superpowered people ke cases leti hai including Emil Blonsky, aur personal life par public scrutiny face karti hai.",
+    "quick_hi": "Lawyer Jennifer Walters ko Bruce Banner ke blood exposure se Hulk powers milti hain. Sudden celebrity ke saath woh legal career continue karti hai, including Emil Blonsky ka case. Online group Intelligencia use target aur humiliate karta hai. Fourth-wall-breaking finale mein Jennifer apni story ke creators ko challenge karke ending badal deti hai. Woh lawyer aur hero dono identities retain karti hai.",
     "full_hi": "Bruce ke blood se exposure ke baad lawyer Jennifer She-Hulk ban jati hai. Woh legal cases, unwanted celebrity aur Intelligencia harassment handle karti hai. Fourth-wall-breaking finale mein Jennifer story ke direction ko challenge karke apni narrative par control leti hai.",
     "characters": [
       "Jennifer Walters",
@@ -2152,9 +2153,9 @@ window.CATALOG = [
     "mark": "WBN",
     "requires": [],
     "intro": "Monster hunters gather for a dangerous ritual with a secret hidden among them.",
-    "quick_en": "Elsa Bloodstone returns to claim her family's inheritance, while a quiet participant named Jack Russell has another motive. Monster hunters gather to compete for the Bloodstone. Jack is secretly a werewolf and is there to rescue his friend Man-Thing, rather than kill him. Elsa helps the pair escape and inherits the Bloodstone. Jack is secretly trying to rescue the creature the hunters have been ordered to kill, his friend Ted.",
+    "quick_en": "Monster hunters gather at the Bloodstone estate to compete for the family's powerful relic. Elsa Bloodstone joins them, while Jack Russell secretly plans to rescue their target, his friend Ted or Man-Thing. The hunters discover Jack is a werewolf and try to turn his nature against him. Elsa and Jack fight back, Ted escapes, and Elsa claims the Bloodstone.",
     "full_en": "Monster hunters gather to compete for the Bloodstone. Jack is secretly a werewolf and is there to rescue his friend Man-Thing, rather than kill him. Elsa helps the pair escape and inherits the Bloodstone.",
-    "quick_hi": "Elsa inheritance claim karne lautti hai aur quiet participant Jack Russell ka alag motive hai. Monster hunters Bloodstone ke liye compete karte hain. Jack secretly werewolf hai aur apne dost Man-Thing ko maarne nahi, bachane aaya hai. Elsa dono ko escape karne mein help karti hai aur Bloodstone usko milta hai. Jack secretly hunters ke target creature, apne friend Ted, ko rescue karna chahta hai.",
+    "quick_hi": "Monster hunters Bloodstone estate par family relic ke liye compete karne aate hain. Elsa Bloodstone participate karti hai, lekin Jack Russell secretly target, apne friend Ted yani Man-Thing, ko rescue karna chahta hai. Hunters discover karte hain ki Jack werewolf hai aur use control karne ki koshish karte hain. Elsa aur Jack fight back karte hain, Ted escape karta hai aur Elsa Bloodstone claim karti hai.",
     "full_hi": "Monster hunters Bloodstone ke liye compete karte hain. Jack secretly werewolf hai aur apne dost Man-Thing ko maarne nahi, bachane aaya hai. Elsa dono ko escape karne mein help karti hai aur Bloodstone usko milta hai.",
     "characters": [
       "Jack Russell",
@@ -2192,16 +2193,18 @@ window.CATALOG = [
       "black-panther"
     ],
     "intro": "Wakanda grieves its king while facing a powerful underwater civilization.",
-    "quick_en": "T’Challa has died, and Shuri struggles with the loss. Wakanda mourns T'Challa while Namor's underwater nation Talokan faces exposure. Conflict leads to Ramonda's death. Shuri creates a synthetic heart-shaped herb, becomes Black Panther, defeats Namor and chooses a truce over revenge. Riri Williams returns home and T'Challa's son is revealed.",
+    "quick_en": "After T'Challa dies, Shuri and Wakanda grieve while Namor seeks to protect his hidden underwater nation Talokan from the outside world. Conflict between the nations leads to Queen Ramonda's death. Shuri recreates the heart-shaped herb, becomes Black Panther and defeats Namor. Rather than kill him, she chooses a truce. Riri returns home, and Nakia introduces Shuri to T'Challa's son.",
     "full_en": "Wakanda mourns T'Challa while Namor's underwater nation Talokan faces exposure. Conflict leads to Ramonda's death. Shuri creates a synthetic heart-shaped herb, becomes Black Panther, defeats Namor and chooses a truce over revenge. Riri Williams returns home and T'Challa's son is revealed.",
-    "quick_hi": "T’Challa ki death ho chuki hai aur Shuri grief se struggle kar rahi hai. Wakanda T'Challa ki death mourn karta hai aur Namor ka underwater nation Talokan expose hone ka risk face karta hai. Conflict mein Ramonda mar jati hai. Shuri synthetic herb se Black Panther banti hai, Namor ko harakar revenge ki jagah truce choose karti hai. Riri ghar lautti hai aur T'Challa ka beta reveal hota hai.",
+    "quick_hi": "T'Challa ki death ke baad Shuri aur Wakanda grief mein hain, jabki Namor apne hidden underwater nation Talokan ko outside world se protect karna chahta hai. Dono nations ke conflict mein Queen Ramonda mar jaati hain. Shuri heart-shaped herb recreate karke Black Panther banti hai aur Namor ko haraati hai. Revenge ke bajaye truce choose karti hai. Riri ghar lautti hai aur Nakia Shuri ko T'Challa ke bete se milwati hai.",
     "full_hi": "Wakanda T'Challa ki death mourn karta hai aur Namor ka underwater nation Talokan expose hone ka risk face karta hai. Conflict mein Ramonda mar jati hai. Shuri synthetic herb se Black Panther banti hai, Namor ko harakar revenge ki jagah truce choose karti hai. Riri ghar lautti hai aur T'Challa ka beta reveal hota hai.",
     "characters": [
       "Shuri",
       "Namor",
       "Ramonda",
       "Riri Williams",
-      "Okoye"
+      "Okoye",
+      "M'Baku",
+      "Namora"
     ],
     "remember": [
       "Shuri creates a synthetic heart-shaped herb, becomes Black Panther, defeats Namor and chooses a truce over revenge.",
@@ -2235,9 +2238,9 @@ window.CATALOG = [
       "endgame"
     ],
     "intro": "The Guardians attempt an unusual Earth-bound Christmas surprise for Peter.",
-    "quick_en": "The Guardians are living on Knowhere after the events of Endgame. Mantis and Drax travel to Earth to bring Kevin Bacon to Quill as a Christmas surprise. The misunderstanding turns into a genuine celebration, and Mantis tells Quill that she is his half-sister. Mantis learns that Peter is feeling sad about Christmas and wants to give him a meaningful celebration. Peter is upset until Kevin agrees to participate voluntarily.",
+    "quick_en": "The Guardians settle on Knowhere after Endgame, and Mantis notices Quill's sadness during Christmas. She and Drax travel to Earth and bring Kevin Bacon as a surprise, not realizing how wrong that is. Quill is upset, but Kevin voluntarily joins the celebration. Mantis reveals she is Quill's half-sister, giving him something more meaningful than a celebrity gift.",
     "full_en": "Mantis and Drax travel to Earth to bring Kevin Bacon to Quill as a Christmas surprise. The misunderstanding turns into a genuine celebration, and Mantis tells Quill that she is his half-sister.",
-    "quick_hi": "Guardians Endgame ke baad Knowhere par hain. Mantis aur Drax Quill ko Christmas surprise dene ke liye Earth se Kevin Bacon laate hain. Misunderstanding ke baad genuine celebration hota hai, aur Mantis Quill ko batati hai ki woh uski half-sister hai. Mantis ko pata chalta hai Peter Christmas par sad hai aur meaningful celebration dena chahti hai. Dono Peter ke childhood hero actor Kevin Bacon ko Knowhere le aate hain, samjhe bina ki kisi ko zabardasti lana good gift nahi.",
+    "quick_hi": "Endgame ke baad Guardians Knowhere par settle hote hain aur Mantis Christmas par Quill ki sadness notice karti hai. Woh Drax ke saath Earth jaakar Kevin Bacon ko surprise gift ke liye le aati hai, bina samjhe ki ye galat hai. Quill upset hota hai, lekin Kevin apni marzi se celebration join karta hai. Mantis reveal karti hai ki woh Quill ki half-sister hai.",
     "full_hi": "Mantis aur Drax Quill ko Christmas surprise dene ke liye Earth se Kevin Bacon laate hain. Misunderstanding ke baad genuine celebration hota hai, aur Mantis Quill ko batati hai ki woh uski half-sister hai.",
     "characters": [
       "Mantis",
@@ -2277,9 +2280,9 @@ window.CATALOG = [
       "endgame"
     ],
     "intro": "Scott's family is pulled into the Quantum Realm and confronts Kang.",
-    "quick_en": "Scott is enjoying his fame after Endgame. Scott's family is pulled into the Quantum Realm, where Janet knows an exiled conqueror named Kang. Kang seeks a way to escape and threatens the realm's residents. Scott and allies defeat him and return home, while the existence of other Kang variants is revealed. Kang wants to escape the realm and forces Scott to help him.",
+    "quick_en": "Scott Lang enjoys his post-Endgame fame until his family is pulled into the Quantum Realm. Janet reveals that she once met Kang, an exiled conqueror who needs technology to escape. Kang threatens Scott's family and the realm's inhabitants. The heroes and local resistance defeat him and escape. The credits reveal a larger council of Kang variants.",
     "full_en": "Scott's family is pulled into the Quantum Realm, where Janet knows an exiled conqueror named Kang. Kang seeks a way to escape and threatens the realm's residents. Scott and allies defeat him and return home, while the existence of other Kang variants is revealed.",
-    "quick_hi": "Scott Endgame ke baad fame enjoy kar raha hai. Scott ki family Quantum Realm mein khinch jati hai, jahan Janet exiled conqueror Kang ko jaanti hai. Kang escape karna chahta hai aur residents ko threaten karta hai. Scott aur allies usse harakar ghar lautte hain; baaki Kang variants ka existence reveal hota hai. Cassie ka quantum device Scott, Cassie, Hope, Hank aur Janet ko Quantum Realm mein kheench leta hai.",
+    "quick_hi": "Scott Lang Endgame ke baad fame enjoy karta hai, tabhi family Quantum Realm mein khinch jaati hai. Janet batati hai ki woh exiled conqueror Kang ko pehle se jaanti hai, jo escape karna chahta hai. Kang Scott ki family aur realm ke residents ko threaten karta hai. Heroes local resistance ke saath use defeat karke ghar lautte hain. Credits mein Kang variants ki larger council reveal hoti hai.",
     "full_hi": "Scott ki family Quantum Realm mein khinch jati hai, jahan Janet exiled conqueror Kang ko jaanti hai. Kang escape karna chahta hai aur residents ko threaten karta hai. Scott aur allies usse harakar ghar lautte hain; baaki Kang variants ka existence reveal hota hai.",
     "characters": [
       "Scott Lang",
@@ -2321,9 +2324,9 @@ window.CATALOG = [
       "holiday"
     ],
     "intro": "The Guardians race to save Rocket and confront the cruelty behind his origins.",
-    "quick_en": "The Guardians live on Knowhere when Adam Warlock attacks and critically injures Rocket. Rocket is critically injured, prompting the Guardians to confront the High Evolutionary who experimented on him as a young animal. They rescue his captives and defeat the villain. Quill returns to Earth, several members take new paths, and Rocket leads a new Guardians team. The team cannot treat him normally because his body contains a security mechanism built by the High Evolutionary.",
+    "quick_en": "Adam Warlock critically injures Rocket on Knowhere, and the Guardians discover a security implant prevents his treatment. They investigate the High Evolutionary, who cruelly experimented on Rocket and other animals. Rocket survives as the team defeats his creator and frees the captives. Quill returns to Earth and several members choose new lives. Rocket leads a new Guardians team.",
     "full_en": "Rocket is critically injured, prompting the Guardians to confront the High Evolutionary who experimented on him as a young animal. They rescue his captives and defeat the villain. Quill returns to Earth, several members take new paths, and Rocket leads a new Guardians team.",
-    "quick_hi": "Guardians Knowhere par hain jab Adam Warlock attack karke Rocket ko critically injure karta hai. Rocket seriously injured hota hai, toh Guardians High Evolutionary ka saamna karte hain jisne bachpan mein uspar experiments kiye the. Captives rescue hote hain aur villain defeat hota hai. Quill Earth laut jata hai, members alag paths choose karte hain aur Rocket new Guardians lead karta hai. Rocket ko bachane ki search mein uska experimental childhood reveal hota hai.",
+    "quick_hi": "Knowhere par Adam Warlock Rocket ko critically injure karta hai aur security implant ki wajah se treatment possible nahi hota. Guardians High Evolutionary ko investigate karte hain, jisne Rocket aur dusre animals par cruel experiments kiye the. Rocket survive karta hai, team villain ko hara kar captives rescue karti hai. Quill Earth lautta hai aur kuch members naye paths choose karte hain. Rocket nayi Guardians team lead karta hai.",
     "full_hi": "Rocket seriously injured hota hai, toh Guardians High Evolutionary ka saamna karte hain jisne bachpan mein uspar experiments kiye the. Captives rescue hote hain aur villain defeat hota hai. Quill Earth laut jata hai, members alag paths choose karte hain aur Rocket new Guardians lead karta hai.",
     "characters": [
       "Rocket",
@@ -2363,9 +2366,9 @@ window.CATALOG = [
       "spider-verse-1"
     ],
     "intro": "Miles challenges the rules of a society of Spider-people from alternate worlds.",
-    "quick_en": "Miles wants to reconnect with Gwen while balancing school and family. Miles reunites with Gwen and encounters the Spider-Society, which believes certain tragedies must happen in every universe. He rejects that rule to save his father while the Spot becomes more powerful. Miles ends up in the wrong universe and Gwen gathers allies to find him. A new enemy called the Spot grows from an apparently minor threat into someone able to move between universes.",
+    "quick_en": "Miles reconnects with Gwen and encounters a Spider-Society led by Miguel O'Hara. Meanwhile, the Spot learns to travel between universes and grows into a dangerous enemy. Miguel insists certain tragedies must happen, but Miles refuses to let his father die. He escapes the society, accidentally arriving in the wrong universe. Gwen assembles allies to find him as the story ends on a cliffhanger.",
     "full_en": "Miles reunites with Gwen and encounters the Spider-Society, which believes certain tragedies must happen in every universe. He rejects that rule to save his father while the Spot becomes more powerful. Miles ends up in the wrong universe and Gwen gathers allies to find him.",
-    "quick_hi": "Miles school aur family balance karte hue Gwen se reconnect karna chahta hai. Miles Gwen se reunite hokar Spider-Society milta hai jo kuch tragedies har universe mein necessary maanti hai. Father ko bachane ke liye Miles rule reject karta hai aur Spot powerful hota hai. Miles wrong universe mein phas jata hai, Gwen allies gather karti hai. Spot naam ka naya enemy chhote threat se universes ke beech travel karne wala danger ban jaata hai.",
+    "quick_hi": "Miles Gwen se milta hai aur Miguel O'Hara ki Spider-Society discover karta hai. Meanwhile Spot universes ke beech travel seekhkar dangerous villain ban jaata hai. Miguel kehta hai kuch tragedies unavoidable hain, par Miles apne father ko marne nahi dena chahta. Society se escape karke woh galat universe pahunch jaata hai. Gwen use dhoondhne team assemble karti hai aur story cliffhanger par end hoti hai.",
     "full_hi": "Miles Gwen se reunite hokar Spider-Society milta hai jo kuch tragedies har universe mein necessary maanti hai. Father ko bachane ke liye Miles rule reject karta hai aur Spot powerful hota hai. Miles wrong universe mein phas jata hai, Gwen allies gather karti hai.",
     "characters": [
       "Miles Morales",
@@ -2404,9 +2407,9 @@ window.CATALOG = [
       "cap-marvel"
     ],
     "intro": "Nick Fury uncovers a Skrull faction hiding in plain sight.",
-    "quick_en": "The rebellion grows partly from Fury's failure to deliver the safe home he once promised Skrull refugees. Fury discovers a faction of Skrulls led by Gravik is infiltrating Earth and planning a war. Talos dies, while G'iah receives enhanced powers and defeats Gravik. The crisis exposes Skrull presence publicly and deepens hostility toward aliens. Fury and Talos try to prevent Gravik from provoking a conflict between humans.",
+    "quick_en": "Nick Fury returns to Earth as a Skrull faction led by Gravik secretly infiltrates human institutions. Gravik resents the failure to find his people a safe home and plans to provoke a war. Fury and Talos try to stop him, but Talos is killed. G'iah acquires enhanced powers and defeats Gravik. The crisis publicly exposes the Skrulls and sparks hostility toward aliens.",
     "full_en": "Fury discovers a faction of Skrulls led by Gravik is infiltrating Earth and planning a war. Talos dies, while G'iah receives enhanced powers and defeats Gravik. The crisis exposes Skrull presence publicly and deepens hostility toward aliens.",
-    "quick_hi": "Nick Fury Earth laut ta hai jab Gravik-led Skrulls important humans ko secretly replace karte hain. Fury ko pata chalta hai ki Gravik ki Skrull faction Earth infiltrate karke war plan kar rahi hai. Talos mar jata hai, G'iah enhanced powers lekar Gravik ko harati hai. Skrulls ka existence public ho jata hai aur aliens ke khilaaf hostility badhti hai. Rebellion partly safe home ke promise ko Fury fulfill na karne se badhta hai.",
+    "quick_hi": "Nick Fury Earth lautta hai jab Gravik ki Skrull faction secretly human institutions mein infiltrate karti hai. Safe home na milne se angry Gravik war provoke karna chahta hai. Fury aur Talos use rokne ki koshish karte hain, par Talos mar jaata hai. G'iah enhanced powers lekar Gravik ko defeat karti hai. Crisis Skrulls ki presence publicly expose kar deta hai aur aliens ke against hostility badhti hai.",
     "full_hi": "Fury ko pata chalta hai ki Gravik ki Skrull faction Earth infiltrate karke war plan kar rahi hai. Talos mar jata hai, G'iah enhanced powers lekar Gravik ko harati hai. Skrulls ka existence public ho jata hai aur aliens ke khilaaf hostility badhti hai.",
     "characters": [
       "Nick Fury",
@@ -2481,9 +2484,9 @@ window.CATALOG = [
       "loki-1"
     ],
     "intro": "Loki and the TVA struggle to keep branching timelines alive.",
-    "quick_en": "Loki returns to the TVA and begins slipping between different moments in its history. Loki learns to control his time slipping and repeatedly attempts to solve the Loom crisis. He ultimately rejects the choice of destroying branches or preserving a single controlled timeline. He destroys the Loom and takes responsibility for sustaining the branching timelines himself, allowing them to survive. Mobius and engineer Ouroboros help him stabilize.",
+    "quick_en": "Loki returns to the TVA and begins slipping through time. Mobius and engineer Ouroboros help him stabilize, but the Temporal Loom cannot handle the growing branches. Loki learns to control time slipping and repeatedly attempts to repair the Loom. He ultimately rejects sacrificing alternate realities, destroys the Loom and personally sustains the branches. The TVA changes its mission while Loki remains at the center of the timelines.",
     "full_en": "Loki learns to control his time slipping and repeatedly attempts to solve the Loom crisis. He ultimately rejects the choice of destroying branches or preserving a single controlled timeline. He destroys the Loom and takes responsibility for sustaining the branching timelines himself, allowing them to survive.",
-    "quick_hi": "Loki TVA wapas aata hai aur alag-alag time moments mein slip karne lagta hai. Loki apni time slipping control karna seekhta hai aur baar-baar Loom crisis solve karne ki koshish karta hai. Aakhir mein woh branches destroy karne ya ek controlled timeline rakhne ka choice reject karta hai. Loom destroy karke Loki khud branching timelines ko sustain karne ki responsibility leta hai. Mobius aur engineer Ouroboros usko stabilize karne mein help karte hain.",
+    "quick_hi": "Loki TVA lautta hai aur time ke through slip karne lagta hai. Mobius aur engineer Ouroboros use stabilize karte hain, par Temporal Loom badhti branches handle nahi kar sakta. Loki time slipping control karke baar-baar Loom repair karne ki koshish karta hai. End mein woh alternate realities sacrifice karne se inkaar karta hai, Loom destroy karta hai aur khud branches sustain karta hai. TVA apna mission badalti hai.",
     "full_hi": "Loki apni time slipping control karna seekhta hai aur baar-baar Loom crisis solve karne ki koshish karta hai. Aakhir mein woh branches destroy karne ya ek controlled timeline rakhne ka choice reject karta hai. Loom destroy karke Loki khud branching timelines ko sustain karne ki responsibility leta hai.",
     "characters": [
       "Loki",
@@ -2526,15 +2529,16 @@ window.CATALOG = [
       "wandavision"
     ],
     "intro": "Carol, Kamala and Monica must learn to work together when their powers become linked.",
-    "quick_en": "A Kree leader, Dar-Benn, uses a bangle and unstable jump points to steal resources from other worlds for Hala. Carol, Monica and Kamala discover their powers cause them to swap locations when used. Dar-Benn opens jump points to restore her damaged homeworld, threatening other planets. The heroes stop her and Monica seals a tear between universes from the other side, becoming stranded in an alternate reality. The three learn to coordinate their abilities.",
+    "quick_en": "Carol Danvers, Monica Rambeau and Kamala Khan discover their powers cause them to swap places. Kree leader Dar-Benn uses a bangle to open jump points and steal resources for her damaged homeworld. The three learn to coordinate their abilities and stop her. Monica seals a tear in reality from the other side and becomes stranded in a different universe, where familiar faces have unfamiliar histories.",
     "full_en": "Carol, Monica and Kamala discover their powers cause them to swap locations when used. Dar-Benn opens jump points to restore her damaged homeworld, threatening other planets. The heroes stop her and Monica seals a tear between universes from the other side, becoming stranded in an alternate reality.",
-    "quick_hi": "Kree leader Dar-Benn bangle aur unstable jump points se Hala ke liye doosre worlds ke resources chura rahi hai. Carol, Monica aur Kamala ki powers use hote hi unki locations swap ho jati hain. Dar-Benn apni damaged homeworld restore karne ke liye doosre planets ko threaten karti hai. Team usko rokti hai, par Monica universes ke beech tear band karke alternate reality mein phas jati hai. Monica Carol ke absent rehne ke feelings face karti hai aur Kamala samajhti hai uski idol perfect nahi.",
+    "quick_hi": "Carol Danvers, Monica Rambeau aur Kamala Khan discover karti hain ki powers use karne par unki locations swap hoti hain. Kree leader Dar-Benn bangle se jump points kholkar damaged homeworld ke liye resources chura rahi hai. Teeno powers coordinate karke use rokti hain. Monica reality ka tear dusri taraf se seal karke alternate universe mein phans jaati hai, jahan familiar faces ki history alag hai.",
     "full_hi": "Carol, Monica aur Kamala ki powers use hote hi unki locations swap ho jati hain. Dar-Benn apni damaged homeworld restore karne ke liye doosre planets ko threaten karti hai. Team usko rokti hai, par Monica universes ke beech tear band karke alternate reality mein phas jati hai.",
     "characters": [
       "Carol Danvers",
       "Monica Rambeau",
       "Kamala Khan",
-      "Dar-Benn"
+      "Dar-Benn",
+      "Beast"
     ],
     "remember": [
       "Dar-Benn opens jump points to restore her damaged homeworld, threatening other planets.",
@@ -2567,9 +2571,9 @@ window.CATALOG = [
       "what-if-1"
     ],
     "intro": "New alternate realities explore unexpected heroes and choices across the multiverse.",
-    "quick_en": "The Watcher presents new variations on MCU events. More alternate worlds introduce heroes such as Kahhori and revisit Captain Carter. Strange Supreme tries to restore his lost universe by sacrificing other realities' powerful beings. Carter and Kahhori stop him, and he ultimately sacrifices himself in the confrontation. Captain Carter returns, and Kahhori is introduced in an alternate history where the Tesseract gives her extraordinary abilities.",
+    "quick_en": "The Watcher follows new alternate worlds, including Kahhori's encounter with the Tesseract and Captain Carter's further adventures. Strange Supreme gathers powerful beings from many realities to restore his lost world. Carter and Kahhori oppose his plan and fight to free the captives. Strange ultimately sacrifices himself. The season explores alternate possibilities, not changes to the main MCU timeline.",
     "full_en": "More alternate worlds introduce heroes such as Kahhori and revisit Captain Carter. Strange Supreme tries to restore his lost universe by sacrificing other realities' powerful beings. Carter and Kahhori stop him, and he ultimately sacrifices himself in the confrontation.",
-    "quick_hi": "Watcher MCU events ke naye variations dikhata hai. Nayi alternate worlds mein Kahhori aur Captain Carter ki stories aati hain. Strange Supreme apni lost universe restore karne ke liye other realities ke powerful beings sacrifice karna chahta hai. Carter aur Kahhori usko rokte hain aur end mein Strange khud sacrifice karta hai. Captain Carter lautti hai aur alternate history mein Tesseract se powers paane wali Kahhori introduce hoti hai.",
+    "quick_hi": "Watcher naye alternate worlds dekhta hai, including Kahhori ka Tesseract encounter aur Captain Carter ki adventures. Strange Supreme apna lost world restore karne ke liye kai realities se powerful beings collect karta hai. Carter aur Kahhori plan oppose karke captives ko free karne ladti hain. Strange end mein sacrifice karta hai. Ye alternate possibilities hain, main MCU timeline mein changes nahi.",
     "full_hi": "Nayi alternate worlds mein Kahhori aur Captain Carter ki stories aati hain. Strange Supreme apni lost universe restore karne ke liye other realities ke powerful beings sacrifice karna chahta hai. Carter aur Kahhori usko rokte hain aur end mein Strange khud sacrifice karta hai.",
     "characters": [
       "The Watcher",
@@ -2608,9 +2612,9 @@ window.CATALOG = [
       "hawkeye"
     ],
     "intro": "Maya returns home to confront her past and Wilson Fisk's influence.",
-    "quick_en": "Maya Lopez leaves New York after confronting Wilson Fisk in Hawkeye. Maya returns to her Oklahoma hometown after turning against Kingpin. She reconnects with her Choctaw family and ancestral gifts while Fisk tries to draw her back into his empire. Maya confronts him and chooses her own identity and family. Maya tries to establish her own position in the criminal world, drawing danger to her relatives.",
+    "quick_en": "After confronting Kingpin in Hawkeye, Maya Lopez returns to her Oklahoma hometown. She tries to build her own criminal operation but puts her Choctaw family in danger. Reconnecting with her ancestors helps her discover a different source of strength. Fisk attempts to bring her back under his control, but Maya confronts him and chooses her family and identity instead.",
     "full_en": "Maya returns to her Oklahoma hometown after turning against Kingpin. She reconnects with her Choctaw family and ancestral gifts while Fisk tries to draw her back into his empire. Maya confronts him and chooses her own identity and family.",
-    "quick_hi": "Hawkeye mein Wilson Fisk ko confront karne ke baad Maya Lopez New York chhodti hai. Kingpin ke against jane ke baad Maya Oklahoma hometown lautti hai. Apni Choctaw family aur ancestral gifts se reconnect karti hai, jabki Fisk usko empire mein wapas lana chahta hai. Maya uska saamna karke apni identity aur family choose karti hai. Oklahoma hometown lautkar unresolved family relationships aur Kingpin ke past ko face karti hai.",
+    "quick_hi": "Hawkeye mein Kingpin se confrontation ke baad Maya Lopez Oklahoma hometown lauti hai. Apna criminal operation build karne ki koshish mein Choctaw family ko danger mein daal deti hai. Ancestors se reconnect karke woh strength ka naya source discover karti hai. Fisk use dobara control karna chahta hai, par Maya uska saamna karke family aur apni identity choose karti hai.",
     "full_hi": "Kingpin ke against jane ke baad Maya Oklahoma hometown lautti hai. Apni Choctaw family aur ancestral gifts se reconnect karti hai, jabki Fisk usko empire mein wapas lana chahta hai. Maya uska saamna karke apni identity aur family choose karti hai.",
     "characters": [
       "Maya Lopez",
@@ -2647,9 +2651,9 @@ window.CATALOG = [
     "mark": "FF",
     "requires": [],
     "intro": "Four astronauts gain extraordinary powers in a cosmic accident.",
-    "quick_en": "Reed Richards studies a cosmic phenomenon with Sue Storm, Johnny Storm, Ben Grimm and sponsor Victor von Doom. A space experiment changes five people, giving the future Fantastic Four their powers and transforming Victor von Doom. Reed, Sue, Johnny and Ben overcome their differences to stop Doom, establishing their family-like team. Exposure during their mission changes their bodies: Reed stretches, Sue controls invisibility and force fields, Johnny generates flame, and Ben becomes a rock-like being.",
+    "quick_en": "Reed Richards studies a cosmic storm with Sue, Johnny, Ben and sponsor Victor von Doom. Exposure grants Reed elasticity, Sue invisibility and force fields, Johnny fire powers and Ben a rock-like body. Victor also changes and turns against the group. The four overcome personal conflicts and combine their powers to defeat Doom. They become the Fantastic Four in a separate film universe.",
     "full_en": "A space experiment changes five people, giving the future Fantastic Four their powers and transforming Victor von Doom. Reed, Sue, Johnny and Ben overcome their differences to stop Doom, establishing their family-like team.",
-    "quick_hi": "Reed Richards Sue, Johnny, Ben aur sponsor Victor von Doom ke saath cosmic phenomenon study karta hai. Space experiment paanch logon ko change karke Fantastic Four ko powers deta hai aur Victor von Doom transform hota hai. Reed, Sue, Johnny aur Ben differences overcome karke Doom ko rokte hain aur family-like team establish hoti hai. Mission mein exposure se bodies change hoti hain: Reed stretch, Sue invisible aur force fields, Johnny flames aur Ben rock-like body paata hai.",
+    "quick_hi": "Reed Richards Sue, Johnny, Ben aur sponsor Victor von Doom ke saath cosmic storm study karta hai. Exposure se Reed stretch, Sue invisible aur force fields, Johnny fire aur Ben rock-like body paata hai. Victor bhi transform hokar team ke against jaata hai. Chaaron differences overcome karke powers combine karte hain aur Doom ko defeat karte hain. Ye separate film universe ki Fantastic Four team hai.",
     "full_hi": "Space experiment paanch logon ko change karke Fantastic Four ko powers deta hai aur Victor von Doom transform hota hai. Reed, Sue, Johnny aur Ben differences overcome karke Doom ko rokte hain aur family-like team establish hoti hai.",
     "characters": [
       "Reed Richards",
@@ -2689,9 +2693,9 @@ window.CATALOG = [
       "ff-2005"
     ],
     "intro": "The Silver Surfer arrives with a warning that Earth's survival is at stake.",
-    "quick_en": "Reed and Sue are trying to get married when a mysterious Silver Surfer arrives on Earth, leaving strange disturbances behind. The Silver Surfer arrives as herald of a world-consuming threat. Doom attempts to steal his power, while the Fantastic Four convince the Surfer to protect Earth. He turns against Galactus and saves the planet. The military asks the Fantastic Four to investigate, and an encounter with the Surfer causes Johnny's powers to swap with those of his teammates.",
+    "quick_en": "Reed and Sue prepare for their wedding when the Silver Surfer arrives, heralding Galactus, a planet-consuming threat. The military recruits the team to investigate. Doctor Doom steals the Surfer's power for himself, while the heroes persuade the Surfer to oppose his master. The Fantastic Four defeat Doom, and the Surfer saves Earth from Galactus.",
     "full_en": "The Silver Surfer arrives as herald of a world-consuming threat. Doom attempts to steal his power, while the Fantastic Four convince the Surfer to protect Earth. He turns against Galactus and saves the planet.",
-    "quick_hi": "Reed aur Sue wedding try kar rahe hain jab mysterious Silver Surfer Earth par aata hai. Silver Surfer world-consuming threat ka herald bankar aata hai. Doom power steal karna chahta hai aur Fantastic Four Surfer ko Earth protect karne ke liye convince karte hain. Surfer Galactus ke against jakar planet bachata hai. Military Fantastic Four ko investigate karne ko kehti hai.",
+    "quick_hi": "Reed aur Sue wedding ki preparation karte hain tab Silver Surfer Galactus ke arrival ka signal lekar aata hai, jo planets consume karta hai. Military team ko investigate karne bulati hai. Doctor Doom Surfer ki power chura leta hai, jabki heroes Surfer ko apne master ke against jaane ke liye convince karte hain. Fantastic Four Doom ko haraate hain aur Surfer Earth ko Galactus se bacha leta hai.",
     "full_hi": "Silver Surfer world-consuming threat ka herald bankar aata hai. Doom power steal karna chahta hai aur Fantastic Four Surfer ko Earth protect karne ke liye convince karte hain. Surfer Galactus ke against jakar planet bachata hai.",
     "characters": [
       "Silver Surfer",
@@ -2728,9 +2732,9 @@ window.CATALOG = [
     "mark": "FF2",
     "requires": [],
     "intro": "A dimensional experiment transforms four young scientists and their former colleague.",
-    "quick_en": "Reed Richards and other young researchers build technology that lets them travel to another dimension. Young researchers travel to another dimension and return with altered bodies and powers. Victor remains behind and later returns with a plan to destroy Earth. The four combine their abilities to stop him and form a team in this separate continuity. An expedition goes wrong, leaving Victor behind and altering the bodies of the returning team.",
+    "quick_en": "Reed Richards and fellow young researchers develop interdimensional travel. An unauthorized expedition goes wrong, changing the bodies of the future Fantastic Four and leaving Victor behind. The government tries to use their abilities. Victor returns with destructive powers and a plan that threatens Earth. Reed, Sue, Johnny and Ben combine their abilities to stop him, forming a new team.",
     "full_en": "Young researchers travel to another dimension and return with altered bodies and powers. Victor remains behind and later returns with a plan to destroy Earth. The four combine their abilities to stop him and form a team in this separate continuity.",
-    "quick_hi": "Reed Richards aur young researchers doosri dimension tak travel karne ki technology banate hain. Young researchers another dimension se altered bodies aur powers lekar lautte hain. Victor wahan reh jata hai aur baad mein Earth destroy karne ka plan lekar aata hai. Chaaron powers combine karke usko rokte hain; ye separate continuity hai. Expedition galat jaati hai, Victor peeche reh jaata hai aur lautne wali team ke bodies change ho jaate hain.",
+    "quick_hi": "Reed Richards aur young researchers interdimensional travel develop karte hain. Unauthorized expedition fail hoti hai, future Fantastic Four ki bodies badal jaati hain aur Victor peeche chhoot jaata hai. Government powers use karna chahti hai. Victor destructive powers ke saath lautkar Earth ko threaten karta hai. Reed, Sue, Johnny aur Ben powers combine karke use rokte hain aur team ban jaate hain.",
     "full_hi": "Young researchers another dimension se altered bodies aur powers lekar lautte hain. Victor wahan reh jata hai aur baad mein Earth destroy karne ka plan lekar aata hai. Chaaron powers combine karke usko rokte hain; ye separate continuity hai.",
     "characters": [
       "Reed Richards",
@@ -2768,15 +2772,17 @@ window.CATALOG = [
     "mark": "XM",
     "requires": [],
     "intro": "Xavier's team confronts Magneto's plan amid growing fear of mutants.",
-    "quick_en": "Mutants are people born with extraordinary abilities, and public fear has led to political pressure to register them. Mutants face fear and discrimination from humans. Professor Xavier offers them refuge, while Magneto tries to forcibly turn world leaders into mutants using Rogue's power. The X-Men stop him, establishing the ideological conflict between Xavier and Magneto. Charles Xavier runs a school where mutants can learn to live peacefully with others.",
+    "quick_en": "Mutants face fear and pressure to register because of their extraordinary abilities. Professor Xavier runs a school to help them coexist with humans, while Magneto views humanity as a threat. Magneto kidnaps Rogue to use her power in a machine that forcibly transforms world leaders. The X-Men rescue Rogue and stop him, establishing the ideological rivalry between Xavier and Magneto.",
     "full_en": "Mutants face fear and discrimination from humans. Professor Xavier offers them refuge, while Magneto tries to forcibly turn world leaders into mutants using Rogue's power. The X-Men stop him, establishing the ideological conflict between Xavier and Magneto.",
-    "quick_hi": "Mutants woh log hain jo unusual powers ke saath paida hote hain. Humans mutants se darte hain aur discriminate karte hain. Xavier unhe shelter deta hai, jabki Magneto Rogue ki power se world leaders ko mutant banana chahta hai. X-Men usko rokte hain aur Xavier-Magneto ka ideological conflict establish hota hai. Public fear se mutant registration ka pressure hai.",
+    "quick_hi": "Extraordinary abilities ki wajah se mutants discrimination aur registration pressure face karte hain. Professor Xavier peaceful coexistence ke liye school chalata hai, jabki Magneto humans ko threat maanta hai. Magneto Rogue ko kidnap karke uski powers se leaders ko forcibly mutate karna chahta hai. X-Men Rogue ko rescue karte hain aur Magneto ko rokte hain. Xavier aur Magneto ki ideological rivalry establish hoti hai.",
     "full_hi": "Humans mutants se darte hain aur discriminate karte hain. Xavier unhe shelter deta hai, jabki Magneto Rogue ki power se world leaders ko mutant banana chahta hai. X-Men usko rokte hain aur Xavier-Magneto ka ideological conflict establish hota hai.",
     "characters": [
       "Charles Xavier",
       "Magneto",
       "Wolverine",
-      "Rogue"
+      "Rogue",
+      "Cyclops",
+      "Mystique"
     ],
     "remember": [
       "Professor Xavier offers them refuge, while Magneto tries to forcibly turn world leaders into mutants using Rogue's power.",
@@ -2809,16 +2815,17 @@ window.CATALOG = [
       "xmen"
     ],
     "intro": "An assault on Xavier's school forces the X-Men into an unlikely alliance.",
-    "quick_en": "An attack on the US President by a teleporting mutant, Nightcrawler, intensifies public fear. Stryker targets mutants and exploits Xavier's powers through a duplicate Cerebro. The X-Men temporarily ally with Magneto to stop the plan. Jean sacrifices herself to save the team, and Wolverine learns more about his past. Military scientist William Stryker uses the incident to justify an assault on Xavier's school.",
+    "quick_en": "Nightcrawler's attack on the President increases fear of mutants. Military scientist William Stryker attacks Xavier's school and plans to use a duplicate Cerebro to kill mutants. The X-Men temporarily join Magneto to stop him, though Magneto attempts to redirect the weapon against humans. They escape Stryker's facility, but Jean Grey sacrifices herself to save the team. Wolverine learns more about his past.",
     "full_en": "Stryker targets mutants and exploits Xavier's powers through a duplicate Cerebro. The X-Men temporarily ally with Magneto to stop the plan. Jean sacrifices herself to save the team, and Wolverine learns more about his past.",
-    "quick_hi": "Teleport karne wala mutant Nightcrawler President par attack karta hai, jisse public fear badhta hai. Stryker mutants ko target karke duplicate Cerebro se Xavier ki powers exploit karta hai. X-Men temporarily Magneto ke saath plan rokte hain. Jean team ko bachane ke liye sacrifice karti hai aur Wolverine apne past ke baare mein jaan leta hai. Scientist William Stryker isi incident se Xavier ke school par assault justify karta hai.",
+    "quick_hi": "Nightcrawler ka President par attack mutants ke against fear badhata hai. Military scientist William Stryker Xavier ke school par attack karke duplicate Cerebro se mutants ko maarna chahta hai. X-Men temporarily Magneto ke saath use rokte hain, par Magneto weapon ko humans ke against redirect karna chahta hai. Team facility se escape karti hai, lekin Jean Grey sacrifice karti hai. Wolverine ko past ke baare mein aur pata chalta hai.",
     "full_hi": "Stryker mutants ko target karke duplicate Cerebro se Xavier ki powers exploit karta hai. X-Men temporarily Magneto ke saath plan rokte hain. Jean team ko bachane ke liye sacrifice karti hai aur Wolverine apne past ke baare mein jaan leta hai.",
     "characters": [
       "Wolverine",
       "Charles Xavier",
       "Magneto",
       "Jean Grey",
-      "William Stryker"
+      "William Stryker",
+      "Nightcrawler"
     ],
     "remember": [
       "The X-Men temporarily ally with Magneto to stop the plan.",
@@ -2851,9 +2858,9 @@ window.CATALOG = [
       "x2"
     ],
     "intro": "A proposed mutant cure and Jean Grey's power divide the mutant world.",
-    "quick_en": "A treatment is developed that suppresses mutant powers. A mutant cure creates a conflict between those who want it and those who see it as oppression. Jean returns as the powerful Phoenix and becomes increasingly dangerous. Wolverine kills her to stop further destruction, and the X-Men face a changed future. Some mutants see it as a personal choice, while Magneto views it as an existential threat.",
+    "quick_en": "A cure that suppresses mutant powers divides the mutant community. Magneto considers it an existential threat, while others see it as a personal choice. Jean Grey returns as the Phoenix, and her uncontrolled powers threaten both sides. The X-Men fight Magneto's forces over the cure. Logan kills Jean to stop her destruction, leaving the team and their world changed.",
     "full_en": "A mutant cure creates a conflict between those who want it and those who see it as oppression. Jean returns as the powerful Phoenix and becomes increasingly dangerous. Wolverine kills her to stop further destruction, and the X-Men face a changed future.",
-    "quick_hi": "Ek treatment mutant powers suppress kar sakta hai. Mutant cure se conflict hota hai: kuch use chahte hain, kuch oppression maante hain. Jean powerful Phoenix ke roop mein lautkar dangerous ho jati hai. Wolverine aur destruction rokne ke liye Jean ko maar deta hai aur X-Men ka future badal jata hai. Kuch mutants ke liye ye personal choice hai, Magneto ise existence ke liye threat maanta hai.",
+    "quick_hi": "Mutant powers suppress karne wala cure community ko divide karta hai. Magneto ise existential threat maanta hai, jabki kuch mutants personal choice samajhte hain. Jean Grey Phoenix bankar lautti hai aur uncontrolled powers dono sides ko threaten karti hain. X-Men cure ko lekar Magneto ki forces se ladte hain. Logan destruction rokne ke liye Jean ko maar deta hai aur team badal jaati hai.",
     "full_hi": "Mutant cure se conflict hota hai: kuch use chahte hain, kuch oppression maante hain. Jean powerful Phoenix ke roop mein lautkar dangerous ho jati hai. Wolverine aur destruction rokne ke liye Jean ko maar deta hai aur X-Men ka future badal jata hai.",
     "characters": [
       "Jean Grey",
@@ -2892,9 +2899,9 @@ window.CATALOG = [
       "xlast"
     ],
     "intro": "Logan's past as a soldier and Weapon X subject comes back to haunt him.",
-    "quick_en": "Logan and Victor Creed share a long history as brothers with mutant abilities. Logan's history with his brother Victor and a military mutant team leads him into Stryker's Weapon X experiment. His skeleton is bonded with adamantium. He survives the conflict but loses much of his memory, explaining the origins of his Wolverine identity. Logan leaves that life but is drawn back into Stryker's plans.",
+    "quick_en": "Mutant brothers Logan and Victor Creed fight together across wars before joining Stryker's military team. Logan leaves, but Stryker manipulates him into undergoing the Weapon X procedure. His skeleton is bonded with adamantium and he confronts Victor and Stryker's experiments. Logan survives the final fight but loses his memory. This legacy film explains one version of Wolverine's origins.",
     "full_en": "Logan's history with his brother Victor and a military mutant team leads him into Stryker's Weapon X experiment. His skeleton is bonded with adamantium. He survives the conflict but loses much of his memory, explaining the origins of his Wolverine identity.",
-    "quick_hi": "Logan aur Victor Creed mutant powers wale brothers hain. Logan ka brother Victor aur military mutant team se past usko Stryker ke Weapon X experiment tak le jata hai. Skeleton adamantium se bond hota hai. Conflict survive karta hai par memories kho deta hai, Wolverine identity ki origin samajh aati hai. Military experiences aur violent missions unko William Stryker ki team tak le aati hain.",
+    "quick_hi": "Mutant brothers Logan aur Victor Creed kai wars mein saath ladkar Stryker ki military team join karte hain. Logan chhod deta hai, par Stryker manipulate karke Weapon X procedure karwata hai. Uski skeleton adamantium se bond hoti hai aur woh Victor aur Stryker ke experiments ka saamna karta hai. Logan final fight survive karta hai par memory lose kar deta hai. Ye Wolverine ki legacy origin story hai.",
     "full_hi": "Logan ka brother Victor aur military mutant team se past usko Stryker ke Weapon X experiment tak le jata hai. Skeleton adamantium se bond hota hai. Conflict survive karta hai par memories kho deta hai, Wolverine identity ki origin samajh aati hai.",
     "characters": [
       "Logan",
@@ -2933,9 +2940,9 @@ window.CATALOG = [
       "xmen"
     ],
     "intro": "Charles and Erik become allies during a crisis that tests their different visions.",
-    "quick_en": "In 1962, Charles Xavier and Erik Lehnsherr meet while investigating Sebastian Shaw, a mutant who has exploited Erik's childhood trauma. In the 1960s, Charles and Erik assemble a team of young mutants to stop Shaw from provoking nuclear war. They defeat Shaw, but Erik's anger and Charles's belief in coexistence pull them apart. Charles is injured and Erik becomes Magneto. Charles believes peaceful coexistence is possible; Erik is focused on vengeance.",
+    "quick_en": "In 1962, Charles Xavier and Erik Lehnsherr meet while tracking Sebastian Shaw, who exploited Erik as a child. They recruit young mutants to stop Shaw from triggering nuclear war. The team wins, but Erik kills Shaw and rejects Charles's belief in coexistence. Charles is paralyzed during the conflict. Erik becomes Magneto, and the friends go separate ways.",
     "full_en": "In the 1960s, Charles and Erik assemble a team of young mutants to stop Shaw from provoking nuclear war. They defeat Shaw, but Erik's anger and Charles's belief in coexistence pull them apart. Charles is injured and Erik becomes Magneto.",
-    "quick_hi": "1962 mein Charles Xavier aur Erik Lehnsherr Sebastian Shaw ko investigate karte hue milte hain, jisne Erik ke childhood trauma ka fayda uthaya tha. 1960s mein Charles aur Erik young mutants ki team banakar Shaw ko nuclear war provoke karne se rokte hain. Shaw defeat hota hai, par Erik ka anger aur Charles ka coexistence belief dono ko alag karta hai. Charles injured hota hai aur Erik Magneto banta hai. Dono Raven, Hank aur doosre young mutants recruit karte hain.",
+    "quick_hi": "1962 mein Charles Xavier aur Erik Lehnsherr Sebastian Shaw ko track karte hue milte hain, jisne Erik ko bachpan mein exploit kiya tha. Dono young mutants recruit karke Shaw ki nuclear war ki plan rokte hain. Team jeet jaati hai, par Erik Shaw ko maar kar Charles ka coexistence wala idea reject karta hai. Conflict mein Charles paralyze ho jaata hai. Erik Magneto ban kar alag raasta choose karta hai.",
     "full_hi": "1960s mein Charles aur Erik young mutants ki team banakar Shaw ko nuclear war provoke karne se rokte hain. Shaw defeat hota hai, par Erik ka anger aur Charles ka coexistence belief dono ko alag karta hai. Charles injured hota hai aur Erik Magneto banta hai.",
     "characters": [
       "Charles Xavier",
@@ -2974,9 +2981,9 @@ window.CATALOG = [
       "xlast"
     ],
     "intro": "An invitation to Japan forces Logan to confront mortality and his past.",
-    "quick_en": "After the events of The Last Stand, Logan is haunted by Jean's death and withdraws from others. Logan travels to Japan, where an old acquaintance offers to remove his healing power. A conspiracy involving the man's family and a suit of armor puts Logan and Mariko in danger. Logan defeats the plot and regains a sense of purpose. Yukio brings him to Japan to meet Yashida, a man he once saved.",
+    "quick_en": "After Jean's death, Logan lives in isolation until Yukio takes him to Japan to meet Yashida, a man he once saved. Yashida offers to remove his healing powers, and Logan becomes involved in a conspiracy targeting Mariko. He discovers a plot to steal his abilities and defeats the armored threat. Logan regains a sense of purpose and leaves with Yukio.",
     "full_en": "Logan travels to Japan, where an old acquaintance offers to remove his healing power. A conspiracy involving the man's family and a suit of armor puts Logan and Mariko in danger. Logan defeats the plot and regains a sense of purpose.",
-    "quick_hi": "The Last Stand ke baad Logan Jean ki death se haunted hai aur doosron se door ho gaya hai. Logan Japan jata hai, jahan purana acquaintance uski healing power hatane ka offer deta hai. Family conspiracy aur armored enemy Logan aur Mariko ko danger mein daalte hain. Logan plot defeat karke purpose regain karta hai. Yukio use Japan le jaati hai Yashida se milne, jise usne pehle bachaya tha.",
+    "quick_hi": "Jean ki death ke baad Logan isolation mein rehta hai, tab Yukio use Japan mein Yashida se milne le jaati hai jise Logan ne kabhi bachaya tha. Yashida healing powers hatane ka offer deta hai aur Logan Mariko ko target karne wali conspiracy mein phans jaata hai. Apni powers churaane ka plot discover karke armored threat ko haraata hai. Logan purpose wapas paakar Yukio ke saath nikalta hai.",
     "full_hi": "Logan Japan jata hai, jahan purana acquaintance uski healing power hatane ka offer deta hai. Family conspiracy aur armored enemy Logan aur Mariko ko danger mein daalte hain. Logan plot defeat karke purpose regain karta hai.",
     "characters": [
       "Logan",
@@ -3016,9 +3023,9 @@ window.CATALOG = [
       "wolverine"
     ],
     "intro": "Wolverine travels into the past to prevent a future ruled by Sentinels.",
-    "quick_en": "Kitty Pryde sends Wolverine's consciousness into his younger body in 1973, hoping he can prevent the event that led to the Sentinels' development. In a future where Sentinels hunt mutants, Wolverine's consciousness is sent into the past. He works with younger Xavier and Magneto to stop the event that leads to the machines' rise. Mystique chooses mercy and the future is rewritten, creating a changed X-Men timeline. Wolverine recruits a disillusioned young Charles and frees Erik.",
+    "quick_en": "In a future where Sentinels hunt mutants, Kitty Pryde sends Wolverine's consciousness back to 1973. He recruits younger Xavier and Magneto to prevent Mystique from killing Bolivar Trask, an event that accelerates the Sentinel program. Their plans clash, but Mystique ultimately chooses mercy. The future changes, creating an altered X-Men continuity where many lost friends are alive again.",
     "full_en": "In a future where Sentinels hunt mutants, Wolverine's consciousness is sent into the past. He works with younger Xavier and Magneto to stop the event that leads to the machines' rise. Mystique chooses mercy and the future is rewritten, creating a changed X-Men timeline.",
-    "quick_hi": "Devastated future mein advanced Sentinels mutants aur allies ko hunt karte hain. Sentinels mutants ko hunt karte hain, isliye Wolverine ki consciousness past mein bheji jati hai. Young Xavier aur Magneto ke saath woh machines ke rise ka event rokta hai. Mystique mercy choose karti hai aur future rewrite hokar changed X-Men timeline banti hai. Kitty Pryde Wolverine ki consciousness 1973 ke younger body mein bhejti hai taaki Sentinel development wali event rok sake.",
+    "quick_hi": "Future mein Sentinels mutants ko hunt kar rahe hain, isliye Kitty Pryde Wolverine ki consciousness 1973 mein bhejti hai. Woh young Xavier aur Magneto ko recruit karta hai taaki Mystique Bolivar Trask ko na maare, jo Sentinel program ko accelerate karega. Plans clash hote hain, lekin Mystique mercy choose karti hai. Future rewrite hota hai aur altered X-Men continuity mein kai lost friends zinda milte hain.",
     "full_hi": "Sentinels mutants ko hunt karte hain, isliye Wolverine ki consciousness past mein bheji jati hai. Young Xavier aur Magneto ke saath woh machines ke rise ka event rokta hai. Mystique mercy choose karti hai aur future rewrite hokar changed X-Men timeline banti hai.",
     "characters": [
       "Wolverine",
@@ -3057,9 +3064,9 @@ window.CATALOG = [
       "dofp"
     ],
     "intro": "An ancient mutant recruits followers to reshape the world in his image.",
-    "quick_en": "Apocalypse, an ancient mutant, awakens in the 1980s and believes the world should be remade under his rule. An ancient mutant awakens and recruits powerful followers to reshape civilization. Young X-Men fight him as Magneto questions his loyalty. Jean unleashes immense power, helping defeat Apocalypse; Xavier's school continues training the next generation. Charles Xavier's students include younger versions of Cyclops, Jean Grey and other X-Men.",
+    "quick_en": "In the 1980s, ancient mutant Apocalypse awakens and recruits four powerful followers, including a grieving Magneto. He wants to rebuild civilization under his rule and targets Xavier for his powers. Young X-Men fight his forces as Magneto reconsiders his allegiance. Jean unleashes immense power, helping the team defeat Apocalypse. Xavier's school continues with a new generation of heroes.",
     "full_en": "An ancient mutant awakens and recruits powerful followers to reshape civilization. Young X-Men fight him as Magneto questions his loyalty. Jean unleashes immense power, helping defeat Apocalypse; Xavier's school continues training the next generation.",
-    "quick_hi": "1980s mein ancient mutant Apocalypse jaagkar duniya apne rule ke neeche remake karna chahta hai. Ancient mutant jagkar civilization reshape karne ke liye powerful followers recruit karta hai. Young X-Men usse ladte hain aur Magneto apni loyalty question karta hai. Jean immense power unleash karke Apocalypse ko harane mein help karti hai; school next generation train karta hai. Powerful mutants recruit karta hai, including grieving Magneto.",
+    "quick_hi": "1980s mein ancient mutant Apocalypse jagta hai aur grieving Magneto samet chaar powerful followers recruit karta hai. Woh apne rule mein civilization rebuild karna chahta hai aur Xavier ki powers target karta hai. Young X-Men ladte hain aur Magneto apni loyalty reconsider karta hai. Jean immense power release karke Apocalypse ko defeat karne mein help karti hai. Xavier ka school next generation train karta hai.",
     "full_hi": "Ancient mutant jagkar civilization reshape karne ke liye powerful followers recruit karta hai. Young X-Men usse ladte hain aur Magneto apni loyalty question karta hai. Jean immense power unleash karke Apocalypse ko harane mein help karti hai; school next generation train karta hai.",
     "characters": [
       "Apocalypse",
@@ -3099,9 +3106,9 @@ window.CATALOG = [
       "apocalypse"
     ],
     "intro": "A rescue in space gives Jean Grey power that threatens the team she loves.",
-    "quick_en": "Jean absorbs a cosmic force during a rescue mission and struggles to control its power. An alien faction seeks to manipulate her, and the team fractures after a tragedy. Jean ultimately uses her power to protect her friends, seemingly transcending her former life. The X-Men struggle over whether she is someone to save or a danger they must stop.",
+    "quick_en": "During a rescue mission, Jean Grey absorbs a mysterious cosmic force that amplifies her powers. Her buried memories and loss of control tear the team apart, while an alien faction seeks her energy. After tragedy divides her friends, Jean fights to protect them from the aliens. She appears to transcend her human form, leaving the X-Men changed.",
     "full_en": "Jean absorbs a cosmic force during a rescue mission and struggles to control its power. An alien faction seeks to manipulate her, and the team fractures after a tragedy. Jean ultimately uses her power to protect her friends, seemingly transcending her former life.",
-    "quick_hi": "Powers bahut badh jaati hain, par buried memories aur force X-Men ke saath relationships disturb karte hain. Rescue mission mein Jean cosmic force absorb karke power control karne mein struggle karti hai. Alien faction usko manipulate karna chahti hai aur tragedy ke baad team split hoti hai. Jean friends protect karne ke liye power use karti hai aur apni purani life se aage badhti dikhti hai. X-Men decide nahi kar paate ki Jean ko bachana hai ya threat ki tarah rokna hai.",
+    "quick_hi": "Rescue mission ke dauran Jean Grey mysterious cosmic force absorb karti hai jo uski powers amplify kar deta hai. Buried memories aur control lose hone se team tootne lagti hai, jabki alien faction uski energy chahti hai. Tragedy ke baad Jean apne friends ko aliens se bachane ladti hai. Woh apni human form se aage nikalti dikhti hai aur X-Men badal jaate hain.",
     "full_hi": "Rescue mission mein Jean cosmic force absorb karke power control karne mein struggle karti hai. Alien faction usko manipulate karna chahti hai aur tragedy ke baad team split hoti hai. Jean friends protect karne ke liye power use karti hai aur apni purani life se aage badhti dikhti hai.",
     "characters": [
       "Jean Grey",
@@ -3138,9 +3145,9 @@ window.CATALOG = [
     "mark": "D",
     "requires": [],
     "intro": "A failed experiment gives Wade Wilson healing powers and a score to settle.",
-    "quick_en": "Wade Wilson is a mercenary who falls in love with Vanessa but receives a terminal cancer diagnosis. Wade undergoes an experiment seeking a cure for cancer, gains healing powers and is disfigured. He becomes Deadpool to hunt Ajax, who caused his suffering, and rescue Vanessa. His irreverent approach makes him a distinct antihero in the Fox universe. The treatment activates Wade's healing ability but leaves him severely scarred.",
+    "quick_en": "Mercenary Wade Wilson falls in love with Vanessa but receives a terminal cancer diagnosis. He accepts an experimental treatment that activates healing powers and leaves him severely scarred. Ajax, responsible for his suffering, becomes Wade's target. Wade adopts the Deadpool identity, rescues Vanessa and defeats Ajax. His irreverent style makes him a different kind of antihero in the Fox universe.",
     "full_en": "Wade undergoes an experiment seeking a cure for cancer, gains healing powers and is disfigured. He becomes Deadpool to hunt Ajax, who caused his suffering, and rescue Vanessa. His irreverent approach makes him a distinct antihero in the Fox universe.",
-    "quick_hi": "Mercenary Wade Wilson Vanessa se pyaar karta hai par terminal cancer diagnosis milta hai. Cancer cure ke liye Wade experiment karwata hai, healing powers milti hain par face disfigure hota hai. Deadpool bankar Ajax ko dhoondhta hai aur Vanessa ko rescue karta hai. Uska irreverent style Fox universe mein distinct antihero establish karta hai. Treatment Wade ki healing activate karta hai par body scarred ho jati hai.",
+    "quick_hi": "Mercenary Wade Wilson Vanessa se pyaar karta hai par terminal cancer diagnose hota hai. Experimental treatment accept karne par healing powers milti hain aur body severely scarred ho jaati hai. Uski suffering ke responsible Ajax ko Wade hunt karta hai. Deadpool identity apna kar Vanessa rescue karta hai aur Ajax ko defeat karta hai. Fox universe mein woh unusual antihero ban jaata hai.",
     "full_hi": "Cancer cure ke liye Wade experiment karwata hai, healing powers milti hain par face disfigure hota hai. Deadpool bankar Ajax ko dhoondhta hai aur Vanessa ko rescue karta hai. Uska irreverent style Fox universe mein distinct antihero establish karta hai.",
     "characters": [
       "Wade Wilson",
@@ -3180,9 +3187,9 @@ window.CATALOG = [
       "dofp"
     ],
     "intro": "An aging Wolverine protects a young mutant on a final journey.",
-    "quick_en": "In a bleak future, an aging Logan has weakened healing and cares for a severely ill Charles Xavier. An aging Logan cares for a frail Xavier in a world with few surviving mutants. He protects Laura, a young mutant created from his DNA, and helps children reach safety. Logan dies protecting them, and Laura honors him as family. A young girl named Laura, created from Logan's genetic material, comes into their lives and needs protection.",
+    "quick_en": "In a bleak future with few surviving mutants, aging Logan cares for a sick Charles Xavier while his own healing weakens. Laura, a child created from Logan's DNA, needs protection from the people who engineered her. Logan and Xavier try to get her to safety, but Xavier is killed. Logan gives his life protecting Laura and other children. Laura honors him as her father.",
     "full_en": "An aging Logan cares for a frail Xavier in a world with few surviving mutants. He protects Laura, a young mutant created from his DNA, and helps children reach safety. Logan dies protecting them, and Laura honors him as family.",
-    "quick_hi": "Ek bleak future mein aging Logan ki healing weak ho gayi hai aur woh ill Charles Xavier ka care karta hai. Aging Logan weak Xavier ki care karta hai, jahan bahut kam mutants bache hain. Woh apne DNA se bani young mutant Laura ko protect karke children ko safety tak pahunchata hai. Logan unhe bachate hue mar jata hai; Laura usko family ki tarah honor karti hai. Logan ke genetic material se bani Laura unki life mein aati hai aur protection chahti hai.",
+    "quick_hi": "Bleak future mein bahut kam mutants bache hain aur aging Logan weak healing ke saath sick Charles Xavier ka dhyaan rakhta hai. Logan ke DNA se bani Laura ko use create karne wale logon se bachana hai. Logan aur Xavier use safety tak le jaana chahte hain, lekin Xavier mar jaata hai. Logan Laura aur baaki children ko protect karte hue sacrifice karta hai. Laura use father ke roop mein honor karti hai.",
     "full_hi": "Aging Logan weak Xavier ki care karta hai, jahan bahut kam mutants bache hain. Woh apne DNA se bani young mutant Laura ko protect karke children ko safety tak pahunchata hai. Logan unhe bachate hue mar jata hai; Laura usko family ki tarah honor karti hai.",
     "characters": [
       "Logan",
@@ -3220,9 +3227,9 @@ window.CATALOG = [
       "deadpool"
     ],
     "intro": "Wade tries to save a young mutant from a time-traveling soldier.",
-    "quick_en": "After Vanessa is killed, Wade struggles with grief and briefly joins the X-Men. After a personal tragedy, Wade tries to protect a young mutant named Russell from time traveler Cable. He forms a team and eventually persuades Russell not to become a killer. Cable uses time travel to save Wade, and Wade later uses the device himself. Cable wants to stop Russell before his future crimes occur.",
+    "quick_en": "After Vanessa is killed, Wade struggles with grief and joins the X-Men briefly. He meets Russell, a young mutant hunted by time traveler Cable, who wants to prevent Russell's future crimes. Wade forms an ill-fated team and eventually reaches Russell by sacrificing himself. Cable uses time travel to save Wade. Wade later uses the device to change several events, including Vanessa's death.",
     "full_en": "After a personal tragedy, Wade tries to protect a young mutant named Russell from time traveler Cable. He forms a team and eventually persuades Russell not to become a killer. Cable uses time travel to save Wade, and Wade later uses the device himself.",
-    "quick_hi": "Vanessa ki death ke baad Wade grief mein hai aur briefly X-Men join karta hai. Personal tragedy ke baad Wade young mutant Russell ko time traveler Cable se protect karta hai. Team banakar Russell ko killer banne se rokta hai. Cable time travel se Wade ko save karta hai aur baad mein Wade device khud use karta hai. Wade protect karne ke liye X-Force banata hai, par first mission disaster hota hai.",
+    "quick_hi": "Vanessa ki death ke baad Wade grief se struggle karta hai aur briefly X-Men join karta hai. Woh Russell naam ke young mutant se milta hai jise time traveler Cable future crimes rokne ke liye hunt karta hai. Wade team banata hai aur end mein khud sacrifice karke Russell ko samjhata hai. Cable time travel se Wade ko bachata hai. Wade device use karke Vanessa ki death samet kuch events change karta hai.",
     "full_hi": "Personal tragedy ke baad Wade young mutant Russell ko time traveler Cable se protect karta hai. Team banakar Russell ko killer banne se rokta hai. Cable time travel se Wade ko save karta hai aur baad mein Wade device khud use karta hai.",
     "characters": [
       "Wade Wilson",
@@ -3259,9 +3266,9 @@ window.CATALOG = [
     "mark": "NM",
     "requires": [],
     "intro": "Young mutants trapped in a facility must confront their deepest fears.",
-    "quick_en": "Dani Moonstar wakes in an isolated facility with other young mutants who are told they must learn to control their abilities. Five young mutants are held in a facility where their fears become dangerous manifestations. Dani learns that her power is causing the visions. The group confronts the facility's hidden agenda and escapes together. The group experiences frightening events connected to their pasts.",
+    "quick_en": "Dani Moonstar wakes in an isolated facility where young mutants are told to learn control of their abilities. Frightening manifestations of their pasts begin attacking them. Dani discovers her own power gives those fears physical form, and the group learns the facility is hiding its real purpose. They confront the threat together and escape, beginning a life outside the institution.",
     "full_en": "Five young mutants are held in a facility where their fears become dangerous manifestations. Dani learns that her power is causing the visions. The group confronts the facility's hidden agenda and escapes together.",
-    "quick_hi": "Dani Moonstar isolated facility mein jaagti hai jahan young mutants ko apni abilities control karne ko bola jaata hai. Paanch young mutants facility mein held hain jahan unke fears dangerous manifestations ban jate hain. Dani ko pata chalta hai ki visions uski power se aa rahe hain. Group hidden agenda confront karke saath escape karta hai. Group apne past se connected scary events face karta hai.",
+    "quick_hi": "Dani Moonstar isolated facility mein jagti hai jahan young mutants ko powers control karna sikhane ka claim hai. Unke past ke frightening visions physical attacks banne lagte hain. Dani discover karti hai ki uski power fears ko real form de rahi hai, aur group facility ka hidden purpose samajhta hai. Woh milkar threat confront karte hain aur escape kar jaate hain.",
     "full_hi": "Paanch young mutants facility mein held hain jahan unke fears dangerous manifestations ban jate hain. Dani ko pata chalta hai ki visions uski power se aa rahe hain. Group hidden agenda confront karke saath escape karta hai.",
     "characters": [
       "Dani Moonstar",
@@ -3309,7 +3316,8 @@ window.CATALOG = [
       "Wade Wilson",
       "Wolverine",
       "Cassandra Nova",
-      "Paradox"
+      "Paradox",
+      "Gambit"
     ],
     "remember": [
       "The pair prevent the destruction of Wade's timeline and return to his world.",
@@ -3340,9 +3348,9 @@ window.CATALOG = [
     "mark": "XM9",
     "requires": [],
     "intro": "The animated X-Men face new leadership, rising tensions and a Sentinel threat.",
-    "quick_en": "After Xavier's apparent departure, the X-Men face a new situation when Magneto takes leadership. The animated X-Men confront a changing world after Xavier's apparent absence. Magneto leads the team for a time, and the destruction of Genosha deepens mutant-human tensions. The team faces Bastion's Sentinel plan, with the finale scattering members across time. The team attempts to protect mutants while dealing with distrust, internal conflict and changing public opinion.",
+    "quick_en": "In this animated continuity, Xavier's apparent absence leaves Magneto leading the X-Men. The destruction of Genosha intensifies tensions between mutants and humans. Bastion attempts to weaponize the fear of mutants through advanced Sentinels. The team confronts his plan and a catastrophic asteroid crisis, but members are scattered through time in the finale. This is not the history of the live-action Fox team.",
     "full_en": "The animated X-Men confront a changing world after Xavier's apparent absence. Magneto leads the team for a time, and the destruction of Genosha deepens mutant-human tensions. The team faces Bastion's Sentinel plan, with the finale scattering members across time.",
-    "quick_hi": "Xavier ki apparent departure ke baad Magneto leadership leta hai. Xavier ki absence ke baad animated X-Men changing world face karte hain. Magneto kuch time team lead karta hai aur Genosha destruction mutant-human tensions badhata hai. Team Bastion ke Sentinel plan se ladti hai; finale members ko time mein scatter karta hai. Team mutants protect karne ki koshish karti hai, par distrust, internal conflicts aur badalti public opinion face karti hai.",
+    "quick_hi": "Is animated continuity mein Xavier ki apparent absence ke baad Magneto X-Men lead karta hai. Genosha ki destruction mutant-human tension badha deti hai. Bastion mutant fear ko advanced Sentinels se weaponize karta hai. Team uske plan aur asteroid crisis ka saamna karti hai, lekin finale mein members alag time periods mein scatter ho jaate hain. Ye live-action Fox team ki history nahi hai.",
     "full_hi": "Xavier ki absence ke baad animated X-Men changing world face karte hain. Magneto kuch time team lead karta hai aur Genosha destruction mutant-human tensions badhata hai. Team Bastion ke Sentinel plan se ladti hai; finale members ko time mein scatter karta hai.",
     "characters": [
       "Cyclops",
@@ -3382,9 +3390,9 @@ window.CATALOG = [
       "wandavision"
     ],
     "intro": "Agatha joins a coven on a mysterious road with a teenager hiding his identity.",
-    "quick_en": "Agatha Harkness remains trapped under Wanda's spell in Westview until a mysterious teenager helps release her. Agatha escapes Wanda's spell and joins a coven on the Witches' Road. A mysterious teenager is revealed as Billy Maximoff, whose powers created the road itself. Agatha dies protecting Billy and returns as a ghost; together they set out to find Tommy. The coven faces trials tied to its members' histories.",
+    "quick_en": "Agatha remains trapped under Wanda's spell until a mysterious teen releases her. They gather a coven and undertake the Witches' Road, where trials expose their fears and histories. The teenager is revealed as Billy Maximoff, whose magic created the Road. Agatha sacrifices herself to protect Billy and returns as a ghost. They set out to find his brother Tommy.",
     "full_en": "Agatha escapes Wanda's spell and joins a coven on the Witches' Road. A mysterious teenager is revealed as Billy Maximoff, whose powers created the road itself. Agatha dies protecting Billy and returns as a ghost; together they set out to find Tommy.",
-    "quick_hi": "Agatha Harkness Westview mein Wanda ke spell mein trapped hai jab tak mysterious teenager use free nahi karta. Agatha Wanda ke spell se free hokar coven ke saath Witches' Road par jati hai. Mysterious teenager Billy Maximoff nikalta hai aur road uski powers se bani thi. Agatha Billy ko bachakar mar jati hai aur ghost ban kar wapas aati hai; dono Tommy ko dhoondhne nikalte hain. Coven members ke histories se linked trials face karta hai.",
+    "quick_hi": "Agatha Wanda ke spell mein phansi hai jab tak mysterious teenager use release nahi karta. Dono coven gather karke Witches' Road par jaate hain, jahan trials fears aur histories expose karte hain. Teenager Billy Maximoff hai, jiski magic ne Road banayi thi. Agatha Billy ko protect karne sacrifice karti hai aur ghost ban kar lautti hai. Dono Tommy ko dhoondhne nikalte hain.",
     "full_hi": "Agatha Wanda ke spell se free hokar coven ke saath Witches' Road par jati hai. Mysterious teenager Billy Maximoff nikalta hai aur road uski powers se bani thi. Agatha Billy ko bachakar mar jati hai aur ghost ban kar wapas aati hai; dono Tommy ko dhoondhne nikalte hain.",
     "characters": [
       "Agatha Harkness",
@@ -3423,9 +3431,9 @@ window.CATALOG = [
       "venom-2"
     ],
     "intro": "Eddie and Venom go on the run as a cosmic threat closes in.",
-    "quick_en": "Eddie and Venom are fugitives trying to stay together. Eddie and Venom are hunted by forces seeking a key connected to Knull's imprisonment. They try to survive together while encountering other symbiotes. Venom sacrifices himself to stop the immediate threat, leaving Eddie to continue alone. Creatures hunting the key and human efforts to contain symbiotes force the pair into escalating danger.",
+    "quick_en": "Eddie and Venom are fugitives when creatures hunting a key connected to Knull's imprisonment pursue them. Human forces also try to capture the symbiotes, forcing the pair into escalating danger. They encounter other symbiotes and fight to keep the key away from Knull. Venom sacrifices himself to stop the immediate threat, leaving Eddie alone. Knull remains a separate-universe threat.",
     "full_en": "Eddie and Venom are hunted by forces seeking a key connected to Knull's imprisonment. They try to survive together while encountering other symbiotes. Venom sacrifices himself to stop the immediate threat, leaving Eddie to continue alone.",
-    "quick_hi": "Eddie aur Venom fugitives hain aur saath rehna chahte hain. Eddie aur Venom ko Knull ki imprisonment se connected key ke liye hunt kiya jata hai. Dono survive karte hue other symbiotes se milte hain. Venom immediate threat rokne ke liye sacrifice karta hai aur Eddie akela aage badhta hai. Key hunt karne wale creatures aur symbiotes contain karne ki human efforts dono ko danger mein daalte hain.",
+    "quick_hi": "Eddie aur Venom fugitives hain jab Knull ki imprisonment se connected key hunt karne wale creatures unke peeche aate hain. Human forces bhi symbiotes capture karna chahti hain, isliye danger badhta hai. Dono dusre symbiotes se milkar key ko Knull se door rakhne ladte hain. Venom immediate threat rokne sacrifice karta hai aur Eddie akela reh jaata hai. Knull separate-universe threat hai.",
     "full_hi": "Eddie aur Venom ko Knull ki imprisonment se connected key ke liye hunt kiya jata hai. Dono survive karte hue other symbiotes se milte hain. Venom immediate threat rokne ke liye sacrifice karta hai aur Eddie akela aage badhta hai.",
     "characters": [
       "Eddie Brock",
@@ -3540,9 +3548,9 @@ window.CATALOG = [
       "eternals"
     ],
     "intro": "Sam Wilson investigates a conspiracy at the highest levels of government.",
-    "quick_en": "President Thaddeus Ross wants an international agreement around adamantium discovered in the remains of a Celestial. Sam Wilson investigates an international conspiracy involving President Ross and a rare resource discovered on the Celestial island. Samuel Sterns manipulates events and exposes Ross's transformation into Red Hulk. Sam stops him and asserts his own identity as Captain America, with Joaquin Torres as the new Falcon. Sam is pulled into a crisis when Isaiah Bradley attacks the President under mysterious circumstances.",
+    "quick_en": "President Thaddeus Ross seeks a treaty over adamantium found on the Celestial island. When Isaiah Bradley attacks him under mysterious circumstances, Captain America Sam Wilson investigates. Samuel Sterns manipulates the crisis to expose Ross's transformation into Red Hulk. Sam stops Ross and prevents further escalation, relying on his own judgment rather than super-soldier powers. Joaquin Torres continues as the new Falcon.",
     "full_en": "Sam Wilson investigates an international conspiracy involving President Ross and a rare resource discovered on the Celestial island. Samuel Sterns manipulates events and exposes Ross's transformation into Red Hulk. Sam stops him and asserts his own identity as Captain America, with Joaquin Torres as the new Falcon.",
-    "quick_hi": "President Ross Celestial ke remains mein mile adamantium par international agreement chahta hai. Sam Wilson President Ross aur Celestial island ke rare resource se judi conspiracy investigate karta hai. Samuel Sterns events manipulate karta hai aur Ross Red Hulk ban jata hai. Sam usko rokta hai aur Captain America ke apne role ko establish karta hai; Joaquin Torres new Falcon hai. Isaiah Bradley mysterious circumstances mein President par attack karta hai aur Sam crisis mein phans jata hai.",
+    "quick_hi": "President Thaddeus Ross Celestial island par mile adamantium ke liye treaty chahta hai. Isaiah Bradley mysterious circumstances mein attack karta hai, toh Captain America Sam Wilson investigation shuru karta hai. Samuel Sterns crisis manipulate karke Ross ka Red Hulk transformation expose karta hai. Sam apne judgment se Ross ko rokta hai aur situation sambhalta hai. Joaquin Torres naya Falcon bankar saath deta hai.",
     "full_hi": "Sam Wilson President Ross aur Celestial island ke rare resource se judi conspiracy investigate karta hai. Samuel Sterns events manipulate karta hai aur Ross Red Hulk ban jata hai. Sam usko rokta hai aur Captain America ke apne role ko establish karta hai; Joaquin Torres new Falcon hai.",
     "characters": [
       "Sam Wilson",
@@ -3625,16 +3633,18 @@ window.CATALOG = [
       "antman-2"
     ],
     "intro": "Discarded operatives discover a shared purpose in the face of an overwhelming threat.",
-    "quick_en": "Yelena Belova and several operatives are sent into a trap connected to Valentina Allegra de Fontaine. Valentina attempts to eliminate operatives who could expose her experiments, but the survivors work together. Bob's Sentry powers unleash the Void, which traps people in their darkest memories. Yelena and the team reach Bob through empathy instead of force. Valentina publicly rebrands them as the New Avengers.",
+    "quick_en": "Valentina sends Yelena and other operatives into a trap to hide her experiments. They survive and encounter Bob, whose Sentry powers unleash the Void and trap people in painful memories. Rather than overpower Bob, the team reaches him with empathy and stops the crisis. Valentina announces them as the New Avengers. Later, they detect an incoming spacecraft marked with the Fantastic Four's emblem.",
     "full_en": "Valentina attempts to eliminate operatives who could expose her experiments, but the survivors work together. Bob's Sentry powers unleash the Void, which traps people in their darkest memories. Yelena and the team reach Bob through empathy instead of force. Valentina publicly rebrands them as the New Avengers.",
-    "quick_hi": "Yelena Belova aur kuch operatives Valentina ke ek trap mein phans jaate hain. Valentina apne experiments expose kar sakne wale operatives ko eliminate karna chahti hai, par survivors saath aa jate hain. Bob ki Sentry powers Void unleash karti hain, jo logon ko dark memories mein trap karta hai. Yelena aur team force ki jagah empathy se Bob tak pahunchte hain. Valentina unhe New Avengers naam deti hai.",
+    "quick_hi": "Valentina experiments chhupane ke liye Yelena aur dusre operatives ko trap mein bhejti hai. Woh survive karke Bob se milte hain, jiski Sentry powers Void unleash karti hain aur log painful memories mein phans jaate hain. Team Bob ko force se nahi, empathy se samjha kar crisis rokti hai. Valentina unhe New Avengers announce karti hai. Baad mein Fantastic Four ke emblem wala spacecraft detect hota hai.",
     "full_hi": "Valentina apne experiments expose kar sakne wale operatives ko eliminate karna chahti hai, par survivors saath aa jate hain. Bob ki Sentry powers Void unleash karti hain, jo logon ko dark memories mein trap karta hai. Yelena aur team force ki jagah empathy se Bob tak pahunchte hain. Valentina unhe New Avengers naam deti hai.",
     "characters": [
       "Yelena Belova",
       "Bucky Barnes",
       "John Walker",
       "Bob",
-      "Valentina"
+      "Valentina",
+      "Red Guardian",
+      "Ghost"
     ],
     "remember": [
       "Yelena and the team reach Bob through empathy instead of force.",
@@ -3667,9 +3677,9 @@ window.CATALOG = [
       "wakanda"
     ],
     "intro": "Riri's ambitious armor project brings her into conflict with dangerous magic.",
-    "quick_en": "Money and resources become a problem, and she takes work with Parker Robbins's crew to fund her plans. Riri returns to Chicago and builds advanced armor while joining Parker Robbins's criminal crew to fund her ambitions. Parker's magical hood introduces a dangerous supernatural element. Riri confronts him but makes a troubling bargain with Mephisto, intertwining her technology with magic. Parker's supernatural hood reveals dangers that Riri's engineering alone cannot explain.",
+    "quick_en": "Riri Williams returns to Chicago with ambitions to build better armor but insufficient resources. She joins Parker Robbins's crew to fund her work. Parker's supernatural hood introduces magic that Riri's technology cannot easily understand. She confronts him as the cost of their choices rises. A bargain with Mephisto leaves her future uncertain and links her engineering to supernatural consequences.",
     "full_en": "Riri returns to Chicago and builds advanced armor while joining Parker Robbins's criminal crew to fund her ambitions. Parker's magical hood introduces a dangerous supernatural element. Riri confronts him but makes a troubling bargain with Mephisto, intertwining her technology with magic.",
-    "quick_hi": "Money aur resources ki problem ki wajah se Parker Robbins ki crew ke saath kaam karti hai. Riri Chicago lautkar advanced armor banati hai aur ambitions fund karne ke liye Parker Robbins ki crew join karti hai. Parker ka magical hood supernatural danger laata hai. Riri uska saamna karti hai par Mephisto ke saath risky deal kar leti hai, tech aur magic connect hote hain. Natalie par modeled AI aur uski choices ambition aur loss ke questions laati hain.",
+    "quick_hi": "Riri Williams Chicago lauti hai aur better armor banana chahti hai, par resources kam hain. Funding ke liye Parker Robbins ki crew join karti hai. Parker ka supernatural hood aisi magic introduce karta hai jo Riri ki technology easily explain nahi kar paati. Choices ki cost badhne par woh Parker ka saamna karti hai. Mephisto ke saath bargain uska future uncertain chhodta hai.",
     "full_hi": "Riri Chicago lautkar advanced armor banati hai aur ambitions fund karne ke liye Parker Robbins ki crew join karti hai. Parker ka magical hood supernatural danger laata hai. Riri uska saamna karti hai par Mephisto ke saath risky deal kar leti hai, tech aur magic connect hote hain.",
     "characters": [
       "Riri Williams",
@@ -3706,9 +3716,9 @@ window.CATALOG = [
     "mark": "FFF",
     "requires": [],
     "intro": "Marvel's First Family faces a planet-sized threat on a retro-futuristic Earth.",
-    "quick_en": "On a retro-futuristic alternate Earth, Reed, Sue, Johnny and Ben are already celebrated as the Fantastic Four. The Silver Surfer announces the arrival of Galactus, who demands Reed and Sue's newborn son Franklin in exchange for sparing Earth. The family refuses and works with humanity to stop him, and the Silver Surfer turns against her master. Sue falls during the battle but Franklin revives her. A later scene shows a cloaked visitor near Franklin, setting up future stories.",
+    "quick_en": "On a retro-futuristic Earth, the Fantastic Four are already famous heroes when the Silver Surfer announces Galactus's approach. Galactus demands Reed and Sue's unborn child in exchange for sparing the planet; the family refuses. Franklin is born, and the team works with humanity to repel Galactus as the Surfer turns against him. Franklin revives Sue after the battle. Years later, a cloaked Doctor Doom is seen beside Franklin.",
     "full_en": "In a retro-futuristic alternate Earth, Galactus demands Reed and Sue's child Franklin in exchange for sparing the planet. The family refuses and works with humanity to stop him; the Silver Surfer turns against her master. Sue falls but Franklin revives her. A later scene shows a mysterious cloaked visitor near Franklin, setting up future stories.",
-    "quick_hi": "Retro-futuristic alternate Earth par Reed, Sue, Johnny aur Ben Fantastic Four ke roop mein famous hain. Silver Surfer Galactus ke aane ki warning deti hai, jo Earth ko chhodne ke badle Reed aur Sue ka newborn beta Franklin maangta hai. Family mana karti hai aur humanity ke saath Galactus ko rokne ka plan banati hai; Silver Surfer bhi apne master ke against ho jati hai. Battle mein Sue gir jaati hai par Franklin use revive karta hai. Baad ke scene mein Franklin ke paas ek cloaked visitor dikhta hai, jo future stories setup karta hai.",
+    "quick_hi": "Retro-futuristic Earth par Fantastic Four already famous heroes hain jab Silver Surfer Galactus ka arrival announce karti hai. Galactus planet ko chhodne ke badle Reed aur Sue ka unborn child chahta hai; family mana karti hai. Franklin born hota hai aur team humanity ke saath Galactus ko rokne ladti hai, jabki Surfer uske against jaati hai. Battle ke baad Franklin Sue ko revive karta hai. Saalon baad cloaked Doctor Doom Franklin ke paas dikhta hai.",
     "full_hi": "Retro-futuristic alternate Earth mein Galactus planet bachane ke badle Reed aur Sue ka beta Franklin maangta hai. Family mana karti hai aur humanity ke saath Galactus ko rokne ka plan banati hai; Silver Surfer bhi uske against ho jati hai. Sue gir jati hai par Franklin usko revive karta hai. Later scene mein Franklin ke paas mysterious cloaked visitor dikhta hai.",
     "characters": [
       "Reed Richards",
@@ -3716,7 +3726,8 @@ window.CATALOG = [
       "Johnny Storm",
       "Ben Grimm",
       "Franklin Richards",
-      "Galactus"
+      "Galactus",
+      "Silver Surfer"
     ],
     "remember": [
       "Sue falls but Franklin revives her.",
@@ -3826,9 +3837,9 @@ window.CATALOG = [
       "iron-man-3"
     ],
     "intro": "An aspiring actor with hidden powers pursues a role that could change his life.",
-    "quick_en": "Simon Williams wants to succeed as an actor while keeping his ionic powers private. Actor Simon Williams hides his ionic abilities while pursuing a superhero movie role. Trevor Slattery befriends him and takes the blame for an incident that could expose Simon's powers. Simon succeeds professionally but returns to rescue Trevor from custody, choosing friendship over career convenience. The opportunity to play a superhero on screen forces him to navigate the gap between his public image and his real abilities.",
+    "quick_en": "Simon Williams is an aspiring actor who hides his ionic abilities while pursuing a superhero movie role. He befriends Trevor Slattery, who eventually takes responsibility for an incident that could expose Simon. Simon achieves professional success, but his friend's detention forces him to decide what matters more. He returns to help Trevor, choosing loyalty over career convenience.",
     "full_en": "Actor Simon Williams hides his ionic abilities while pursuing a superhero movie role. Trevor Slattery befriends him and takes the blame for an incident that could expose Simon's powers. Simon succeeds professionally but returns to rescue Trevor from custody, choosing friendship over career convenience.",
-    "quick_hi": "Simon Williams actor banna chahta hai aur ionic powers private rakhna chahta hai. Actor Simon apni ionic powers chhupakar superhero movie role pursue karta hai. Trevor Slattery uska dost banta hai aur Simon ki powers expose kar sakne wale incident ka blame leta hai. Simon career mein successful hota hai par Trevor ko custody se rescue karne laut aata hai. Screen par superhero role ka chance public image aur real abilities ke gap ko face karwata hai.",
+    "quick_hi": "Aspiring actor Simon Williams superhero movie role pursue karte hue ionic abilities chhupata hai. Woh Trevor Slattery se dosti karta hai, jo baad mein Simon ko expose kar sakne wale incident ka blame le leta hai. Simon professionally successful hota hai, par Trevor ki custody use choice karne par majboor karti hai. Woh career convenience ke bajaye friendship choose karke Trevor ki help karne lautta hai.",
     "full_hi": "Actor Simon apni ionic powers chhupakar superhero movie role pursue karta hai. Trevor Slattery uska dost banta hai aur Simon ki powers expose kar sakne wale incident ka blame leta hai. Simon career mein successful hota hai par Trevor ko custody se rescue karne laut aata hai.",
     "characters": [
       "Simon Williams",
@@ -3865,9 +3876,9 @@ window.CATALOG = [
       "daredevil-ba-1"
     ],
     "intro": "Matt and his allies challenge Mayor Fisk's crackdown on vigilantes.",
-    "quick_en": "Mayor Fisk’s campaign against vigilantes puts Matt and his allies in conflict with the city’s institutions. The resistance challenges the mayor’s abuse of authority. Matt identifies himself as Daredevil during the court proceedings and exposes Fisk’s criminal conduct. The case against Karen collapses as the mayor’s political position unravels. Fisk loses his position, but Matt’s own actions catch up with him: he is arrested and imprisoned. Jessica Jones and Luke Cage also reconnect. Frank Castle does not appear in this season.",
+    "quick_en": "Mayor Fisk uses his anti-vigilante campaign to consolidate control, and Matt and his allies organize resistance. As the conflict reaches court, Matt reveals his Daredevil identity and exposes Fisk's criminal conduct. The case against Karen collapses and Fisk loses his political position. Matt, however, is arrested for his own actions. Jessica Jones and Luke Cage also reconnect during the season.",
     "full_en": "Mayor Fisk’s campaign against vigilantes puts Matt and his allies in conflict with the city’s institutions. The resistance challenges the mayor’s abuse of authority. Matt identifies himself as Daredevil during the court proceedings and exposes Fisk’s criminal conduct. The case against Karen collapses as the mayor’s political position unravels. Fisk loses his position, but Matt’s own actions catch up with him: he is arrested and imprisoned. Jessica Jones and Luke Cage also reconnect. Frank Castle does not appear in this season.",
-    "quick_hi": "Mayor Fisk vigilantes ke against crackdown karta hai. Matt aur uske allies city ke institutions aur Fisk ke power misuse ke khilaaf resist karte hain. Court mein Matt publicly reveal karta hai ki woh Daredevil hai aur Fisk ke crimes expose karta hai. Karen ke against case khatam hota hai aur Fisk ki power tootne lagti hai. Fisk ki position chali jati hai, lekin Matt ko bhi apne actions ka consequence face karna padta hai: woh arrest hokar jail jata hai. Jessica Jones aur Luke Cage reconnect karte hain. Frank Castle season mein nahi aata.",
+    "quick_hi": "Mayor Fisk anti-vigilante campaign se control consolidate karta hai aur Matt apne allies ke saath resistance organize karta hai. Conflict court tak pahunchta hai, jahan Matt Daredevil identity reveal karke Fisk ke crimes expose karta hai. Karen ke against case collapse hota hai aur Fisk position lose karta hai. Matt khud apne actions ke liye arrest hota hai. Season mein Jessica Jones aur Luke Cage bhi reconnect karte hain.",
     "full_hi": "Mayor Fisk vigilantes ke against crackdown karta hai. Matt aur uske allies city ke institutions aur Fisk ke power misuse ke khilaaf resist karte hain. Court mein Matt publicly reveal karta hai ki woh Daredevil hai aur Fisk ke crimes expose karta hai. Karen ke against case khatam hota hai aur Fisk ki power tootne lagti hai. Fisk ki position chali jati hai, lekin Matt ko bhi apne actions ka consequence face karna padta hai: woh arrest hokar jail jata hai. Jessica Jones aur Luke Cage reconnect karte hain. Frank Castle season mein nahi aata.",
     "characters": [
       "Matt Murdock",
@@ -3930,8 +3941,8 @@ window.CATALOG = [
     "phase": 6,
     "universe": "MCU",
     "type": "MOVIE",
-    "runtime": "Film",
-    "minutes": 0,
+    "runtime": "2h 25m",
+    "minutes": 145,
     "chapter": "Phase 6",
     "number": "97",
     "color": "6fba6f",
@@ -3948,7 +3959,8 @@ window.CATALOG = [
     "full_hi": "Attacker Jean Grey hai, ek telepath jo sister ke baare mein answers chahti hai. Situation badhne par Peter Bruce Banner aur Frank Castle se milta hai. Pehle woh Jean ki powers suppress karne mein help karta hai, par phir Damage Control ke wrongdoing ka pata chalta hai. Peter apne loss aur acceptance ki memory se Jean tak pahunchta hai. Use protect karte hue injured hota hai aur recover karta hai. MJ spell ki truth jaan leti hai, par feelings automatically restore nahi hoti. Ned ke familiar handshake se friendship wapas aane ka hope milta hai.",
     "characters": [
       "Peter Parker",
-      "Jean",
+      "Jean Grey",
+      "Bruce Banner",
       "Frank Castle",
       "MJ",
       "Ned"
@@ -3963,7 +3975,7 @@ window.CATALOG = [
     ],
     "review": "draft",
     "official": false,
-    "essential": false,
+    "essential": true,
     "reading": 1,
     "sort": 96
   },
@@ -4025,9 +4037,9 @@ window.CATALOG = [
       "ultron"
     ],
     "intro": "Vision searches for identity and his family while facing familiar artificial intelligences.",
-    "quick_en": "The reconstructed Vision searches for an identity beyond his recovered memories and encounters Tommy. Virgil Horton, Jocasta and a dangerous nanobot swarm become part of the conflict. After Jocasta's apparent death, Ultron turns against humanity. Vision draws Ultron into a simulated world that drains both of their power, and Ultron chooses to shut down the swarm. Billy and Tommy help restore their father, while Ultron survives separately.",
+    "quick_en": "White Vision searches for a life beyond his recovered memories and reconnects with Tommy. Virgil Horton, Jocasta and Ultron become entangled in a nanobot crisis. Vision reaches Ultron inside a simulation, persuading him to end the attack, then collapses as his power drains. Billy joins Tommy to revive their father. The finale's credits suggest Wanda has survived and Doom seeks her power; his wider plan remains unknown.",
     "full_en": "The conflict involves Virgil Horton, Jocasta and a dangerous swarm of nanobots. Ultron regains a physical presence and turns against humanity following Jocasta's apparent death. Vision realizes that simply fighting Ultron is not enough to stop the threat. Vision draws Ultron into a simulated world that drains both of their power, forcing a choice. Ultron shuts down the swarm. Tommy and Billy help restore Vision, finally bringing the father and sons together. Ultron survives separately, leaving his future uncertain.",
-    "quick_hi": "Reconstructed Vision recovered memories se aage apni identity samajhta hai aur Tommy se milta hai. Virgil Horton, Jocasta aur dangerous nanobot swarm conflict ka part ban jaate hain. Jocasta ki apparent death ke baad Ultron humanity ke against ho jata hai. Vision use simulated world mein laata hai jahan dono ki power drain hoti hai aur Ultron swarm shut down karne ka decision leta hai. Billy aur Tommy apne father ko restore karte hain, jabki Ultron separately survive karta hai.",
+    "quick_hi": "White Vision recovered memories ke aage apni identity dhoondhta hai aur Tommy se reconnect karta hai. Virgil Horton, Jocasta aur Ultron nanobot crisis mein involved ho jaate hain. Vision simulation ke andar Ultron ko attack rokne ke liye samjhata hai, phir power drain hone se collapse karta hai. Billy aur Tommy milkar father ko revive karte hain. Credits Wanda ke survive karne aur Doom ke uski power chahne ka hint dete hain; larger plan unknown hai.",
     "full_hi": "Conflict Virgil Horton, Jocasta aur dangerous nanobot swarm se linked hai. Jocasta ki apparent death ke baad Ultron physical form paakar humanity ke against ho jata hai. Vision samajhta hai ki sirf fight se threat nahi rukega. Vision Ultron ko simulated world mein laata hai jo dono ki power drain karta hai. Ultron ko choice leni padti hai aur woh swarm shut down karta hai. Tommy aur Billy Vision ko restore karte hain aur father-sons reunite hote hain. Ultron separately survive karta hai, future uncertain hai.",
     "characters": [
       "Vision",

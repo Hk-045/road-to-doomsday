@@ -10,6 +10,10 @@ window.EXPANDED = {
         "Scott Lang returns from the Quantum Realm and suggests that its strange relationship with time might help them retrieve the Stones from the past. The Avengers reunite and divide into teams. Their mission is not to rewrite their own history, but to collect the Stones from earlier points in time and bring them back to the present. Natasha sacrifices herself on Vormir so Clint can obtain the Soul Stone."
       ],
       [
+        "The time heist changes more than expected",
+        "The New York team revisits the 2012 invasion, but its attempt to retrieve the Space Stone fails when Loki escapes. Tony and Steve make another trip to a military facility in 1970. Thor visits Asgard and speaks with his mother, while Rocket obtains the Reality Stone. Nebula’s connection to her earlier self alerts the past Thanos to the mission. This complication turns a plan to repair the present into a confrontation with an enemy who has not yet carried out the Snap."
+      ],
+      [
         "The ending",
         "Bruce uses the collected Stones to restore the people who vanished. A past version of Thanos then arrives with his army. The restored heroes join the battle, and Tony takes the Stones and uses them to defeat Thanos, sacrificing his own life. Steve returns the Stones and chooses to live with Peggy in the past; as an old man, he gives his shield to Sam Wilson."
       ],
@@ -26,6 +30,10 @@ window.EXPANDED = {
       [
         "Ek aakhri chance",
         "Scott Lang Quantum Realm se wapas aata hai. Use lagta hai ki time ke ajeeb rules ki wajah se past se Stones laana possible hai. Avengers dobara assemble hote hain. Unka goal apna past badalna nahi, balki purane time points se Stones present mein laana hai. Vormir par Natasha khud ko sacrifice karti hai, jisse Clint Soul Stone le paata hai."
+      ],
+      [
+        "Time heist ke side effects",
+        "New York team 2012 invasion ke time jaati hai, par Space Stone retrieve karne ka plan fail hota hai jab Loki escape karta hai. Tony aur Steve 1970 ki military facility jaate hain. Thor Asgard mein maa se milta hai aur Rocket Reality Stone leta hai. Nebula ka earlier self se connection past Thanos ko mission ke baare mein alert karta hai. Ab present repair karne ka plan aise enemy se fight ban jaata hai jisne abhi Snap kiya hi nahi."
       ],
       [
         "Ending samjho",
@@ -48,6 +56,10 @@ window.EXPANDED = {
         "Outside the barrier, S.W.O.R.D. investigates the strange phenomenon. Monica Rambeau enters the town and eventually develops powers after passing through the barrier repeatedly. Inside, Vision starts noticing contradictions and questioning Wanda. Their neighbor Agnes turns out to be Agatha Harkness, a witch who wants to understand and take Wanda’s unusual magic."
       ],
       [
+        "Two Visions and Wanda’s memories",
+        "Agatha forces Wanda to revisit the losses that shaped her life, from her childhood to the death of Pietro and Vision. Wanda’s power did not simply come from the Mind Stone; the encounter with it amplified abilities she already possessed. Outside Westview, S.W.O.R.D. activates the reconstructed white Vision and sends him into the Hex. His confrontation with the created Vision becomes a question of identity rather than only a fight: memories, physical continuity and personal experience do not necessarily point to the same person."
+      ],
+      [
         "The ending",
         "Agatha reveals that Wanda is the Scarlet Witch, capable of chaos magic. Wanda defeats her and chooses to dismantle the Hex, freeing the residents even though it means saying goodbye to her created Vision and children. A rebuilt white Vision survives after recovering memories during a confrontation with the Hex Vision. Wanda later studies the Darkhold, a dangerous book of magic."
       ],
@@ -64,6 +76,10 @@ window.EXPANDED = {
       [
         "Sach saamne aata hai",
         "Barrier ke bahar S.W.O.R.D. investigate karti hai. Monica Rambeau baar-baar barrier cross karne ke baad powers develop karti hai. Andar Vision ko weird cheezein notice hoti hain aur woh Wanda se sawaal karta hai. Neighbor Agnes asal mein Agatha Harkness hai, ek witch jo Wanda ki powerful magic ko samajhna aur lena chahti hai."
+      ],
+      [
+        "Do Vision aur Wanda ki memories",
+        "Agatha Wanda ko childhood, Pietro aur Vision ki death jaise losses revisit karwati hai. Wanda ki powers sirf Mind Stone se nahi aayi; Stone ne uski existing abilities amplify ki. Westview ke bahar S.W.O.R.D. reconstructed White Vision ko activate karke Hex mein bhejti hai. Created Vision se confrontation sirf fight nahi, identity ka sawaal ban jaata hai: memories, physical body aur personal experience zaroori nahi ki ek hi person ko define karein."
       ],
       [
         "Ending samjho",
@@ -86,6 +102,10 @@ window.EXPANDED = {
         "Agent Mobius recruits Loki to investigate a dangerous variant of himself. The variant is Sylvie, who has spent years escaping the TVA. Their encounters lead them to question whether the organization really protects free will or simply removes people and realities it does not approve of. They discover that the TVA employees are themselves variants whose memories were taken."
       ],
       [
+        "The Void and the truth behind pruning",
+        "Being pruned does not simply erase Loki from existence: he arrives in the Void, a wasteland containing objects and variants discarded by the TVA. He encounters other Lokis and discovers the creature Alioth guarding the way beyond it. Sylvie joins him, and together they enchant Alioth. Their journey turns the mystery of who created the TVA into a personal choice about whether anyone should control the lives of countless realities."
+      ],
+      [
         "The ending",
         "Loki and Sylvie reach the Citadel at the End of Time, where He Who Remains explains that he built the TVA after a war between his variants. He offers them a choice: take his place or risk the return of his dangerous counterparts. Loki wants time to consider the consequences. Sylvie sends him away and kills He Who Remains. The timeline begins branching rapidly. Loki returns to a TVA where Mobius does not recognize him."
       ],
@@ -102,6 +122,10 @@ window.EXPANDED = {
       [
         "Nayi mission",
         "Mobius naam ka agent Loki ko uske ek dangerous variant ko track karne ke liye recruit karta hai. Ye variant Sylvie hai, jo saalon se TVA se bach rahi hai. Dono ko doubt hone lagta hai ki TVA free will protect karti hai ya sirf un logon aur realities ko remove karti hai jo uske rules follow nahi karte. Pata chalta hai ki TVA employees bhi variants hain, jinki memories hata di gayi thi."
+      ],
+      [
+        "Void aur pruning ki sachchai",
+        "Prune hone se Loki simply erase nahi hota: woh Void mein pahunchta hai jahan discarded objects aur variants hain. Dusre Lokis se milkar woh Alioth naam ke creature ko discover karta hai. Sylvie uske saath milkar Alioth ko enchant karti hai. Ab TVA ko kisne banaya wala mystery ek personal choice ban jaata hai: kya kisi ek ko countless realities ki lives control karni chahiye?"
       ],
       [
         "Ending samjho",
@@ -124,6 +148,10 @@ window.EXPANDED = {
         "Loki and the team seek Victor Timely, a variant of He Who Remains, to help improve the Loom. Their attempts fail: the Loom is overwhelmed, and the people and realities around Loki begin to unravel. Loki learns to control his time slipping and repeatedly returns to earlier moments, spending enormous amounts of time learning what is needed to save the system."
       ],
       [
+        "Why the old solution cannot work",
+        "The crisis is not just a broken machine. Loki learns that He Who Remains deliberately designed the Loom to preserve his chosen timeline at the cost of others. Repeating the same engineering solution cannot handle an unlimited number of branches. Loki can return to the moment when Sylvie made her choice, but killing her or restoring the TVA’s old system would sacrifice the freedom he has come to value. His final decision is about changing the rules, not finding a bigger repair tool."
+      ],
+      [
         "The ending",
         "Loki eventually understands that the Loom was designed as a failsafe for the Sacred Timeline, and that simply increasing its capacity cannot solve an infinitely branching multiverse. He refuses to accept a choice that requires sacrificing everyone else’s freedom. He destroys the Loom, gathers the dying branches, and uses his power to sustain them. He takes a solitary position at the center of a living tree-like structure of timelines. The TVA changes its mission and monitors dangerous variants."
       ],
@@ -140,6 +168,10 @@ window.EXPANDED = {
       [
         "System fix karne ki koshish",
         "Loki aur team Victor Timely ko dhoondhte hain, jo He Who Remains ka variant hai. Plan hai Loom ki capacity improve karna. Lekin attempts fail hote hain aur Loki ke aas-paas realities aur log unravel hone lagte hain. Loki time slipping control karna seekhta hai aur repeatedly past moments par jaakar bahut time spend karta hai, taaki solution samajh sake."
+      ],
+      [
+        "Purana solution kyun fail hota hai",
+        "Crisis sirf broken machine nahi hai. Loki samajhta hai ki He Who Remains ne Loom ko apni chosen timeline preserve karne ke liye banaya tha, chahe baaki branches destroy ho jaayen. Unlimited branches ko wahi engineering solution handle nahi kar sakta. Loki Sylvie ki choice wale moment par laut sakta hai, par use maarna ya purana system restore karna freedom sacrifice karega. Final decision rules change karne ka hai, sirf machine repair karne ka nahi."
       ],
       [
         "Ending samjho",
@@ -162,6 +194,10 @@ window.EXPANDED = {
         "Wanda wants to reach a universe where Billy and Tommy are alive. She believes America’s power will allow her to do so. Strange and Wong try to protect America while Wanda attacks Kamar-Taj. Strange and America travel to another universe, where they encounter different versions of familiar heroes and learn how dangerous alternate versions of Strange can be. Wanda uses dreamwalking to possess her counterpart in that universe."
       ],
       [
+        "Earth-838 and the Illuminati",
+        "The alternate world Strange reaches has a council of heroes called the Illuminati. Its members include Reed Richards, Charles Xavier and Captain Carter, but these are not automatically the same versions seen in other films. The council distrusts Strange because its own Strange caused catastrophic damage using the Darkhold. Wanda attacks through her counterpart, demonstrating that a dreamwalking sorcerer can endanger people far beyond her original universe. This encounter explains why the danger is not simply the arrival of another villain."
+      ],
+      [
         "The ending",
         "Strange eventually helps America realize that she has more control over her powers than she believes. Instead of defeating Wanda through greater force, America brings her face to face with the children she wanted to reach. They are terrified of her actions. Wanda recognizes what she has become, destroys the Darkhold’s source at Mount Wundagore, and the books across universes are destroyed. The mountain collapses around her; the film does not provide an unambiguous surviving future for her."
       ],
@@ -178,6 +214,10 @@ window.EXPANDED = {
       [
         "Wanda ka plan",
         "Wanda aise universe mein jaana chahti hai jahan Billy aur Tommy alive hon. Use lagta hai America ki power se ye possible hoga. Strange aur Wong America ko protect karte hain, jabki Wanda Kamar-Taj attack karti hai. Strange aur America doosre universe jaate hain, jahan familiar heroes ke different versions milte hain aur alternate Strange kitne dangerous ho sakte hain ye pata chalta hai. Wanda dreamwalking se apne alternate version ko possess karti hai."
+      ],
+      [
+        "Earth-838 aur Illuminati",
+        "Strange alternate world mein Illuminati naam ki hero council se milta hai. Isme Reed Richards, Charles Xavier aur Captain Carter hain, lekin ye automatically dusri films wale same versions nahi hain. Council Strange par trust nahi karti kyunki unke Strange ne Darkhold se catastrophic damage kiya tha. Wanda apni counterpart ke through attack karti hai aur dikhati hai ki dreamwalking se original universe ke bahar bhi danger ho sakta hai. Yahi multiverse conflict ko normal villain fight se alag banata hai."
       ],
       [
         "Ending samjho",
@@ -200,6 +240,10 @@ window.EXPANDED = {
         "People who know Peter Parker is Spider-Man begin arriving from alternate universes. Among them are villains from earlier Spider-Man films, including Doctor Octopus and Green Goblin. Rather than send them back immediately, Peter tries to cure their dangerous conditions. This choice has a devastating personal cost when Aunt May dies. Two other Spider-Men arrive, both carrying their own experiences of loss and responsibility."
       ],
       [
+        "Why the three Spider-Men matter",
+        "The older Peters have already experienced losses that shaped their choices. They help the younger Peter understand that responsibility need not mean surrendering to revenge. Each brings knowledge of villains from his own reality, making it possible to develop cures rather than treat them as disposable enemies. The Amazing Spider-Man’s rescue of MJ also echoes the loss of Gwen Stacy in his own world. These are emotional connections across separate film histories, not a rewriting of every previous Spider-Man movie."
+      ],
+      [
         "The ending",
         "The three Spider-Men work together to cure the villains. When the boundaries between universes start breaking again, Peter asks Strange to cast a new spell that makes everyone forget Peter Parker himself. The visitors return to their worlds. MJ and Ned no longer recognize Peter, and he chooses not to reinsert himself into their lives at that moment. He starts over alone, making a new suit and continuing as Spider-Man."
       ],
@@ -216,6 +260,10 @@ window.EXPANDED = {
       [
         "Doosre worlds ke visitors",
         "Alternate universes se aise log aane lagte hain jo jaante hain Peter Parker Spider-Man hai. Purani Spider-Man movies ke villains, jaise Doctor Octopus aur Green Goblin, bhi aa jaate hain. Peter unhe directly wapas bhejne ke bajaye cure karna chahta hai. Is decision ka painful cost Aunt May ki death hoti hai. Do aur Spider-Men bhi aate hain, jinke paas apne loss aur responsibility ke experiences hain."
+      ],
+      [
+        "Teen Spider-Men kyun important hain",
+        "Older Peters pehle hi aise losses face kar chuke hain jinhone unki choices shape ki hain. Woh younger Peter ko samjhate hain ki responsibility ka matlab revenge lena nahi. Har Peter apni reality ke villains ki knowledge laata hai, jisse unhe disposable enemies samajhne ke bajaye cures develop ho paate hain. Amazing Spider-Man ka MJ ko bachana apni reality mein Gwen Stacy ki loss ka echo bhi hai. Ye separate film histories ke emotional connections hain."
       ],
       [
         "Ending samjho",
@@ -238,6 +286,10 @@ window.EXPANDED = {
         "Tony, Peter Parker and Strange end up heading into space. Thor joins Rocket and Groot to obtain Stormbreaker, while the rest of the Guardians look for Thanos. Wanda and Vision try to protect the Mind Stone embedded in Vision. Steve and his allies bring Vision to Wakanda in the hope that Shuri can remove the Stone without killing him."
       ],
       [
+        "The price of the Stones",
+        "The Stones are not interchangeable. The Space Stone lets Thanos cross vast distances, the Reality Stone reshapes what the heroes perceive, and the Power Stone gives him immense destructive strength. The Soul Stone demands a personal sacrifice. This is why the heroes try to keep him away from Vision and the Time Stone rather than simply win a conventional fight. Their separate plans put the fate of the universe in the hands of people who have not reconciled since Civil War."
+      ],
+      [
         "The plan falls apart",
         "Thanos sacrifices Gamora to obtain the Soul Stone. On Titan, several heroes almost take his gauntlet, but their attempt fails. Strange surrenders the Time Stone to save Tony, having seen a possible path to victory. In Wakanda, Wanda destroys the Mind Stone at Vision’s request, but Thanos reverses time and takes it anyway, killing Vision. Thor wounds him, but cannot stop the Snap."
       ],
@@ -254,6 +306,10 @@ window.EXPANDED = {
       [
         "Do alag battles",
         "Tony, Peter Parker aur Strange space ki taraf jaate hain. Thor, Rocket aur Groot Stormbreaker banwane nikalte hain. Baaki Guardians Thanos ko dhoondte hain. Vision ke andar Mind Stone hai, isliye Wanda usse protect kar rahi hai. Steve apni team ke saath Vision ko Wakanda laata hai taaki Shuri Stone safely nikaal sake."
+      ],
+      [
+        "Stones ki keemat",
+        "Har Stone alag power rakhta hai. Space Stone se Thanos distance cross karta hai, Reality Stone se reality badalta hai aur Power Stone se immense strength milti hai. Soul Stone ke liye personal sacrifice chahiye. Isliye heroes normal fight jeetne ke bajaye Thanos ko Vision aur Time Stone se door rakhna chahte hain. Civil War ke baad team united nahi hai aur universe ki fate alag-alag plans par depend karti hai."
       ],
       [
         "Plan fail ho gaya",
@@ -466,6 +522,10 @@ window.EXPANDED = {
         "Bob can become an extraordinarily powerful figure called Sentry, but he struggles with his own mental health and a destructive alter ego known as the Void. Valentina attempts to use his powers. The Void threatens New York, making people disappear into experiences shaped by their painful memories."
       ],
       [
+        "What the team actually shares",
+        "The operatives have very different backgrounds. Yelena and Alexei come from the Red Room story, Bucky is a former HYDRA weapon, Walker lost the Captain America role, and Ghost previously sought relief from her quantum condition. They initially have little reason to trust each other. Bob’s crisis forces them to confront their own isolation instead of relying on their training. The eventual New Avengers name is a public rebranding, not proof that their problems or rivalry with other heroes have been solved."
+      ],
+      [
         "A different kind of victory",
         "Yelena reaches Bob inside the darkness and the others join her. Instead of treating Bob as a monster to defeat, they help him confront his isolation. The people trapped by the Void return. Valentina publicly presents the group as the New Avengers, even though the team distrusts her."
       ],
@@ -482,6 +542,10 @@ window.EXPANDED = {
       [
         "Sentry aur Void",
         "Bob ek extremely powerful hero Sentry ban sakta hai, lekin woh mental health problems aur Void naam ke destructive alter ego se struggle karta hai. Valentina uski powers use karna chahti hai. Void New York ke logon ko unki painful memories se bani darkness mein phansa deta hai."
+      ],
+      [
+        "Team mein common kya hai",
+        "Operatives ki backgrounds alag hain. Yelena aur Alexei Red Room story se, Bucky former HYDRA weapon hai, Walker Captain America role lose kar chuka hai aur Ghost apni quantum condition ka cure chahti thi. Initially ek dusre par trust ka reason kam hai. Bob ka crisis unhe training par depend karne ke bajaye apni isolation confront karne par majboor karta hai. New Avengers naam public rebranding hai, problems solve hone ya other heroes ke saath rivalry khatam hone ka proof nahi."
       ],
       [
         "Team ki real victory",
@@ -504,6 +568,10 @@ window.EXPANDED = {
         "The family encounters Galactus and discovers that he wants their child, Franklin, in exchange for sparing Earth. They refuse to give him up. Reed develops a plan to transport Earth away, but the Silver Surfer destroys nearly all the necessary bridges. Johnny learns more about her past and why she serves Galactus."
       ],
       [
+        "The planet’s response",
+        "The threat forces Reed and Sue to face two responsibilities at once: their obligation to the people of Earth and their refusal to hand over their child. Rather than accept Galactus’s bargain, the team asks humanity to help build an escape plan. Johnny investigates the Silver Surfer’s history, revealing that her service to Galactus is tied to the survival of her own world. This makes her a person facing a terrible choice, not simply an obstacle for the Fantastic Four to defeat."
+      ],
+      [
         "Saving Earth and Franklin",
         "The group uses the remaining portal in an attempt to send Galactus away. Sue expends her strength protecting Franklin and moving Galactus toward the portal. The Silver Surfer ultimately pushes him through, traveling with him. Sue collapses; Franklin’s extraordinary powers revive her. The family and Earth survive."
       ],
@@ -520,6 +588,10 @@ window.EXPANDED = {
       [
         "Impossible choice",
         "Team ko pata chalta hai ki Galactus Earth ko chhodne ke badle unka child Franklin chahta hai. Family refuse karti hai. Reed planet ko teleport karne ka plan banata hai, lekin Silver Surfer almost saare bridges destroy kar deti hai. Johnny uski past life aur Galactus ko serve karne ka reason samajhta hai."
+      ],
+      [
+        "Planet ka response",
+        "Reed aur Sue ke saamne do responsibilities hain: Earth ke logon ko protect karna aur child ko Galactus ke hawale na karna. Bargain accept karne ke bajaye team humanity se escape plan build karne mein help maangti hai. Johnny Silver Surfer ki history investigate karta hai aur samajhta hai ki Galactus ki service uske apne world ki survival se linked hai. Isliye Surfer sirf defeat karne wali enemy nahi, ek difficult choice face karne wali person hai."
       ],
       [
         "Earth aur Franklin ko bachana",
@@ -1910,12 +1982,16 @@ window.EXPANDED = {
         "The conflict involves Virgil Horton, Jocasta and a dangerous swarm of nanobots. Ultron regains a physical presence and turns against humanity following Jocasta's apparent death. Vision realizes that simply fighting Ultron is not enough to stop the threat."
       ],
       [
+        "The family and the cost of identity",
+        "The reconstructed Vision is not simply the Vision who lived in Westview. He carries restored memories, but the series asks what a life built from those memories means. Tommy’s presence gives that question a personal dimension: Vision has to learn what it means to be a father rather than merely reproduce old information. The conflict with Ultron likewise asks whether artificial intelligence must follow the destructive purpose for which it was created. The finale brings those questions together through a choice to stop the swarm and the sons’ decision to restore Vision."
+      ],
+      [
         "How it ends",
         "Vision draws Ultron into a simulated world that drains both of their power, forcing a choice. Ultron shuts down the swarm. Tommy and Billy help restore Vision, finally bringing the father and sons together. Ultron survives separately, leaving his future uncertain."
       ],
       [
         "Why this matters",
-        "The series follows WandaVision and Agatha All Along. Its family reunion does not confirm Wanda's survival, nor does its ending establish the plot of Doomsday."
+        "The finale also shows a credits tease in which Wanda opens her eyes and a voice identified as Doctor Doom seeks her power. This establishes a possible connection to Doomsday, not a confirmed alliance or plan."
       ]
     ],
     "hi": [
@@ -1928,12 +2004,16 @@ window.EXPANDED = {
         "Conflict Virgil Horton, Jocasta aur dangerous nanobot swarm se linked hai. Jocasta ki apparent death ke baad Ultron physical form paakar humanity ke against ho jata hai. Vision samajhta hai ki sirf fight se threat nahi rukega."
       ],
       [
+        "Family aur identity ki keemat",
+        "Reconstructed Vision Westview wala exact Vision nahi hai. Uske paas restored memories hain, par series poochti hai ki un memories ke saath nayi life ka kya meaning hai. Tommy se milna question ko personal bana deta hai: Vision ko father hona seekhna hai, sirf old information repeat nahi karni. Ultron ke conflict mein bhi sawaal hai ki artificial intelligence apne destructive purpose se aage badh sakti hai ya nahi. Finale mein swarm rokne aur sons ke Vision ko restore karne ki choices in themes ko connect karti hain."
+      ],
+      [
         "Ending samjho",
         "Vision Ultron ko simulated world mein laata hai jo dono ki power drain karta hai. Ultron ko choice leni padti hai aur woh swarm shut down karta hai. Tommy aur Billy Vision ko restore karte hain aur father-sons reunite hote hain. Ultron separately survive karta hai, future uncertain hai."
       ],
       [
         "Aage ka connection",
-        "Series WandaVision aur Agatha All Along follow karti hai. Family reunion Wanda ka survival confirm nahi karti aur ending Doomsday ka plot establish nahi karti."
+        "Finale ke credits mein Wanda aankhen kholti hai aur Doctor Doom ki voice uski power chahti hai. Ye Doomsday se possible connection hai, confirmed alliance ya plan nahi."
       ]
     ]
   },

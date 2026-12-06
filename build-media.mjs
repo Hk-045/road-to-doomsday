@@ -10,7 +10,7 @@ const {CATALOG:catalog,CODEX:codex}=sandbox.window;
 const manual=JSON.parse(await read('approved-media.json'));
 const token=(process.env.TMDB_READ_TOKEN||'').trim();
 const normalize=s=>String(s||'').normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^a-z0-9]/g,'');
-const aliases={'x2':['X2','X2: X-Men United'],'ff-2015':['Fantastic Four','Fant4stic'],'thunderbolts':['Thunderbolts*','Thunderbolts','The New Avengers'],'avengers':['The Avengers','Marvel’s The Avengers'],'dd-1':['Daredevil','Marvel’s Daredevil'],'dd-2':['Daredevil','Marvel’s Daredevil'],'dd-3':['Daredevil','Marvel’s Daredevil'],'punisher-1':['The Punisher','Marvel’s The Punisher'],'punisher-2':['The Punisher','Marvel’s The Punisher'],'defenders':['The Defenders','Marvel’s The Defenders']};
+const aliases={'first-steps':['The Fantastic Four: First Steps','Fantastic Four: First Steps','The Fantastic 4: First Steps'],'strange-2':['Doctor Strange in the Multiverse of Madness'],'brand-new-day':['Spider-Man: Brand New Day'],'x2':['X2','X2: X-Men United'],'ff-2015':['Fantastic Four','Fant4stic'],'thunderbolts':['Thunderbolts*','Thunderbolts','The New Avengers'],'avengers':['The Avengers','Marvel’s The Avengers'],'dd-1':['Daredevil','Marvel’s Daredevil'],'dd-2':['Daredevil','Marvel’s Daredevil'],'dd-3':['Daredevil','Marvel’s Daredevil'],'punisher-1':['The Punisher','Marvel’s The Punisher'],'punisher-2':['The Punisher','Marvel’s The Punisher'],'defenders':['The Defenders','Marvel’s The Defenders']};
 const split=x=>{const m=x.title.match(/\s*:?\s+Season\s+(\d+)$/i);return {name:m?x.title.slice(0,m.index).trim():x.title,season:m?Number(m[1]):null}};
 const tv=x=>['SERIES','SHORTS'].includes(x.type);
 const media={titles:{},characters:{},castByTitle:{},tmdb:false,generatedAt:new Date().toISOString()};
@@ -39,8 +39,13 @@ async function title(x){
   const matches=(result?.results||[]).filter(y=>[y.title,y.original_title,y.name,y.original_name].some(v=>variants.some(a=>normalize(v)===normalize(a)))&&String(y.release_date||y.first_air_date||'').slice(0,4)===expected);
   if(matches.length===1){found=matches[0];break;}
  }
+ if(!found&&x.id==='first-steps'){
+  const f=await get('/find/tt10676052',{external_source:'imdb_id'});
+  const candidates=(f?.movie_results||[]).filter(y=>String(y.release_date||'').startsWith('2025'));
+  if(candidates.length===1){found=candidates[0];const d=await get(`/movie/${found.id}`,{language:'en-US'});if(d)found={...found,...d};}
+ }
  if(!found)return;
- let poster=found.poster_path,runtimeMinutes=null,seasonData=null;
+ let poster=found.poster_path,runtimeMinutes=null,seasonData=null;if(type==='movie'&&!poster){const d=await get(`/movie/${found.id}`,{language:'en-US'});if(d){poster=d.poster_path;found={...found,...d};}}
  if(type==='tv'&&season){const s=seasonData=await get(`/tv/${found.id}/season/${season}`,{language:'en-US'});if(!s||String(s.air_date||'').slice(0,4)!==String(x.year))return;poster=s.poster_path||poster;}
  resolvedTitles.set(x.id,{type,id:found.id,season:type==='tv'?(season||1):null});
  const a={poster:image(poster,'w342'),posterLarge:image(poster,'w500'),backdrop:image(found.backdrop_path,'w780'),source:`https://www.themoviedb.org/${type}/${found.id}`,kind:'tmdb'};
@@ -118,6 +123,12 @@ const roleAliases={
  'Reed Richards':['Mister Fantastic','Mr. Fantastic'],'Sue Storm':['Susan Storm','Invisible Woman'],'Johnny Storm':['Human Torch'],'Ben Grimm':['The Thing','Thing','Benjamin Grimm'],'Victor von Doom':['Doctor Doom','Dr. Doom','Victor Von Doom'],'Doctor Doom':['Victor von Doom','Dr. Doom'],'Silver Surfer':['Norrin Radd'],'Cassandra Nova':['Cassandra Nova Xavier'],'Billy Maximoff':['Billy Kaplan','William Kaplan','Wiccan'],'Thaddeus Ross':['Thunderbolt Ross','President Thaddeus Ross','President Ross','Thaddeus Thunderbolt Ross','Red Hulk'],'Samuel Sterns':['The Leader','Dr. Samuel Sterns'],'Bob':['Robert Reynolds','Sentry','The Void'],'Valentina':['Valentina Allegra de Fontaine'],'Parker Robbins':['The Hood'],'Natalie':['Natalie Washington','N.A.T.A.L.I.E.'],'Simon Williams':['Wonder Man'],'Tommy Shepherd':['Tommy Maximoff','Speed']
 };
 const perTitleAliases={
+ 'strange-2':{'Doctor Strange':['Dr. Stephen Strange','Stephen Strange','Stephen Strange / Doctor Strange','Doctor Stephen Strange','Doctor Strange / Sinister Strange / Defender Strange'],'Stephen Strange':['Doctor Strange','Dr. Stephen Strange']},
+ 'xmen':{'Charles Xavier':['Professor Charles Xavier','Professor Xavier','Professor X','Charles Xavier / Professor X']},
+ 'first-class':{'Charles Xavier':['Charles Xavier / Professor X','Professor X','Charles Xavier (young)']},
+ 'logan':{'Charles Xavier':['Charles Xavier / Professor X','Professor X','Professor Charles Xavier']},
+ 'cap-1':{'Bucky Barnes':['James Buchanan Barnes','James Buchanan “Bucky” Barnes','James “Bucky” Barnes','James Barnes','Bucky']},
+ 'brand-new-day':{'Jean Grey':['Jean','Jean Grey / Phoenix'],'Bruce Banner':['Bruce Banner / Hulk','Hulk']},
  'hulk':{'Bruce Banner':['Bruce Banner','Bruce Banner / The Hulk']},
  'spider-home':{'MJ':['Michelle','Michelle Jones','Michelle Jones-Watson']},
  'spider-verse-1':{'Gwen Stacy':['Gwen Stacy / Spider-Woman','Spider-Woman']},
@@ -127,7 +138,7 @@ const perTitleAliases={
  'no-way-home':{'Peter Parker':['Peter Parker / Spider-Man','Peter Parker / Spider-Man (Peter 1)','Peter Parker / Spider-Man (Peter One)']}
 };
 // In the multi-Spider-Man film the primary Peter is the MCU lead; other Peters remain separate.
-const preferredCast={'iron-man':{'Pepper Potts':'Gwyneth Paltrow'},'no-way-home':{'Peter Parker':'Tom Holland'},'hulk':{'Bruce Banner':'Edward Norton'},'spider-1':{'Peter Parker':'Tobey Maguire'},'spider-2':{'Peter Parker':'Tobey Maguire'},'spider-3':{'Peter Parker':'Tobey Maguire'},'asm-1':{'Peter Parker':'Andrew Garfield'},'asm-2':{'Peter Parker':'Andrew Garfield'}};
+const preferredCast={'first-steps':{'Reed Richards':'Pedro Pascal','Sue Storm':'Vanessa Kirby','Johnny Storm':'Joseph Quinn','Ben Grimm':'Ebon Moss-Bachrach','Galactus':'Ralph Ineson','Silver Surfer':'Julia Garner'},'strange-2':{'Doctor Strange':'Benedict Cumberbatch','Stephen Strange':'Benedict Cumberbatch'},'xmen':{'Charles Xavier':'Patrick Stewart'},'first-class':{'Charles Xavier':'James McAvoy'},'logan':{'Charles Xavier':'Patrick Stewart'},'cap-1':{'Bucky Barnes':'Sebastian Stan','James Buchanan Barnes':'Sebastian Stan'},'brand-new-day':{'Jean Grey':'Sadie Sink','Bruce Banner':'Mark Ruffalo'},'iron-man':{'Pepper Potts':'Gwyneth Paltrow'},'no-way-home':{'Peter Parker':'Tom Holland'},'hulk':{'Bruce Banner':'Edward Norton'},'spider-1':{'Peter Parker':'Tobey Maguire'},'spider-2':{'Peter Parker':'Tobey Maguire'},'spider-3':{'Peter Parker':'Tobey Maguire'},'asm-1':{'Peter Parker':'Andrew Garfield'},'asm-2':{'Peter Parker':'Andrew Garfield'}};
 const groupRoles=new Set(['Other Peters','Wakandan War Dogs','Hatut Zeraze']);
 const animated=new Set(['spider-verse-1','spider-verse-2','what-if-1','what-if-2','what-if-3','xmen97-1','xmen97-2','spider-friendly','eyes-wakanda','marvel-zombies','groot-1','groot-2']);
 // Roles can have aliases, e.g. "Emil Blonsky / Abomination", or voice markers.
@@ -153,9 +164,9 @@ function resolveRole(x,label,cast,extraAliases=[]){
    scored.push({person,role:String(role||''),score});
   }
  }
- if(!scored.length)return null;
  const preferred=preferredCast[x.id]?.[label];
- if(preferred){const credited=scored.filter(r=>normalize(r.person.name)===normalize(preferred));if(credited.length)return credited.sort((a,b)=>b.score-a.score)[0];return null;}
+ if(preferred){const credited=scored.filter(r=>normalize(r.person.name)===normalize(preferred));if(credited.length)return credited.sort((a,b)=>b.score-a.score)[0];const exact=[...new Map(cast.filter(p=>p.id&&normalize(p.name)===normalize(preferred)).map(p=>[p.id,p])).values()];if(exact.length===1)return {person:exact[0],role:String(exact[0].character||label),score:50};return null;}
+ if(!scored.length)return null;
  const best=Math.max(...scored.map(r=>r.score));const winners=[...new Map(scored.filter(r=>r.score===best).map(r=>[r.person.id,r])).values()];
  // Several equally plausible actors = ambiguity; do not guess from popularity.
  return winners.length===1?winners[0]:null;
@@ -200,7 +211,7 @@ if(token && !Object.keys(media.titles).length)throw Error('No TMDB title images 
 for(const [id,v] of Object.entries(manual.titles||{})){if(!catalog.some(x=>x.id===id)||!v.source||!v.permission)continue;const a={...media.titles[id]};for(const k of ['poster','posterLarge','backdrop'])if(safeUrl(v[k]))a[k]=v[k];if(a.poster&&!a.posterLarge)a.posterLarge=a.poster;a.source=v.source;a.permission=v.permission;media.titles[id]=a;}
 for(const [id,v] of Object.entries(manual.characters||{})){if(!codex.some(x=>x.id===id)||!v.source||!v.permission||!safeUrl(v.url))continue;media.characters[id]={url:v.url,kind:'character',source:v.source,permission:v.permission};}
 const output=path.join(cwd,'dist');await fs.rm(output,{recursive:true,force:true});await fs.mkdir(output,{recursive:true});
-for(const f of ['index.html','style.css','catalog.js','expanded.js','codex.js','app.js','codex-ui.js','favicon.svg','content-sources.txt','media-ui.js','share-card.png','robots.txt','sitemap.xml'])await fs.copyFile(path.join(cwd,f),path.join(output,f));
+for(const f of ['index.html','style.css','catalog.js','expanded.js','codex.js','app.js','codex-ui.js','favicon.svg','content-sources.txt','media-ui.js','guide.js','share-card.png','robots.txt','sitemap.xml'])await fs.copyFile(path.join(cwd,f),path.join(output,f));
 try{await fs.cp(path.join(cwd,'assets'),path.join(output,'assets'),{recursive:true})}catch(e){if(e.code!=='ENOENT')throw e;}
 // Cache the approved TMDB brand asset locally if the official host is reachable.
 if(media.tmdb){const url='https://www.themoviedb.org/assets/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg';media.tmdbLogo=url;try{const r=await fetch(url,{signal:AbortSignal.timeout(6000)});if(!r.ok)throw Error('HTTP '+r.status);const svg=await r.text();if(svg.length>80000||!/<svg[\s>]/i.test(svg)||/<(?:script|foreignObject|!DOCTYPE|!ENTITY)\b/i.test(svg)||/\son\w+\s*=/i.test(svg))throw Error('Unexpected logo response');await fs.writeFile(path.join(output,'tmdb-logo.svg'),svg);media.tmdbLogo='./tmdb-logo.svg';}catch(e){console.warn('TMDB logo local fetch failed; official URL and text fallback retained: '+e.message);}}
@@ -210,3 +221,17 @@ console.log(`Title cast: ${curated.filter(x=>x.entry).length}/${curated.length} 
 for(const x of curated.filter(x=>!x.entry?.url))console.log(`Title cast portrait unavailable: ${x.id} / ${x.label}`);
 console.log('Characters without photos: '+codex.filter(c=>!media.characters[c.id]).map(c=>c.id).join(', '));
 console.log(`Media build: ${Object.keys(media.titles).length}/${catalog.length} title assets, ${Object.values(media.characters).filter(x=>x.kind==='actor').length} actor portraits, ${Object.values(media.characters).filter(x=>x.kind==='character').length} approved in-character images; ${count} API requests.`);
+
+// Individual title pages: no framework migration, real HTML metadata for crawlers.
+const origin='https://road-to-doomsday-iota.vercel.app';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const homepage=await read('index.html');
+for(const x of catalog){
+ const url=`${origin}/stories/${x.id}/`,name=`${x.title} (${x.year}) | Road to Doomsday`,desc=x.intro+' Read the English or Hinglish spoiler-controlled story guide.';
+ const preview=media.titles[x.id]?.backdrop;
+ let html=homepage.replace('<body>',`<body data-story="${esc(x.id)}">`).replace('<title>Road to Doomsday</title>',`<title>${esc(name)}</title>`).replace(/(<meta name="description" content=")[^"]*(")/,'$1'+esc(desc)+'$2').replace(/(<meta property="og:title" content=")[^"]*(")/,'$1'+esc(name)+'$2').replace(/(<meta property="og:description" content=")[^"]*(")/,'$1'+esc(desc)+'$2').replace(/(<meta property="og:url" content=")[^"]*(")/,'$1'+url+'$2').replace(/(<link rel="canonical" href=")[^"]*(")/,'$1'+url+'$2').replace(/(src|href)="\.\//g,'$1="/');
+ if(preview&&safeUrl(preview)){html=html.replace(/(<meta property="og:image" content=")[^"]*(")/,'$1'+esc(preview)+'$2').replace(/(<meta name="twitter:image" content=")[^"]*(")/,'$1'+esc(preview)+'$2').replace(/<meta property="og:image:(?:width|height)"[^>]*>/g,'').replace(/(<meta property="og:image:alt" content=")[^"]*(")/,'$1'+esc(x.title+' artwork')+'$2');}
+ const folder=path.join(output,'stories',x.id);await fs.mkdir(folder,{recursive:true});await fs.writeFile(path.join(folder,'index.html'),html);
+}
+await fs.writeFile(path.join(output,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[origin+'/',...catalog.map(x=>origin+'/stories/'+x.id+'/')].map(url=>'<url><loc>'+esc(url)+'</loc></url>').join('')+'</urlset>');
+console.log('Generated '+catalog.length+' title-specific sharing pages.');
