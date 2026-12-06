@@ -32,6 +32,39 @@ window.CODEX = [
     "url": "https://www.marvel.com/characters"
   },
   {
+    "id": "pepper",
+    "hero": "Pepper Potts / Rescue",
+    "name": "Virginia Pepper Potts",
+    "actor": "Gwyneth Paltrow",
+    "team": "Stark Industries / Avengers ally",
+    "role": "Ally",
+    "powers": [
+      "Business leadership",
+      "Rescue armor",
+      "Armored flight"
+    ],
+    "en": "Tony Stark’s trusted colleague, later the CEO of Stark Industries and his wife. Pepper helps expose Obadiah Stane, survives the Extremis crisis and eventually fights alongside the Avengers in Rescue armor.",
+    "hi": "Tony Stark ki trusted colleague Pepper baad mein Stark Industries ki CEO aur uski wife banti hai. Woh Obadiah Stane ko expose karne mein help karti hai, Extremis crisis survive karti hai aur Endgame mein Rescue armor ke saath Avengers ki help karti hai.",
+    "titles": [
+      "iron-man",
+      "iron-man-2",
+      "avengers",
+      "iron-man-3",
+      "spider-home",
+      "infinity-war",
+      "endgame"
+    ],
+    "aliases": [
+      "Pepper Potts",
+      "Virginia Potts",
+      "Virginia Pepper Potts",
+      "Rescue"
+    ],
+    "color": "#a9bbc9",
+    "art": "iron",
+    "url": "https://www.marvel.com/characters/pepper-potts"
+  },
+  {
     "id": "steve",
     "hero": "Captain America",
     "name": "Steve Rogers",
@@ -1265,4 +1298,3 @@ window.CODEX = [
     "url": "https://www.marvel.com/characters"
   }
 ];
-window.CHARACTER_PHOTOS = {}; // Add approved local photo paths keyed by codex ID.

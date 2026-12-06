@@ -40,11 +40,13 @@ async function title(x){
   if(matches.length===1){found=matches[0];break;}
  }
  if(!found)return;
- let poster=found.poster_path;
- if(type==='tv'&&season){const s=await get(`/tv/${found.id}/season/${season}`,{language:'en-US'});if(!s||String(s.air_date||'').slice(0,4)!==String(x.year))return;poster=s.poster_path||poster;}
+ let poster=found.poster_path,runtimeMinutes=null,seasonData=null;
+ if(type==='tv'&&season){const s=seasonData=await get(`/tv/${found.id}/season/${season}`,{language:'en-US'});if(!s||String(s.air_date||'').slice(0,4)!==String(x.year))return;poster=s.poster_path||poster;}
  resolvedTitles.set(x.id,{type,id:found.id,season:type==='tv'?(season||1):null});
  const a={poster:image(poster,'w342'),posterLarge:image(poster,'w500'),backdrop:image(found.backdrop_path,'w780'),source:`https://www.themoviedb.org/${type}/${found.id}`,kind:'tmdb'};
- if(a.poster||a.backdrop)media.titles[x.id]=a;
+ if(!x.minutes||x.runtime_estimated){try{if(type==='movie'){const d=await get(`/movie/${found.id}`,{language:'en-US'});runtimeMinutes=Number(d?.runtime)||null;}else if(season){const es=seasonData?.episodes||[];if(es.length&&es.every(e=>Number(e.runtime)>0))runtimeMinutes=es.reduce((n,e)=>n+Number(e.runtime),0);}}catch(e){if(/authentication failed/.test(e.message))throw e;}}
+ if(runtimeMinutes>0)a.runtimeMinutes=runtimeMinutes;
+ if(a.poster||a.backdrop||a.runtimeMinutes)media.titles[x.id]=a;
 }
 const firstFamily = new Set(['reed','sue','johnny','ben']);
 const preferredRoles={reed:'Reed Richards',sue:'Sue Storm',johnny:'Johnny Storm',ben:'Ben Grimm'};
@@ -74,7 +76,7 @@ async function character(c){
  }
  const r=await soft(()=>get('/search/person',{query:name,include_adult:false,language:'en-US'}));
  matches=(r?.results||[]).filter(isName);
- if(!person&&(c.id==='steve'||matches.length!==1||!matches[0].profile_path)){
+ if(!person&&(['steve','pepper'].includes(c.id)||matches.length!==1||!matches[0].profile_path)){
   for(const id of c.titles){
    const t=resolvedTitles.get(id);if(!t)continue;
    const credits=await soft(()=>get(`/${t.type}/${t.id}/credits`,{language:'en-US'}));
@@ -106,7 +108,7 @@ async function character(c){
 // Exact aliases are editorial hints, never a substitute for a matching credit.
 const roleAliases={
  'Tony Stark':['Iron Man'],'Steve Rogers':['Captain America'],'Bruce Banner':['Bruce Banner / Hulk','Bruce Banner / The Hulk'],'Betty Ross':['Elizabeth Ross','Elizabeth Betty Ross'],'Emil Blonsky':['Abomination','Emil Blonsky / Abomination'],
- 'Rhodey':['James Rhodes','James Rhodey Rhodes','James "Rhodey" Rhodes','War Machine','Lt. Col. James Rhodes'],'Natasha Romanoff':['Black Widow'],'Ivan Vanko':['Whiplash'],'Pepper Potts':['Virginia Pepper Potts'],'Nick Fury':['Nicholas Fury'],
+ 'Rhodey':['James Rhodes','James Rhodey Rhodes','James "Rhodey" Rhodes','War Machine','Lt. Col. James Rhodes'],'Natasha Romanoff':['Black Widow'],'Ivan Vanko':['Whiplash'],'Pepper Potts':['Virginia Pepper Potts','Virginia Potts','Virginia "Pepper" Potts','Rescue'],'Nick Fury':['Nicholas Fury'],
  'Bucky Barnes':['James Buchanan Barnes','Winter Soldier'],'Peggy Carter':['Margaret Carter','Agent Carter'],'Red Skull':['Johann Schmidt'],'Sam Wilson':['Falcon'],'T\'Challa':['Black Panther'],'Peter Quill':['Star-Lord'],'Rocket':['Rocket Raccoon'],'Baby Groot':['Groot'],
  'Pietro Maximoff':['Quicksilver'],'Wanda Maximoff':['Scarlet Witch'],'Scott Lang':['Ant-Man'],'Hope van Dyne':['Hope Van Dyne / Wasp','The Wasp'],'Hope':['Hope van Dyne','The Wasp'],'Janet':['Janet van Dyne'],'Darren Cross':['Yellowjacket'],'Stephen Strange':['Doctor Strange','Dr. Stephen Strange'],'Doctor Strange':['Stephen Strange','Dr. Stephen Strange'],'Ancient One':['The Ancient One'],'Mordo':['Karl Mordo','Baron Mordo'],
  'MJ':['Michelle Jones','Michelle Jones-Watson','Michelle MJ Jones','Michelle Jones Watson'],'Ned':['Ned Leeds'],'Adrian Toomes':['Vulture'],'Mysterio':['Quentin Beck'],'Zemo':['Helmut Zemo','Baron Zemo'],'Killmonger':['Erik Killmonger','Erik Stevens','N\'Jadaka','N\'Jadaka / Erik Killmonger'],'Ghost':['Ava Starr'],'Carol Danvers':['Captain Marvel'],'Loki':['Loki Laufeyson'],'Mobius':['Mobius M. Mobius'],'Captain Carter':['Peggy Carter'],'The Watcher':['Watcher','Uatu'],'Strange Supreme':['Doctor Strange Supreme','Stephen Strange Supreme'],
@@ -125,7 +127,7 @@ const perTitleAliases={
  'no-way-home':{'Peter Parker':['Peter Parker / Spider-Man','Peter Parker / Spider-Man (Peter 1)','Peter Parker / Spider-Man (Peter One)']}
 };
 // In the multi-Spider-Man film the primary Peter is the MCU lead; other Peters remain separate.
-const preferredCast={'no-way-home':{'Peter Parker':'Tom Holland'},'hulk':{'Bruce Banner':'Edward Norton'},'spider-1':{'Peter Parker':'Tobey Maguire'},'spider-2':{'Peter Parker':'Tobey Maguire'},'spider-3':{'Peter Parker':'Tobey Maguire'},'asm-1':{'Peter Parker':'Andrew Garfield'},'asm-2':{'Peter Parker':'Andrew Garfield'}};
+const preferredCast={'iron-man':{'Pepper Potts':'Gwyneth Paltrow'},'no-way-home':{'Peter Parker':'Tom Holland'},'hulk':{'Bruce Banner':'Edward Norton'},'spider-1':{'Peter Parker':'Tobey Maguire'},'spider-2':{'Peter Parker':'Tobey Maguire'},'spider-3':{'Peter Parker':'Tobey Maguire'},'asm-1':{'Peter Parker':'Andrew Garfield'},'asm-2':{'Peter Parker':'Andrew Garfield'}};
 const groupRoles=new Set(['Other Peters','Wakandan War Dogs','Hatut Zeraze']);
 const animated=new Set(['spider-verse-1','spider-verse-2','what-if-1','what-if-2','what-if-3','xmen97-1','xmen97-2','spider-friendly','eyes-wakanda','marvel-zombies','groot-1','groot-2']);
 // Roles can have aliases, e.g. "Emil Blonsky / Abomination", or voice markers.
@@ -200,7 +202,9 @@ for(const [id,v] of Object.entries(manual.characters||{})){if(!codex.some(x=>x.i
 const output=path.join(cwd,'dist');await fs.rm(output,{recursive:true,force:true});await fs.mkdir(output,{recursive:true});
 for(const f of ['index.html','style.css','catalog.js','expanded.js','codex.js','app.js','codex-ui.js','favicon.svg','content-sources.txt','media-ui.js','share-card.png','robots.txt','sitemap.xml'])await fs.copyFile(path.join(cwd,f),path.join(output,f));
 try{await fs.cp(path.join(cwd,'assets'),path.join(output,'assets'),{recursive:true})}catch(e){if(e.code!=='ENOENT')throw e;}
-const js='window.MEDIA = '+JSON.stringify(media,null,2)+';\n';await fs.writeFile(path.join(output,'media.js'),js);
+// Cache the approved TMDB brand asset locally if the official host is reachable.
+if(media.tmdb){const url='https://www.themoviedb.org/assets/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg';media.tmdbLogo=url;try{const r=await fetch(url,{signal:AbortSignal.timeout(6000)});if(!r.ok)throw Error('HTTP '+r.status);const svg=await r.text();if(svg.length>80000||!/<svg[\s>]/i.test(svg)||/<(?:script|foreignObject|!DOCTYPE|!ENTITY)\b/i.test(svg)||/\son\w+\s*=/i.test(svg))throw Error('Unexpected logo response');await fs.writeFile(path.join(output,'tmdb-logo.svg'),svg);media.tmdbLogo='./tmdb-logo.svg';}catch(e){console.warn('TMDB logo local fetch failed; official URL and text fallback retained: '+e.message);}}
+const js='window.MEDIA = ' +JSON.stringify(media,null,2)+';\n';await fs.writeFile(path.join(output,'media.js'),js);
 const curated=catalog.flatMap(x=>x.characters.map(label=>({id:x.id,label,entry:media.castByTitle[x.id]?.[label]})));
 console.log(`Title cast: ${curated.filter(x=>x.entry).length}/${curated.length} curated roles matched; ${curated.filter(x=>x.entry?.url).length} portraits; ${Object.keys(media.castByTitle).length}/${catalog.length} titles with cast matches.`);
 for(const x of curated.filter(x=>!x.entry?.url))console.log(`Title cast portrait unavailable: ${x.id} / ${x.label}`);

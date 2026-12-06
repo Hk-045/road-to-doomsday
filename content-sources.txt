@@ -17,3 +17,10 @@ Brand New Day: https://spidermanbrandnewday.movie/synopsis/
 VisionQuest: https://www.gamesradar.com/entertainment/marvel-tv-shows/visionquest-episode-8-ending-explained-who-dies/
 
 TMDB media is fetched during deployment. Actor photos are not necessarily in-character images. Illustrations are fallback assets. No payment collection; optional creator tips pending licensing clarification.
+
+Vol. 11: India release date reference
+Marvel India announcement: https://www.youtube.com/watch?v=nJO743QLtog
+Marvel India official promotion: https://www.youtube.com/watch?v=YNtg5ZWXts0
+Countdown targets 2026-12-17T00:00:00+05:30, the start of the India release date, not a showtime.
+Pepper Potts character reference: https://www.marvel.com/characters/pepper-potts
+Quick recap revisions consolidate previous editorial story files; they are not an independent fact-check of every title. Falcon and the Winter Soldier season runtime is an approximate 330 minutes until complete runtime metadata is available. TMDB logo is fetched from the official TMDB host with text fallback; production logo and photo coverage need verification.

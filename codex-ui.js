@@ -26,7 +26,7 @@ function codexChips(x){
   const contents=`${titleCastPhoto(label,a)}<span class="title-cast-copy"><strong>${safe(label)}${c?' ↗':''}</strong><small>${actor}</small></span>`;
   return c?`<button class="chip title-cast-chip" data-codex="${safe(c.id)}" title="Open character dossier (may cover other versions)">${contents}</button>`:`<span class="chip title-cast-chip">${contents}</span>`;
  }
- for(const a of x.characters){const c=codexFor(a,x);if(c&&known.has(c.id))continue;if(c)known.add(c.id);out.push(chip(a,c,titleCastAsset(x,a)));}
+ for(const a of x.characters){const c=codexFor(a,x);if(c&&known.has(c.id))continue;if(c)known.add(c.id);let credit=titleCastAsset(x,a)||(c&&titleCastAsset(x,`codex:${c.id}`));if(c?.id==='pepper'&&c.titles.includes(x.id)&&!credit?.url){const photo=characterAsset(c);if(photo?.kind==='actor'&&photo.name==='Gwyneth Paltrow')credit={...photo,role:'Pepper Potts',voice:false};}out.push(chip(a,c,credit));}
  for(const c of codex.filter(c=>codexMatches(c,x))){if(known.has(c.id))continue;const a=titleCastAsset(x,`codex:${c.id}`);if(!a)continue;known.add(c.id);out.push(chip(c.hero,c,a));}
  return `<p class="title-cast-note">Actor portraits for this title, not costume stills. Voice actors are labelled. Linked dossiers may cover other versions.</p>${out.join('')}`;
 }
