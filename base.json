@@ -1,0 +1,238 @@
+[
+  {
+    "id": "iron-man",
+    "title": "Iron Man",
+    "year": "2008",
+    "type": "MOVIE",
+    "runtime": "2h 6m",
+    "minutes": 126,
+    "chapter": "Origins",
+    "number": "01",
+    "color": "ff7949",
+    "mark": "IM",
+    "requires": [],
+    "intro": "Tony Stark builds the armor that begins his transformation.",
+    "quick_en": "Tony Stark is kidnapped and forced to build a weapon. Instead, he creates an armored suit, escapes, and confronts the damage caused by his company.",
+    "full_en": "Tony realizes his weapons are being sold to dangerous people. He shuts down weapons production, builds a refined suit and discovers that his business partner Obadiah Stane is behind the betrayal. With help from Pepper, he defeats Stane. Tony then publicly identifies himself as Iron Man. Nick Fury later approaches him about the Avengers Initiative.",
+    "quick_hi": "Tony Stark ko kidnap karke weapon banane ko bola jata hai. Woh weapon ki jagah armored suit banata hai aur escape kar jata hai.",
+    "full_hi": "Tony ko pata chalta hai ki uski company ke weapons galat haathon mein ja rahe hain. Woh weapons production band karta hai, advanced suit banata hai aur apne business partner Obadiah Stane ki betrayal discover karta hai. Pepper ki help se woh Stane ko defeat karta hai. Tony publicly apni Iron Man identity reveal karta hai. Baad mein Nick Fury Avengers Initiative ki baat karta hai.",
+    "characters": [
+      "Tony Stark",
+      "Pepper Potts",
+      "Nick Fury"
+    ],
+    "remember": [
+      "Tony becomes Iron Man.",
+      "The Avengers Initiative is introduced."
+    ]
+  },
+  {
+    "id": "avengers",
+    "title": "The Avengers",
+    "year": "2012",
+    "type": "MOVIE",
+    "runtime": "2h 23m",
+    "minutes": 143,
+    "chapter": "Origins",
+    "number": "02",
+    "color": "69a4ff",
+    "mark": "A",
+    "requires": [
+      "iron-man"
+    ],
+    "intro": "Earth’s heroes unite for the first time.",
+    "quick_en": "Loki arrives on Earth with the Tesseract and threatens humanity. Nick Fury brings together a group of heroes who must learn to fight as a team.",
+    "full_en": "Loki steals the Tesseract and opens a portal for the Chitauri invasion. Iron Man, Captain America, Thor, Hulk, Black Widow and Hawkeye overcome their differences. They close the portal and stop the invasion of New York. Loki is captured, and the team’s first shared victory establishes the Avengers.",
+    "quick_hi": "Loki Tesseract lekar Earth par attack plan karta hai. Nick Fury heroes ko ek team mein laata hai.",
+    "full_hi": "Loki Tesseract ki help se Chitauri army ke liye portal kholta hai. Iron Man, Captain America, Thor, Hulk, Black Widow aur Hawkeye apne differences side mein rakhkar saath fight karte hain. New York invasion ruk jata hai aur Loki capture hota hai. Yahin se Avengers team establish hoti hai.",
+    "characters": [
+      "Loki",
+      "Iron Man",
+      "Captain America",
+      "Thor"
+    ],
+    "remember": [
+      "The Avengers become a team.",
+      "The Tesseract is a key cosmic object."
+    ]
+  },
+  {
+    "id": "infinity-war",
+    "title": "Avengers: Infinity War",
+    "year": "2018",
+    "type": "MOVIE",
+    "runtime": "2h 29m",
+    "minutes": 149,
+    "chapter": "Infinity Saga",
+    "number": "03",
+    "color": "cc8afa",
+    "mark": "IW",
+    "requires": [
+      "avengers"
+    ],
+    "intro": "Thanos brings the Infinity Stones together.",
+    "quick_en": "Thanos hunts six Infinity Stones to erase half of all life. Heroes across Earth and space attempt to stop him.",
+    "full_en": "The Avengers and Guardians confront Thanos on multiple fronts. Despite their efforts, he collects every Infinity Stone. He snaps his fingers and half of all living beings disappear. The surviving heroes are left devastated, setting up their effort to reverse the catastrophe.",
+    "quick_hi": "Thanos six Infinity Stones collect karke universe ki aadhi life erase karna chahta hai. Heroes usse rokne ki koshish karte hain.",
+    "full_hi": "Avengers aur Guardians alag-alag jagahon par Thanos ka saamna karte hain. Lekin woh saare Infinity Stones collect kar leta hai. Uske snap se universe ki aadhi life disappear ho jati hai. Bache hue heroes ko ab is catastrophe ko reverse karna hai.",
+    "characters": [
+      "Thanos",
+      "Thor",
+      "Doctor Strange",
+      "Vision"
+    ],
+    "remember": [
+      "The Snap changes the universe.",
+      "Endgame continues this conflict."
+    ]
+  },
+  {
+    "id": "endgame",
+    "title": "Avengers: Endgame",
+    "year": "2019",
+    "type": "MOVIE",
+    "runtime": "3h 1m",
+    "minutes": 181,
+    "chapter": "Infinity Saga",
+    "number": "04",
+    "color": "f2c079",
+    "mark": "EG",
+    "requires": [
+      "infinity-war"
+    ],
+    "intro": "The surviving Avengers attempt to undo the Snap.",
+    "quick_en": "Five years after Thanos’s victory, the remaining Avengers attempt a time heist to recover the Infinity Stones and restore those who vanished.",
+    "full_en": "The heroes retrieve Stones from earlier points in time. Hulk restores the vanished people, but a past Thanos follows them into the present. The Avengers defeat him after Tony Stark sacrifices himself. Steve Rogers passes his shield to Sam Wilson. An alternate 2012 Loki escapes during the time heist, setting up the Loki series.",
+    "quick_hi": "Thanos ke snap ke paanch saal baad Avengers time heist plan karte hain, taaki Infinity Stones wapas laakar vanished logon ko restore kar sakein.",
+    "full_hi": "Heroes past se Stones retrieve karte hain. Hulk vanished logon ko wapas laata hai, lekin past ka Thanos present mein aa jata hai. Tony Stark sacrifice karke Thanos ko defeat karta hai. Steve Rogers apni shield Sam Wilson ko deta hai. Time heist ke dauran 2012 wala alternate Loki escape karta hai, jisse Loki series shuru hoti hai.",
+    "characters": [
+      "Tony Stark",
+      "Steve Rogers",
+      "Sam Wilson",
+      "Loki"
+    ],
+    "remember": [
+      "The vanished people return.",
+      "Sam receives the shield.",
+      "An alternate Loki escapes."
+    ]
+  },
+  {
+    "id": "wandavision",
+    "title": "WandaVision",
+    "year": "2021",
+    "type": "SERIES · S1",
+    "runtime": "9 episodes",
+    "minutes": 350,
+    "chapter": "Fractured Timeline",
+    "number": "05",
+    "color": "ec5279",
+    "mark": "WV",
+    "requires": [
+      "endgame"
+    ],
+    "intro": "Wanda’s grief takes the shape of an impossible town.",
+    "quick_en": "After losing Vision, Wanda creates a magical reality around Westview, where she lives an idealized life with him and their children.",
+    "full_en": "Wanda’s grief fuels the Hex, which traps the town’s residents. Agatha Harkness investigates Wanda’s magic and reveals her identity as the Scarlet Witch. Wanda eventually dismantles the Hex, saying goodbye to the Vision and children created within it. Her loss and use of the Darkhold become important context for her next story.",
+    "quick_hi": "Vision ko kho dene ke baad Wanda Westview mein magical reality bana leti hai, jahan woh Vision aur apne bachchon ke saath ideal life jeeti hai.",
+    "full_hi": "Wanda ka grief Hex create karta hai, jisme town ke residents trap ho jate hain. Agatha Harkness uski powers investigate karti hai aur Scarlet Witch ki identity reveal hoti hai. Wanda Hex hata deti hai aur apni banayi hui family ko goodbye bolti hai. Uska loss aur Darkhold aage ki story ke liye important hain.",
+    "characters": [
+      "Wanda Maximoff",
+      "Vision",
+      "Agatha Harkness"
+    ],
+    "remember": [
+      "Wanda becomes the Scarlet Witch.",
+      "Her family and the Darkhold matter for her next story."
+    ]
+  },
+  {
+    "id": "loki-1",
+    "title": "Loki: Season 1",
+    "year": "2021",
+    "type": "SERIES · S1",
+    "runtime": "6 episodes",
+    "minutes": 290,
+    "chapter": "Fractured Timeline",
+    "number": "06",
+    "color": "77dfb4",
+    "mark": "L1",
+    "requires": [
+      "endgame"
+    ],
+    "intro": "A fugitive Loki discovers the machinery behind time.",
+    "quick_en": "The alternate Loki who escaped in Endgame is arrested by the Time Variance Authority. He joins Mobius and meets another Loki variant, Sylvie.",
+    "full_en": "Loki and Sylvie discover that the TVA is built on deception. They reach He Who Remains, who claims to have prevented a multiversal war by controlling timelines. Sylvie kills him despite Loki’s objections. Timelines branch, and Loki finds the TVA transformed. The conflict continues in Season 2.",
+    "quick_hi": "Endgame mein escape hua alternate Loki TVA ke haath pakda jata hai. Woh Mobius ke saath kaam karta hai aur Sylvie naam ki Loki variant se milta hai.",
+    "full_hi": "Loki aur Sylvie discover karte hain ki TVA ke baare mein bahut kuch jhooth hai. Woh He Who Remains tak pahunchte hain, jo timelines control karke multiversal war rokne ka claim karta hai. Loki ke objections ke bawajood Sylvie usse maar deti hai. Timelines branch hone lagti hain aur Loki ko TVA badli hui milti hai. Season 2 mein yahi conflict continue hota hai.",
+    "characters": [
+      "Loki",
+      "Sylvie",
+      "Mobius",
+      "He Who Remains"
+    ],
+    "remember": [
+      "The TVA controls timeline branches.",
+      "The finale changes the multiverse’s future."
+    ]
+  },
+  {
+    "id": "strange-2",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": "2022",
+    "type": "MOVIE",
+    "runtime": "2h 6m",
+    "minutes": 126,
+    "chapter": "Fractured Timeline",
+    "number": "07",
+    "color": "9e95ff",
+    "mark": "DS",
+    "requires": [
+      "wandavision"
+    ],
+    "intro": "Strange encounters alternate realities and a changed Wanda.",
+    "quick_en": "Doctor Strange protects America Chavez, whose power allows her to travel between universes. Wanda seeks that power to reunite with her children.",
+    "full_en": "Influenced by the Darkhold, Wanda pursues America across realities. Strange confronts alternate versions of himself and helps America learn to control her power. Wanda sees the harm she has caused and destroys the Darkhold across universes. The story expands the consequences of multiversal travel.",
+    "quick_hi": "Doctor Strange America Chavez ko protect karta hai, jo universes ke beech travel kar sakti hai. Wanda apne bachchon se milne ke liye uski power chahti hai.",
+    "full_hi": "Darkhold ke influence mein Wanda America ko multiple realities mein pursue karti hai. Strange apne alternate versions se milta hai aur America ko power control karna sikhata hai. Wanda ko apne actions ka damage samajh aata hai aur woh Darkhold ko destroy kar deti hai. Film multiverse travel ke consequences expand karti hai.",
+    "characters": [
+      "Doctor Strange",
+      "America Chavez",
+      "Wanda Maximoff"
+    ],
+    "remember": [
+      "WandaVision supplies important context.",
+      "America can travel between universes."
+    ]
+  },
+  {
+    "id": "loki-2",
+    "title": "Loki: Season 2",
+    "year": "2023",
+    "type": "SERIES · S2",
+    "runtime": "6 episodes",
+    "minutes": 290,
+    "chapter": "Fractured Timeline",
+    "number": "08",
+    "color": "66c7b5",
+    "mark": "L2",
+    "requires": [
+      "loki-1"
+    ],
+    "intro": "Loki confronts the fate of branching timelines.",
+    "quick_en": "Loki and the TVA struggle with an unstable Temporal Loom as timelines multiply. Loki searches for a way to protect the branches without sacrificing free will.",
+    "full_en": "Loki learns to control his time slipping and repeatedly attempts to solve the Loom crisis. He ultimately rejects the choice of destroying branches or preserving a single controlled timeline. He destroys the Loom and takes responsibility for sustaining the branching timelines himself, allowing them to survive.",
+    "quick_hi": "TVA ka Temporal Loom unstable ho raha hai kyunki timelines branch kar rahi hain. Loki free will bachate hue branches ko save karna chahta hai.",
+    "full_hi": "Loki apni time slipping control karna seekhta hai aur baar-baar Loom crisis solve karne ki koshish karta hai. Aakhir mein woh branches destroy karne ya ek controlled timeline rakhne ka choice reject karta hai. Loom destroy karke Loki khud branching timelines ko sustain karne ki responsibility leta hai.",
+    "characters": [
+      "Loki",
+      "Mobius",
+      "Sylvie",
+      "Ouroboros"
+    ],
+    "remember": [
+      "Loki preserves branching timelines.",
+      "Season 1 is important background."
+    ]
+  }
+]
