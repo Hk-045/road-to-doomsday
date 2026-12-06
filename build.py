@@ -1,7 +1,7 @@
 import json,re,html
 from pathlib import Path
 ROOT=Path(__file__).parent
-base=ROOT/'src/base.json'
+base=ROOT/'base.json'
 old=json.loads(base.read_text())
 phase={'iron-man':1,'avengers':1,'infinity-war':3,'endgame':3,'wandavision':4,'loki-1':4,'strange-2':4,'loki-2':5}
 priority=['cap-1','avengers','infinity-war','endgame','loki-1','loki-2','shang-chi','no-way-home','strange-2','wakanda','deadpool-wolverine','brave-new-world','thunderbolts','first-steps','xmen','x2']
@@ -18,7 +18,7 @@ for x in old:
  if x['id']=='wandavision':x['requires']=['endgame','ultron']
  C.append(x)
 for file in ['films','series','legacy']:
- for line in (ROOT/'src'/f'{file}.txt').read_text().splitlines():
+ for line in (ROOT/f'{file}.txt').read_text().splitlines():
   if not line or line.startswith('#'):continue
   id,title,year,p,n,req,chars,en,hi=line.split('|'); n=int(n); legacy=file=='legacy'; typ='MOVIE' if file=='films' or (legacy and n>=90) else 'SPECIAL' if n==0 else 'SERIES'; universe=p if legacy else 'MCU'; ph=0 if legacy else int(p)
   if id in ['brand-new-day']:typ='MOVIE'
@@ -45,5 +45,5 @@ ids={x['id'] for x in C}; assert len(ids)==len(C); assert set(seq)==ids,(ids-set
 for x in C:assert set(x['requires'])<=ids,(x['id'],x['requires'])
 C.sort(key=lambda x:seq.index(x['id']))
 for i,x in enumerate(C):x['number']=str(i+1).zfill(2);x['sort']=i
-(ROOT/'src/catalog.js').write_text('window.CATALOG = '+json.dumps(C,ensure_ascii=False,indent=2)+';\n')
+(ROOT/'catalog.js').write_text('window.CATALOG = '+json.dumps(C,ensure_ascii=False,indent=2)+';\n')
 print('Catalog:',len(C),'MCU phase films:',sum(x['phase']>0 and x['type']=='MOVIE' for x in C),'series/seasons:',sum(x['type']=='SERIES' for x in C),'provisional:',sum(x['review'] in ['provisional','overview'] for x in C))
