@@ -9,5 +9,4 @@ function characterPhoto(c,small){const a=characterAsset(c);if(!a)return '';const
 function creditMedia(){const m=window.MEDIA||{};const el=document.getElementById('mediaCredits');if(!el)return;const n=Object.keys(m.titles||{}).length;const a=Object.values(m.characters||{});el.textContent=`${n} title image sets · ${a.filter(x=>x.kind==='actor').length} actor photos · ${a.filter(x=>x.kind==='character').length} approved character photos. Unavailable artwork uses original illustrations.`;if(m.tmdb)document.getElementById('tmdbCredit').hidden=false;}
 document.addEventListener('DOMContentLoaded',creditMedia);
 
-function heroMedia(){const hero=document.querySelector('.hero');const a=window.MEDIA?.titles?.endgame||window.MEDIA?.titles?.['infinity-war'];if(!hero||!a?.backdrop)return;const layer=document.createElement('div');layer.className='hero-media';layer.setAttribute('aria-hidden','true');const img=document.createElement('img');img.alt='';img.decoding='async';img.onload=()=>layer.classList.add('loaded');img.onerror=()=>layer.remove();layer.append(img);hero.prepend(layer);img.src=a.backdrop;}
-document.addEventListener('DOMContentLoaded',heroMedia);
+// Homepage intentionally retains the original standalone Doom artwork.
