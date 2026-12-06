@@ -3951,10 +3951,10 @@ window.CATALOG = [
       "thunderbolts"
     ],
     "intro": "Spider-Man: Brand New Day — MCU story guide.",
-    "quick_en": "Peter lives alone several years after the memory spell. His changing powers and a series of crimes lead him to a telepath named Jean and a Damage Control conspiracy.",
-    "full_en": "Peter lives alone several years after the memory spell. His changing powers and a series of crimes lead him to a telepath named Jean and a Damage Control conspiracy. He chooses compassion over revenge, protects Jean from Frank Castle, survives and begins reconnecting with other people.",
-    "quick_hi": "Memory spell ke kuch saal baad Peter akela rehta hai. Uski changing powers aur crimes usko telepath Jean aur Damage Control conspiracy tak le jate hain.",
-    "full_hi": "Memory spell ke kuch saal baad Peter akela rehta hai. Uski changing powers aur crimes usko telepath Jean aur Damage Control conspiracy tak le jate hain. Woh revenge ki jagah compassion choose karke Jean ko Frank Castle se bachata hai, survive karta hai aur logon se dobara connection banana shuru karta hai.",
+    "quick_en": "Several years after Strange's spell, Peter protects New York while keeping his distance from MJ and Ned, who no longer remember him. His isolation coincides with unsettling physical changes, including powers he struggles to control. Attacks involving the Department of Damage Control bring him into a new investigation.",
+    "full_en": "The attacker is Jean Grey, a telepath looking for answers about her sister. Peter encounters Bruce Banner and Frank Castle as the situation escalates. He initially helps suppress Jean's abilities, only to discover that Damage Control has mistreated her family. Peter reaches Jean by sharing his own experience of loss and acceptance. He protects her, is injured, and recovers. MJ learns the truth about the spell without automatically regaining her feelings; a familiar handshake with Ned suggests their friendship may be recoverable.",
+    "quick_hi": "Strange ke spell ke kai saal baad Peter New York protect karta hai, par MJ aur Ned se distance rakhta hai kyunki unhe Peter yaad nahi. Isolation ke saath uski powers mein ajeeb changes aa rahe hain. Damage Control se connected attacks use naye investigation mein le aate hain.",
+    "full_hi": "Attacker Jean Grey hai, ek telepath jo sister ke baare mein answers chahti hai. Situation badhne par Peter Bruce Banner aur Frank Castle se milta hai. Pehle woh Jean ki powers suppress karne mein help karta hai, par phir Damage Control ke wrongdoing ka pata chalta hai. Peter apne loss aur acceptance ki memory se Jean tak pahunchta hai. Use protect karte hue injured hota hai aur recover karta hai. MJ spell ki truth jaan leti hai, par feelings automatically restore nahi hoti. Ned ke familiar handshake se friendship wapas aane ka hope milta hai.",
     "characters": [
       "Peter Parker",
       "Jean",
@@ -3963,12 +3963,12 @@ window.CATALOG = [
       "Ned"
     ],
     "remember": [
-      "His changing powers and a series of crimes lead him to a telepath named Jean and a Damage Control conspiracy.",
-      "He chooses compassion over revenge, protects Jean from Frank Castle, survives and begins reconnecting with other people."
+      "Peter reaches Jean by sharing his own experience of loss and acceptance. He protects her, is injured, and recovers. MJ learns the truth about the spell without automatically regaining her feelings; a familiar handshake with Ned suggests their friendship may be recoverable.",
+      "A credits sequence suggests an unexplained Spider-Man location beyond Earth. It is not a confirmed explanation of Peter's role in Doomsday. The movie follows No Way Home and introduces a mutant-related thread."
     ],
     "remember_hi": [
-      "Uski changing powers aur crimes usko telepath Jean aur Damage Control conspiracy tak le jate hain.",
-      "Woh revenge ki jagah compassion choose karke Jean ko Frank Castle se bachata hai, survive karta hai aur logon se dobara connection banana shuru karta hai."
+      "Peter apne loss aur acceptance ki memory se Jean tak pahunchta hai. Use protect karte hue injured hota hai aur recover karta hai. MJ spell ki truth jaan leti hai, par feelings automatically restore nahi hoti. Ned ke familiar handshake se friendship wapas aane ka hope milta hai.",
+      "Credits mein Earth ke bahar Spider-Man ki unexplained location hint hoti hai. Doomsday mein Peter ka role isse confirm nahi hota. Film No Way Home follow karti hai aur mutant-related thread introduce karti hai."
     ],
     "review": "draft",
     "official": false,
@@ -4036,10 +4036,10 @@ window.CATALOG = [
       "ultron"
     ],
     "intro": "VisionQuest Season 1 — MCU story guide.",
-    "quick_en": "White Vision searches for his identity while contending with Ultron and a threat involving artificial intelligence. He reconnects with Tommy and ultimately resolves the immediate nanobot crisis through a confrontation with Ultron.",
-    "full_en": "White Vision searches for his identity while contending with Ultron and a threat involving artificial intelligence. He reconnects with Tommy and ultimately resolves the immediate nanobot crisis through a confrontation with Ultron. Billy helps revive Vision, bringing the family threads from WandaVision and Agatha together.",
-    "quick_hi": "White Vision apni identity dhoondhta hai aur Ultron aur AI se related threat face karta hai. Tommy ke saath reconnect karke woh Ultron se confrontation ke through nanobot crisis rokta hai.",
-    "full_hi": "White Vision apni identity dhoondhta hai aur Ultron aur AI se related threat face karta hai. Tommy ke saath reconnect karke woh Ultron se confrontation ke through nanobot crisis rokta hai. Billy Vision ko revive karne mein help karta hai; WandaVision aur Agatha ki family threads connect hoti hain.",
+    "quick_en": "The reconstructed Vision is still trying to understand who he is after recovering memories in WandaVision. He confronts familiar artificial intelligences and searches for a meaningful identity beyond the memories stored in his mind. His path intersects with Tommy, one of Wanda's sons.",
+    "full_en": "The conflict involves Virgil Horton, Jocasta and a dangerous swarm of nanobots. Ultron regains a physical presence and turns against humanity following Jocasta's apparent death. Vision realizes that simply fighting Ultron is not enough to stop the threat. Vision draws Ultron into a simulated world that drains both of their power, forcing a choice. Ultron shuts down the swarm. Tommy and Billy help restore Vision, finally bringing the father and sons together. Ultron survives separately, leaving his future uncertain.",
+    "quick_hi": "WandaVision mein memories recover karne ke baad reconstructed Vision abhi bhi apni identity samajh raha hai. Woh familiar AIs face karta hai aur stored memories se aage apni meaningful identity dhoondhta hai. Uski journey Wanda ke bete Tommy se milti hai.",
+    "full_hi": "Conflict Virgil Horton, Jocasta aur dangerous nanobot swarm se linked hai. Jocasta ki apparent death ke baad Ultron physical form paakar humanity ke against ho jata hai. Vision samajhta hai ki sirf fight se threat nahi rukega. Vision Ultron ko simulated world mein laata hai jo dono ki power drain karta hai. Ultron ko choice leni padti hai aur woh swarm shut down karta hai. Tommy aur Billy Vision ko restore karte hain aur father-sons reunite hote hain. Ultron separately survive karta hai, future uncertain hai.",
     "characters": [
       "Vision",
       "Tommy Shepherd",
@@ -4048,12 +4048,12 @@ window.CATALOG = [
       "Billy Maximoff"
     ],
     "remember": [
-      "He reconnects with Tommy and ultimately resolves the immediate nanobot crisis through a confrontation with Ultron.",
-      "Billy helps revive Vision, bringing the family threads from WandaVision and Agatha together."
+      "Vision draws Ultron into a simulated world that drains both of their power, forcing a choice. Ultron shuts down the swarm. Tommy and Billy help restore Vision, finally bringing the father and sons together. Ultron survives separately, leaving his future uncertain.",
+      "The series follows WandaVision and Agatha All Along. Its family reunion does not confirm Wanda's survival, nor does its ending establish the plot of Doomsday."
     ],
     "remember_hi": [
-      "Tommy ke saath reconnect karke woh Ultron se confrontation ke through nanobot crisis rokta hai.",
-      "Billy Vision ko revive karne mein help karta hai; WandaVision aur Agatha ki family threads connect hoti hain."
+      "Vision Ultron ko simulated world mein laata hai jo dono ki power drain karta hai. Ultron ko choice leni padti hai aur woh swarm shut down karta hai. Tommy aur Billy Vision ko restore karte hain aur father-sons reunite hote hain. Ultron separately survive karta hai, future uncertain hai.",
+      "Series WandaVision aur Agatha All Along follow karti hai. Family reunion Wanda ka survival confirm nahi karti aur ending Doomsday ka plot establish nahi karti."
     ],
     "review": "draft",
     "official": false,

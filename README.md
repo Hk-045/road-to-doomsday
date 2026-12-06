@@ -1,34 +1,22 @@
-# Road to Doomsday / The Doom Protocol, Vol. 04
+# Road to Doomsday — Vol. 05 / The Latverian Archives
 
-Unofficial fan-made Marvel story companion. Static HTML, CSS and JavaScript, no npm or backend. All assets are in the root to match the existing Vercel repository.
+Unofficial Marvel fan companion. Static HTML, CSS and JavaScript. No npm or backend required. Existing progress-storage key is preserved.
 
-## Update existing Vercel site
-Upload and replace index.html, style.css, app.js and README.md in the repository root in ONE commit. Keep catalog.js and all other existing files. The same Vercel project automatically deploys the new commit. When ready, hard-refresh the live page. The existing progress-storage key is unchanged.
+## Deploy the update
+Extract the UPDATE ZIP and upload all its files to the existing repository root in a single commit. Replace matching files. Keep previous project files. All HTML references use root-relative filenames via `./`. Vercel auto-deploys. Refresh the live site and verify title opening, language toggles, the countdown and saved progress.
 
-## Run locally
-Run `python -m http.server 8000` from this folder, then open http://localhost:8000. The separate self-contained preview can be opened directly in a browser.
+## Local preview
+`python -m http.server 8000` from the project folder, then open `http://localhost:8000`. The standalone HTML preview includes the CSS and JavaScript inline for easy viewing; supporting source/credits links and favicon are separate in the full project.
 
-## Vol. 04 countdown upgrade
-- Fixed target: 2026-12-18T00:00:00Z (start of the announced release date in UTC; not a confirmed showtime). Disney's official date: https://movies.disney.com/avengers-doomsday
-- Four-unit hero countdown, compact sticky navigation and a persistent recap-reader status line. Updates once per second based on the device clock, and refreshes on returning to the tab.
-- Green, amber and red urgency states; readiness-aware messages; an automatic date-reached state with no negative numbers.
-- No progress schema or catalog changes. Existing Vol. 03 recaps and symbolic artwork are retained. This update is not the full editorial launch.
+## Vol. 05 changes
+- 52 newly written chapter-wise bilingual dossiers, plus 14 prior entries: 66 in total, including all 38 MCU theatrical films.
+- All 99 entries preserved; 33 titles still have compact recaps/overviews. Full independent editorial review remains pending. Recent Brand New Day and VisionQuest ending checks are documented in content-sources.txt. Reading time is estimated based on words, not a promised 3–5 minutes for every title.
+- Expanded-story filter, direct spoiler-safe title links, backup restore with validation and confirmation, slash-to-search shortcut, metadata and original favicon.
+- Original symbolic illustrations and new subtle timeline fractures; official posters are not included because usage rights have not been established.
+- Retains connected movie/series timelines, 12 character journeys, Panic Mode, downloadable achievement, local progress and the release-date countdown (2026-12-18T00:00:00Z, not a universal showtime).
 
-## Prior Vol. 03 features
-- Cinematic emerald and gunmetal theme, original symbolic dossier artwork and a richer archive grid.
-- 12 curated character and team journeys, with variant/continuity distinctions and completion status.
-- 14 expanded English/Hinglish chapter recaps (six retained, eight new); existing 99-entry catalog remains intact.
-- Panic Mode supports quick recaps or a mix of movie viewing and quick recaps, with an estimated minute budget. Only prerequisites in the selected preparation path are enforced; other links remain advisory.
-- Downloadable personal readiness PNG from the footer. No sign-in or external media dependencies.
-- Desktop/mobile interactions checked with Chromium in a self-contained preview. The actual hosted site and reload persistence need a live deployment test.
+## Content editing
+`catalog.js` and `expanded.js` are the runtime content files; `new-recaps.txt` is a source record of the new stories, not required at runtime. Do not run the old build.py without reapplying the Vol.05 catalog changes; it regenerates catalog.js from earlier text files. See content-sources.txt for editorial notes.
 
-## Content status
-Recaps are editorial drafts. 85 titles still have compact recaps or overview entries. Original geometric artwork is not official movie poster artwork. Do not represent the readiness score as an official Marvel assessment. The catalog includes selected legacy stories; future and recent releases still require an editorial audit. No unauthorized streaming links.
-
-## References for this update
-Disney+ countdown collection and announced release date: https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday
-Selected newer story details checked against:
-- https://time.com/7281383/thunderbolts-end-credits-scenes/
-- https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu/
-- https://www.gamesradar.com/entertainment/marvel-movies/fantastic-four-first-steps-ending-explained-galactus-franklin-power-cosmic-doomsday/
-- https://parade.com/movies/black-panther-wakanda-forever-ending-explainer-spoiler
+## Production status
+This is a candidate upgrade, not a fully reviewed public release. Compact titles, complete editorial verification, licensed poster assets and hosted deployment QA are still outstanding.
