@@ -17,7 +17,7 @@ const media={titles:{},characters:{},tmdb:false,generatedAt:new Date().toISOStri
 const safeUrl=v=>typeof v==='string'&&(/^https:\/\/[^\s]+$/i.test(v)||/^\.\/assets\/[a-z0-9_./-]+$/i.test(v)&&!v.includes('..'));
 const image=(p,size)=>typeof p==='string'&&/^\/[a-zA-Z0-9_.-]+$/.test(p)?`https://image.tmdb.org/t/p/${size}${p}`:null;
 const apiBase='https://api.themoviedb.org/3';
-const cache=new Map();let count=0;
+const cache=new Map(), resolvedTitles=new Map();let count=0;
 async function get(route,params={}){
  const u=new URL(apiBase+route);for(const [k,v] of Object.entries(params))u.searchParams.set(k,String(v));const key=u.href;
  if(cache.has(key))return cache.get(key);
@@ -40,20 +40,48 @@ async function title(x){
   if(matches.length===1){found=matches[0];break;}
  }
  if(!found)return;
+ resolvedTitles.set(x.id,{type,id:found.id});
  let poster=found.poster_path;
  if(type==='tv'&&season){const s=await get(`/tv/${found.id}/season/${season}`,{language:'en-US'});if(!s||String(s.air_date||'').slice(0,4)!==String(x.year))return;poster=s.poster_path||poster;}
  const a={poster:image(poster,'w342'),posterLarge:image(poster,'w500'),backdrop:image(found.backdrop_path,'w780'),source:`https://www.themoviedb.org/${type}/${found.id}`,kind:'tmdb'};
  if(a.poster||a.backdrop)media.titles[x.id]=a;
 }
 async function character(c){
- // TMDB person photos are actor headshots, NOT character stills.
+ // Do not represent announced Doom casting as a verified in-costume image.
  if(c.id==='doom')return;
  const name=c.actor.split(';')[0].replace(/\s*\([^)]*\)/g,'').trim();
+ const isName=p=>normalize(p.name)===normalize(name)||normalize(p.original_name)===normalize(name);
  const r=await get('/search/person',{query:name,include_adult:false,language:'en-US'});
- const matches=(r?.results||[]).filter(p=>normalize(p.name)===normalize(name)&&p.profile_path&&p.known_for_department==='Acting');
- if(matches.length!==1)return;const p=matches[0];const url=image(p.profile_path,'h632');
- if(url)media.characters[c.id]={url,kind:'actor',name,source:`https://www.themoviedb.org/person/${p.id}`};
+ const matches=(r?.results||[]).filter(isName);
+ let person=null;
+ // For common names (including Chris Evans), resolve against the actual credits.
+ if(c.id==='steve'||matches.length!==1||!matches[0].profile_path){
+  for(const id of c.titles){
+   const t=resolvedTitles.get(id);if(!t)continue;
+   const credits=await get(`/${t.type}/${t.id}/credits`,{language:'en-US'});
+   const cast=(credits?.cast||[]).filter(isName);
+   const unique=[...new Map(cast.map(p=>[p.id,p])).values()];
+   if(unique.length===1){person=unique[0];break;}
+  }
+ }
+ if(!person&&matches.length===1&&matches[0].known_for_department==='Acting')person=matches[0];
+ if(!person){console.warn(`Actor unresolved: ${c.id} (${name})`);return;}
+ // The search or credit record may lack a profile even if other images exist.
+ const same=matches.find(p=>p.id===person.id);
+ const paths=[person.profile_path,same?.profile_path].filter(Boolean);
+ if(!paths.length){
+  const details=await get(`/person/${person.id}`,{language:'en-US'});
+  if(details?.profile_path)paths.push(details.profile_path);
+ }
+ if(!paths.length){
+  const photos=await get(`/person/${person.id}/images`);
+  for(const p of (photos?.profiles||[]).slice().sort((a,b)=>(b.vote_count||0)-(a.vote_count||0)).slice(0,3))paths.push(p.file_path);
+ }
+ const urls=[...new Set(paths.flatMap(p=>[image(p,'h632'),image(p,'w185')]).filter(Boolean))];
+ if(!urls.length){console.warn(`Actor image unavailable: ${c.id} (${name})`);return;}
+ media.characters[c.id]={url:urls[0],alternates:urls.slice(1),kind:'actor',name,source:`https://www.themoviedb.org/person/${person.id}`};
 }
+
 if(token){await get('/configuration');await pool(catalog,title);await pool(codex,character);media.tmdb=Object.keys(media.titles).length+Object.keys(media.characters).length>0;}
 else console.log('TMDB_READ_TOKEN not set; retaining illustration fallback.');
 if(token && !Object.keys(media.titles).length)throw Error('No TMDB title images resolved. Check API access and build logs.');
@@ -64,4 +92,5 @@ const output=path.join(cwd,'dist');await fs.rm(output,{recursive:true,force:true
 for(const f of ['index.html','style.css','catalog.js','expanded.js','codex.js','app.js','codex-ui.js','favicon.svg','content-sources.txt','media-ui.js'])await fs.copyFile(path.join(cwd,f),path.join(output,f));
 try{await fs.cp(path.join(cwd,'assets'),path.join(output,'assets'),{recursive:true})}catch(e){if(e.code!=='ENOENT')throw e;}
 const js='window.MEDIA = '+JSON.stringify(media,null,2)+';\n';await fs.writeFile(path.join(output,'media.js'),js);
+console.log('Characters without photos: '+codex.filter(c=>!media.characters[c.id]).map(c=>c.id).join(', '));
 console.log(`Media build: ${Object.keys(media.titles).length}/${catalog.length} title assets, ${Object.values(media.characters).filter(x=>x.kind==='actor').length} actor portraits, ${Object.values(media.characters).filter(x=>x.kind==='character').length} approved in-character images; ${count} API requests.`);
