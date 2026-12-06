@@ -13,7 +13,7 @@ const normalize=s=>String(s||'').normalize('NFKD').toLowerCase().replace(/\p{M}/
 const aliases={'x2':['X2','X2: X-Men United'],'ff-2015':['Fantastic Four','Fant4stic'],'thunderbolts':['Thunderbolts*','Thunderbolts','The New Avengers'],'avengers':['The Avengers','Marvel’s The Avengers'],'dd-1':['Daredevil','Marvel’s Daredevil'],'dd-2':['Daredevil','Marvel’s Daredevil'],'dd-3':['Daredevil','Marvel’s Daredevil'],'punisher-1':['The Punisher','Marvel’s The Punisher'],'punisher-2':['The Punisher','Marvel’s The Punisher'],'defenders':['The Defenders','Marvel’s The Defenders']};
 const split=x=>{const m=x.title.match(/\s*:?\s+Season\s+(\d+)$/i);return {name:m?x.title.slice(0,m.index).trim():x.title,season:m?Number(m[1]):null}};
 const tv=x=>['SERIES','SHORTS'].includes(x.type);
-const media={titles:{},characters:{},tmdb:false,generatedAt:new Date().toISOString()};
+const media={titles:{},characters:{},castByTitle:{},tmdb:false,generatedAt:new Date().toISOString()};
 const safeUrl=v=>typeof v==='string'&&(/^https:\/\/[^\s]+$/i.test(v)||/^\.\/assets\/[a-z0-9_./-]+$/i.test(v)&&!v.includes('..'));
 const image=(p,size)=>typeof p==='string'&&/^\/[a-zA-Z0-9_.-]+$/.test(p)?`https://image.tmdb.org/t/p/${size}${p}`:null;
 const apiBase='https://api.themoviedb.org/3';
@@ -40,9 +40,9 @@ async function title(x){
   if(matches.length===1){found=matches[0];break;}
  }
  if(!found)return;
- resolvedTitles.set(x.id,{type,id:found.id});
  let poster=found.poster_path;
  if(type==='tv'&&season){const s=await get(`/tv/${found.id}/season/${season}`,{language:'en-US'});if(!s||String(s.air_date||'').slice(0,4)!==String(x.year))return;poster=s.poster_path||poster;}
+ resolvedTitles.set(x.id,{type,id:found.id,season:type==='tv'?(season||1):null});
  const a={poster:image(poster,'w342'),posterLarge:image(poster,'w500'),backdrop:image(found.backdrop_path,'w780'),source:`https://www.themoviedb.org/${type}/${found.id}`,kind:'tmdb'};
  if(a.poster||a.backdrop)media.titles[x.id]=a;
 }
@@ -101,7 +101,92 @@ async function character(c){
  media.characters[c.id]={url:urls[0],alternates:urls.slice(1),kind:'actor',name,source:`https://www.themoviedb.org/person/${person.id}`};
 }
 
-if(token){await get('/configuration');await pool(catalog,title);await pool(codex,character);media.tmdb=Object.keys(media.titles).length+Object.keys(media.characters).length>0;}
+
+// Per-title role resolution: match credits, not the global Codex actor photo.
+// Exact aliases are editorial hints, never a substitute for a matching credit.
+const roleAliases={
+ 'Tony Stark':['Iron Man'],'Steve Rogers':['Captain America'],'Bruce Banner':['Bruce Banner / Hulk','Bruce Banner / The Hulk'],'Betty Ross':['Elizabeth Ross','Elizabeth Betty Ross'],'Emil Blonsky':['Abomination','Emil Blonsky / Abomination'],
+ 'Rhodey':['James Rhodes','James Rhodey Rhodes','James "Rhodey" Rhodes','War Machine','Lt. Col. James Rhodes'],'Natasha Romanoff':['Black Widow'],'Ivan Vanko':['Whiplash'],'Pepper Potts':['Virginia Pepper Potts'],'Nick Fury':['Nicholas Fury'],
+ 'Bucky Barnes':['James Buchanan Barnes','Winter Soldier'],'Peggy Carter':['Margaret Carter','Agent Carter'],'Red Skull':['Johann Schmidt'],'Sam Wilson':['Falcon'],'T\'Challa':['Black Panther'],'Peter Quill':['Star-Lord'],'Rocket':['Rocket Raccoon'],'Baby Groot':['Groot'],
+ 'Pietro Maximoff':['Quicksilver'],'Wanda Maximoff':['Scarlet Witch'],'Scott Lang':['Ant-Man'],'Hope van Dyne':['Hope Van Dyne / Wasp','The Wasp'],'Hope':['Hope van Dyne','The Wasp'],'Janet':['Janet van Dyne'],'Darren Cross':['Yellowjacket'],'Stephen Strange':['Doctor Strange','Dr. Stephen Strange'],'Doctor Strange':['Stephen Strange','Dr. Stephen Strange'],'Ancient One':['The Ancient One'],'Mordo':['Karl Mordo','Baron Mordo'],
+ 'MJ':['Michelle Jones','Michelle Jones-Watson','Michelle MJ Jones','Michelle Jones Watson'],'Ned':['Ned Leeds'],'Adrian Toomes':['Vulture'],'Mysterio':['Quentin Beck'],'Zemo':['Helmut Zemo','Baron Zemo'],'Killmonger':['Erik Killmonger','Erik Stevens','N\'Jadaka','N\'Jadaka / Erik Killmonger'],'Ghost':['Ava Starr'],'Carol Danvers':['Captain Marvel'],'Loki':['Loki Laufeyson'],'Mobius':['Mobius M. Mobius'],'Captain Carter':['Peggy Carter'],'The Watcher':['Watcher','Uatu'],'Strange Supreme':['Doctor Strange Supreme','Stephen Strange Supreme'],
+ 'Red Guardian':['Alexei Shostakov','Alexei Alanovich Shostakov'],'Melina':['Melina Vostokoff'],'Dreykov':['General Dreykov'],'Wenwu':['Xu Wenwu'],'Xialing':['Xu Xialing'],'Matt Murdock':['Daredevil','Matt Murdock / Daredevil'],'Foggy Nelson':['Franklin Foggy Nelson','Franklin Nelson'],'Wilson Fisk':['Kingpin'],'Kingpin':['Wilson Fisk'],'Frank Castle':['Punisher','The Punisher'],'Elektra':['Elektra Natchios'],'Danny Rand':['Iron Fist'],'Micro':['David Lieberman'],'Billy Russo':['Jigsaw'],'Benjamin Poindexter':['Bullseye','Dex Poindexter'],'Maya Lopez':['Echo'],'Clint Barton':['Hawkeye'],
+ 'Mary Jane':['Mary Jane Watson','Mary Jane Watson / MJ'],'Uncle Ben':['Ben Parker'],'Otto Octavius':['Doctor Octopus','Doc Ock','Dr. Otto Octavius'],'Norman Osborn':['Green Goblin'],'Harry Osborn':['New Goblin'],'Sandman':['Flint Marko'],'Curt Connors':['Dr. Curt Connors','Lizard','The Lizard'],'Electro':['Max Dillon'],'Venom':['Venom (voice)'],'Cletus Kasady':['Carnage'],'Peter B. Parker':['Peter B Parker'],'Miguel O\'Hara':['Spider-Man 2099'],'The Spot':['Spot','Jonathan Ohnn'],
+ 'Marc Spector':['Moon Knight'],'Steven Grant':['Mr. Knight'],'Layla':['Layla El-Faouly'],'Kamala Khan':['Ms. Marvel'],'Bruno':['Bruno Carrelli'],'Nakia':['Nakia Bahadir'],'Kamran':['Kamran'],'Gorr':['Gorr the God Butcher'],'Jennifer Walters':['She-Hulk'],'Jack Russell':['Werewolf by Night'],'Man-Thing':['Ted'],'Riri Williams':['Ironheart'],'Namor':['K\'uk\'ulkan'],'Kang':['Kang the Conqueror'],'High Evolutionary':['The High Evolutionary'],'Agatha Harkness':['Agatha'],'G\'iah':['Giah'],'Charles Xavier':['Professor X','Professor Charles Xavier'],'Professor X':['Charles Xavier','Professor Charles Xavier'],'Magneto':['Erik Lehnsherr','Erik Lensherr'],'Erik Lehnsherr':['Magneto','Erik Lensherr'],'Wolverine':['Logan','James Howlett'],'Logan':['Wolverine','James Howlett'],'Rogue':['Marie'],'Jean Grey':['Phoenix'],'Cyclops':['Scott Summers'],'Mystique':['Raven','Raven Darkholme'],'William Stryker':['Stryker','Colonel William Stryker'],'Stryker':['William Stryker','Colonel William Stryker'],'Victor Creed':['Sabretooth'],'Wade Wilson':['Deadpool'],'Apocalypse':['En Sabah Nur'],'Laura':['X-23','Laura Kinney'],'Vanessa':['Vanessa Carlysle'],'Ajax':['Francis Freeman'],'Cable':['Nathan Summers'],'Domino':['Neena Thurman'],'Russell':['Russell Collins','Firefist'],'Dani Moonstar':['Danielle Moonstar','Mirage'],'Rahne Sinclair':['Wolfsbane'],'Illyana Rasputin':['Magik'],
+ 'Reed Richards':['Mister Fantastic','Mr. Fantastic'],'Sue Storm':['Susan Storm','Invisible Woman'],'Johnny Storm':['Human Torch'],'Ben Grimm':['The Thing','Thing','Benjamin Grimm'],'Victor von Doom':['Doctor Doom','Dr. Doom','Victor Von Doom'],'Doctor Doom':['Victor von Doom','Dr. Doom'],'Silver Surfer':['Norrin Radd'],'Cassandra Nova':['Cassandra Nova Xavier'],'Billy Maximoff':['Billy Kaplan','William Kaplan','Wiccan'],'Thaddeus Ross':['Thunderbolt Ross','President Thaddeus Ross','President Ross','Thaddeus Thunderbolt Ross','Red Hulk'],'Samuel Sterns':['The Leader','Dr. Samuel Sterns'],'Bob':['Robert Reynolds','Sentry','The Void'],'Valentina':['Valentina Allegra de Fontaine'],'Parker Robbins':['The Hood'],'Natalie':['Natalie Washington','N.A.T.A.L.I.E.'],'Simon Williams':['Wonder Man'],'Tommy Shepherd':['Tommy Maximoff','Speed']
+};
+const perTitleAliases={
+ 'hulk':{'Bruce Banner':['Bruce Banner','Bruce Banner / The Hulk']},
+ 'spider-home':{'MJ':['Michelle','Michelle Jones','Michelle Jones-Watson']},
+ 'spider-verse-1':{'Gwen Stacy':['Gwen Stacy / Spider-Woman','Spider-Woman']},
+ 'spider-verse-2':{'Gwen Stacy':['Gwen Stacy / Spider-Woman','Spider-Woman']},
+ 'iron-man-2':{'Rhodey':['Lt. Col. James "Rhodey" Rhodes']},
+ 'what-if-1':{'Ultron':['Infinity Ultron']},
+ 'no-way-home':{'Peter Parker':['Peter Parker / Spider-Man','Peter Parker / Spider-Man (Peter 1)','Peter Parker / Spider-Man (Peter One)']}
+};
+// In the multi-Spider-Man film the primary Peter is the MCU lead; other Peters remain separate.
+const preferredCast={'no-way-home':{'Peter Parker':'Tom Holland'},'hulk':{'Bruce Banner':'Edward Norton'},'spider-1':{'Peter Parker':'Tobey Maguire'},'spider-2':{'Peter Parker':'Tobey Maguire'},'spider-3':{'Peter Parker':'Tobey Maguire'},'asm-1':{'Peter Parker':'Andrew Garfield'},'asm-2':{'Peter Parker':'Andrew Garfield'}};
+const groupRoles=new Set(['Other Peters','Wakandan War Dogs','Hatut Zeraze']);
+const animated=new Set(['spider-verse-1','spider-verse-2','what-if-1','what-if-2','what-if-3','xmen97-1','xmen97-2','spider-friendly','eyes-wakanda','marvel-zombies','groot-1','groot-2']);
+// Roles can have aliases, e.g. "Emil Blonsky / Abomination", or voice markers.
+// Score exact full role above exact alternative segments; avoid substring matches.
+function roleParts(role){
+ const clean=String(role||'').replace(/\((?:voice|uncredited|archive footage|credited only|as [^)]*)\)/gi,'').trim();
+ const parts=[clean,...clean.split(/\s*[/|;]\s*|\s+aka\s+|\s+a\.k\.a\.\s+/i)];
+ for(const m of clean.matchAll(/\(([^)]+)\)/g))parts.push(m[1]);
+ parts.push(clean.replace(/\([^)]*\)/g,'').trim());
+ return [...new Set(parts.map(normalize).filter(Boolean))];
+}
+function resolveRole(x,label,cast,extraAliases=[]){
+ if(groupRoles.has(label))return null;
+ const primary=normalize(label), alternatives=new Set([...(roleAliases[label]||[]),...(perTitleAliases[x.id]?.[label]||[]),...extraAliases].map(normalize));
+ const scored=[];
+ for(const person of cast){if(!person.id||!person.name)continue;
+  const roles=person.roles?.length?person.roles.map(r=>r.character):[person.character];
+  for(const role of roles){const parts=roleParts(role);if(!parts.length)continue;
+   let score=parts[0]===primary?100:parts.includes(primary)?90:alternatives.has(parts[0])?75:parts.some(p=>alternatives.has(p))?65:0;
+   if(!score)continue;
+   // Avoid substituting an archived or uncredited appearance for the actor.
+   if(/archive footage|uncredited/i.test(String(role)))score-=15;
+   scored.push({person,role:String(role||''),score});
+  }
+ }
+ if(!scored.length)return null;
+ const preferred=preferredCast[x.id]?.[label];
+ if(preferred){const credited=scored.filter(r=>normalize(r.person.name)===normalize(preferred));if(credited.length)return credited.sort((a,b)=>b.score-a.score)[0];return null;}
+ const best=Math.max(...scored.map(r=>r.score));const winners=[...new Map(scored.filter(r=>r.score===best).map(r=>[r.person.id,r])).values()];
+ // Several equally plausible actors = ambiguity; do not guess from popularity.
+ return winners.length===1?winners[0]:null;
+}
+async function titleCast(x){
+ const t=resolvedTitles.get(x.id);if(!t)return;
+ // A season's aggregate cast includes episodic roles and avoids borrowing from later seasons.
+ const route=t.type==='movie'?`/movie/${t.id}/credits`:`/tv/${t.id}/season/${t.season}/aggregate_credits`;
+ let credits=await get(route,{language:'en-US'});
+ if(t.type==='tv'&&!credits?.cast?.length)credits=await get(`/tv/${t.id}/season/${t.season}/credits`,{language:'en-US'});
+ const cast=credits?.cast||[];if(!cast.length)return;
+ const entries=Object.create(null);
+ const tasks=x.characters.map(label=>({key:label,label,aliases:[]}));
+ for(const c of codex.filter(c=>c.titles.includes(x.id))){
+  // Add other existing related dossiers only if they can be grounded in this title's cast.
+  tasks.push({key:`codex:${c.id}`,label:c.name,aliases:[c.hero,...c.aliases]});
+ }
+ for(const task of tasks){
+  const variant=task.key==='codex:peter-raimi'?'Tobey Maguire':task.key==='codex:peter-amazing'?'Andrew Garfield':task.key==='codex:peter'?'Tom Holland':null;
+  // For explicit variant dossiers, restrict candidates to the matching actor.
+  const candidates=variant?cast.filter(a=>normalize(a.name)===normalize(variant)):cast;
+  const matchTitle=variant&&x.id==='no-way-home'?{...x,id:'variant-no-way-home'}:x;
+  const m=resolveRole(matchTitle,task.label,candidates,task.aliases);if(!m)continue;
+  const actor=m.person;let paths=[actor.profile_path].filter(Boolean);
+  // Missing headshots get a bounded person-image fallback; requests are cached by ID.
+  if(!paths.length){try{const d=await get(`/person/${actor.id}`,{language:'en-US'});if(d?.profile_path)paths.push(d.profile_path);if(!paths.length){const im=await get(`/person/${actor.id}/images`);paths.push(...(im?.profiles||[]).slice(0,2).map(p=>p.file_path));}}catch(e){if(/authentication failed/.test(e.message))throw e;console.warn(`Cast photo fallback: ${x.id}/${task.label}: ${e.message}`);}}
+  const urls=[...new Set(paths.flatMap(p=>[image(p,'w185'),image(p,'h632'),image(p,'original')]).filter(Boolean))];
+  entries[task.key]={name:actor.name,role:m.role,voice:animated.has(x.id)||/\bvoice\b/i.test(m.role),url:urls[0]||null,alternates:urls.slice(1),source:`https://www.themoviedb.org/person/${actor.id}`};
+ }
+ if(Object.keys(entries).length)media.castByTitle[x.id]=entries;
+}
+
+if(token){await get('/configuration');await pool(catalog,title);await pool(codex,character);await pool(catalog,titleCast);media.tmdb=Object.keys(media.titles).length+Object.keys(media.characters).length>0;}
 else console.log('TMDB_READ_TOKEN not set; retaining illustration fallback.');
 // The announced actor is also Iron Man; this is not a Doom costume image.
 const rdj=media.characters['iron-man'];
@@ -116,5 +201,8 @@ const output=path.join(cwd,'dist');await fs.rm(output,{recursive:true,force:true
 for(const f of ['index.html','style.css','catalog.js','expanded.js','codex.js','app.js','codex-ui.js','favicon.svg','content-sources.txt','media-ui.js','share-card.png','robots.txt','sitemap.xml'])await fs.copyFile(path.join(cwd,f),path.join(output,f));
 try{await fs.cp(path.join(cwd,'assets'),path.join(output,'assets'),{recursive:true})}catch(e){if(e.code!=='ENOENT')throw e;}
 const js='window.MEDIA = '+JSON.stringify(media,null,2)+';\n';await fs.writeFile(path.join(output,'media.js'),js);
+const curated=catalog.flatMap(x=>x.characters.map(label=>({id:x.id,label,entry:media.castByTitle[x.id]?.[label]})));
+console.log(`Title cast: ${curated.filter(x=>x.entry).length}/${curated.length} curated roles matched; ${curated.filter(x=>x.entry?.url).length} portraits; ${Object.keys(media.castByTitle).length}/${catalog.length} titles with cast matches.`);
+for(const x of curated.filter(x=>!x.entry?.url))console.log(`Title cast portrait unavailable: ${x.id} / ${x.label}`);
 console.log('Characters without photos: '+codex.filter(c=>!media.characters[c.id]).map(c=>c.id).join(', '));
 console.log(`Media build: ${Object.keys(media.titles).length}/${catalog.length} title assets, ${Object.values(media.characters).filter(x=>x.kind==='actor').length} actor portraits, ${Object.values(media.characters).filter(x=>x.kind==='character').length} approved in-character images; ${count} API requests.`);
