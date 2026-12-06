@@ -46,19 +46,38 @@ async function title(x){
  const a={poster:image(poster,'w342'),posterLarge:image(poster,'w500'),backdrop:image(found.backdrop_path,'w780'),source:`https://www.themoviedb.org/${type}/${found.id}`,kind:'tmdb'};
  if(a.poster||a.backdrop)media.titles[x.id]=a;
 }
+const firstFamily = new Set(['reed','sue','johnny','ben']);
+const preferredRoles={reed:'Reed Richards',sue:'Sue Storm',johnny:'Johnny Storm',ben:'Ben Grimm'};
+// IMDb title ID verified against the film's published credits. Resolve independently
+// of poster search so a title-name mismatch cannot prevent actor photos.
+let familyCredits;
+async function getFamilyCredits(){
+ if(!familyCredits)familyCredits=(async()=>{
+  let t=resolvedTitles.get('first-steps');
+  if(!t){const f=await get('/find/tt10676052',{external_source:'imdb_id'});const m=(f?.movie_results||[]).find(x=>String(x.release_date||'').startsWith('2025'));if(m)t={type:'movie',id:m.id};}
+  return t?(await get(`/movie/${t.id}/credits`,{language:'en-US'}))?.cast||[]:[];
+ })();
+ return familyCredits;
+}
 async function character(c){
- // Do not represent announced Doom casting as a verified in-costume image.
+ // Resolve Doom from the verified shared actor record after the character pool.
  if(c.id==='doom')return;
  const name=c.actor.split(';')[0].replace(/\s*\([^)]*\)/g,'').trim();
  const isName=p=>normalize(p.name)===normalize(name)||normalize(p.original_name)===normalize(name);
- const r=await get('/search/person',{query:name,include_adult:false,language:'en-US'});
- const matches=(r?.results||[]).filter(isName);
- let person=null;
- // For common names (including Chris Evans), resolve against the actual credits.
- if(c.id==='steve'||matches.length!==1||!matches[0].profile_path){
+ let person=null, matches=[];
+ const soft=async(fn)=>{try{return await fn()}catch(e){if(/authentication failed/.test(e.message))throw e;console.warn(`Actor lookup fallback: ${c.id}: ${e.message}`);return null;}};
+ if(firstFamily.has(c.id)){
+  const cast=await soft(getFamilyCredits)||[];
+  const exact=cast.filter(isName);
+  const role=exact.filter(p=>normalize(p.character).includes(normalize(preferredRoles[c.id])));
+  if(role.length===1)person=role[0];else if(exact.length===1)person=exact[0];
+ }
+ const r=await soft(()=>get('/search/person',{query:name,include_adult:false,language:'en-US'}));
+ matches=(r?.results||[]).filter(isName);
+ if(!person&&(c.id==='steve'||matches.length!==1||!matches[0].profile_path)){
   for(const id of c.titles){
    const t=resolvedTitles.get(id);if(!t)continue;
-   const credits=await get(`/${t.type}/${t.id}/credits`,{language:'en-US'});
+   const credits=await soft(()=>get(`/${t.type}/${t.id}/credits`,{language:'en-US'}));
    const cast=(credits?.cast||[]).filter(isName);
    const unique=[...new Map(cast.map(p=>[p.id,p])).values()];
    if(unique.length===1){person=unique[0];break;}
@@ -70,20 +89,25 @@ async function character(c){
  const same=matches.find(p=>p.id===person.id);
  const paths=[person.profile_path,same?.profile_path].filter(Boolean);
  if(!paths.length){
-  const details=await get(`/person/${person.id}`,{language:'en-US'});
+  const details=await soft(()=>get(`/person/${person.id}`,{language:'en-US'}));
   if(details?.profile_path)paths.push(details.profile_path);
  }
- if(!paths.length){
-  const photos=await get(`/person/${person.id}/images`);
+ if(paths.length<2){
+  const photos=await soft(()=>get(`/person/${person.id}/images`));
   for(const p of (photos?.profiles||[]).slice().sort((a,b)=>(b.vote_count||0)-(a.vote_count||0)).slice(0,3))paths.push(p.file_path);
  }
- const urls=[...new Set(paths.flatMap(p=>[image(p,'h632'),image(p,'w185')]).filter(Boolean))];
+ const urls=[...new Set(paths.flatMap(p=>[image(p,'h632'),image(p,'w185'),image(p,'original')]).filter(Boolean))];
  if(!urls.length){console.warn(`Actor image unavailable: ${c.id} (${name})`);return;}
  media.characters[c.id]={url:urls[0],alternates:urls.slice(1),kind:'actor',name,source:`https://www.themoviedb.org/person/${person.id}`};
 }
 
 if(token){await get('/configuration');await pool(catalog,title);await pool(codex,character);media.tmdb=Object.keys(media.titles).length+Object.keys(media.characters).length>0;}
 else console.log('TMDB_READ_TOKEN not set; retaining illustration fallback.');
+// The announced actor is also Iron Man; this is not a Doom costume image.
+const rdj=media.characters['iron-man'];
+if(rdj?.kind==='actor' && normalize(rdj.name)===normalize('Robert Downey Jr.')){
+ media.characters.doom={...rdj,announcedRole:true};
+}
 if(token && !Object.keys(media.titles).length)throw Error('No TMDB title images resolved. Check API access and build logs.');
 // Approved assets are explicitly supplied by the site owner. Never infer a character from a scene image.
 for(const [id,v] of Object.entries(manual.titles||{})){if(!catalog.some(x=>x.id===id)||!v.source||!v.permission)continue;const a={...media.titles[id]};for(const k of ['poster','posterLarge','backdrop'])if(safeUrl(v[k]))a[k]=v[k];if(a.poster&&!a.posterLarge)a.posterLarge=a.poster;a.source=v.source;a.permission=v.permission;media.titles[id]=a;}
