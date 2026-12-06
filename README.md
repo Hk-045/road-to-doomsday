@@ -1,23 +1,28 @@
-# Road to Doomsday — The Doom Protocol / Vol. 02
+# Road to Doomsday / The Doom Protocol, Vol. 03
 
-A static, unofficial Marvel story companion. No npm install or server dependency. All files are at the repository root to match the existing Vercel deployment.
+Unofficial fan-made Marvel story companion. Static HTML, CSS and JavaScript, no npm or backend. All assets are in the root to match the existing Vercel repository.
 
-## Update the existing deployment
-
-1. Upload/replace `index.html`, `style.css`, `app.js` and `expanded.js` together in the repository root. Keep `catalog.js` in the root (included here, unchanged). Commit once. No new Vercel project is needed.
-2. Vercel will rebuild the connected repository. Hard refresh the deployed page after the build completes.
-3. The existing localStorage key is unchanged so saved progress is retained on the same origin/device.
+## Update existing Vercel site
+Upload and replace index.html, style.css, app.js, expanded.js and README.md in the repository root in ONE commit. Keep catalog.js and all other existing files. The same Vercel project automatically deploys the new commit. When ready, hard-refresh the live page. The existing progress-storage key is unchanged.
 
 ## Run locally
+Run `python -m http.server 8000` from this folder, then open http://localhost:8000. The separate self-contained preview can be opened directly in a browser.
 
-`python -m http.server 8000` (then visit http://localhost:8000), or use VS Code Live Server.
+## Vol. 03 changes
+- Cinematic emerald and gunmetal theme, original symbolic dossier artwork and a richer archive grid.
+- 12 curated character and team journeys, with variant/continuity distinctions and completion status.
+- 14 expanded English/Hinglish chapter recaps (six retained, eight new); existing 99-entry catalog remains intact.
+- Panic Mode supports quick recaps or a mix of movie viewing and quick recaps, with an estimated minute budget. Only prerequisites in the selected preparation path are enforced; other links remain advisory.
+- Downloadable personal readiness PNG from the footer. No sign-in or external media dependencies.
+- Desktop/mobile interactions checked with Chromium in a self-contained preview. The actual hosted site and reload persistence need a live deployment test.
 
-## Vol. 02 changes
-- Interactive Endgame convergence diagram and nine selectable character/story threads, with movie and season nodes.
-- Responsive stacked branch map on phones.
-- Story connection labels, review indicators and expanded chapter-based recaps in English/Hinglish for Endgame, WandaVision, Loki S1/S2, Doctor Strange 2, and No Way Home.
-- Existing 99-entry catalog, filters, completion, modes and recap budget planner preserved.
-- Root-level asset paths; content generation script also adjusted for root layout.
+## Content status
+Recaps are editorial drafts. 85 titles still have compact recaps or overview entries. Original geometric artwork is not official movie poster artwork. Do not represent the readiness score as an official Marvel assessment. The catalog includes selected legacy stories; future and recent releases still require an editorial audit. No unauthorized streaming links.
 
-## Editorial status
-This is a development build. Six expanded recaps are original drafts, not independently fact-checked; the remaining titles retain compact recaps or labeled overview drafts. Poster tiles are original typography, not actual movie posters. Editorial priority is not an official chronology or guaranteed Doomsday prerequisite. Full content audit, time-budget planner improvements, achievements and public launch polish remain pending.
+## References for this update
+Disney+ countdown collection and announced release date: https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday
+Selected newer story details checked against:
+- https://time.com/7281383/thunderbolts-end-credits-scenes/
+- https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu/
+- https://www.gamesradar.com/entertainment/marvel-movies/fantastic-four-first-steps-ending-explained-galactus-franklin-power-cosmic-doomsday/
+- https://parade.com/movies/black-panther-wakanda-forever-ending-explainer-spoiler
